@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-11-27",
-  "a_snapshot_count": 38,
+  "history_as_of": "2026-11-30",
+  "a_snapshot_count": 39,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -1385,7 +1385,10 @@
       "dataset_id": "sha256:c2dfda2e9669adde05dc9adeb92a71c1c6f65ae10018a6ea11e2fd3a6bd234ca",
       "first_seen_at_utc": "2026-11-28T04:46:21Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-11-30",
+        "etf_adj_close": 56.869998931884766,
+        "spy_adj_close": 732.9199829101562
       },
       "outcomes": {
         "20d": {
@@ -1407,7 +1410,10 @@
       "dataset_id": "sha256:c2dfda2e9669adde05dc9adeb92a71c1c6f65ae10018a6ea11e2fd3a6bd234ca",
       "first_seen_at_utc": "2026-11-28T04:46:21Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-11-30",
+        "etf_adj_close": 166.9499969482422,
+        "spy_adj_close": 732.9199829101562
       },
       "outcomes": {
         "20d": {
@@ -1429,7 +1435,10 @@
       "dataset_id": "sha256:c2dfda2e9669adde05dc9adeb92a71c1c6f65ae10018a6ea11e2fd3a6bd234ca",
       "first_seen_at_utc": "2026-11-28T04:46:21Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-11-30",
+        "etf_adj_close": 161.85000610351562,
+        "spy_adj_close": 732.9199829101562
       },
       "outcomes": {
         "20d": {
@@ -1440,9 +1449,51 @@
         }
       },
       "eligibility_confirmed_at_utc": "2026-11-28T20:04:17Z"
+    },
+    {
+      "id": "2026-11-30:sector:materials:neutral_mixed",
+      "signal_as_of": "2026-11-30",
+      "sector": "sector:materials",
+      "from_state": "early_improvement",
+      "state": "neutral_mixed",
+      "etf": "XLB",
+      "dataset_id": "sha256:ee267eb65c6c1a16557f30daaf14da12ccd052e0bc7f65113abb2d712b8c9d41",
+      "first_seen_at_utc": "2026-12-01T11:55:28Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-11-30:sector:utilities:cooling",
+      "signal_as_of": "2026-11-30",
+      "sector": "sector:utilities",
+      "from_state": "confirmed_leading",
+      "state": "cooling",
+      "etf": "XLU",
+      "dataset_id": "sha256:ee267eb65c6c1a16557f30daaf14da12ccd052e0bc7f65113abb2d712b8c9d41",
+      "first_seen_at_utc": "2026-12-01T11:55:28Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
     }
   ],
-  "event_count": 55,
+  "event_count": 57,
   "matured_20d": 14,
   "matured_60d": 0,
   "status": "results_available",
