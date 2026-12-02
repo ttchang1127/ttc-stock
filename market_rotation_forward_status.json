@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-01",
-  "a_snapshot_count": 40,
+  "history_as_of": "2026-12-02",
+  "a_snapshot_count": 41,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -1513,7 +1513,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-02T18:17:23Z"
     },
     {
       "id": "2026-12-01:sector:industrials:confirmed_leading",
@@ -1534,7 +1535,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-02T18:17:23Z"
     },
     {
       "id": "2026-12-01:sector:materials:early_improvement",
@@ -1555,7 +1557,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-02T18:17:23Z"
     },
     {
       "id": "2026-12-01:sector:real-estate:neutral_mixed",
@@ -1576,10 +1579,32 @@
         "60d": {
           "status": "pending"
         }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-02T18:17:23Z"
+    },
+    {
+      "id": "2026-12-02:sector:energy:early_improvement",
+      "signal_as_of": "2026-12-02",
+      "sector": "sector:energy",
+      "from_state": "clear_lagging",
+      "state": "early_improvement",
+      "etf": "XLE",
+      "dataset_id": "sha256:743b202b4a057ab5ecfac2df5e7153f4f845e355946d320d86e32e72ea28fc62",
+      "first_seen_at_utc": "2026-12-02T18:17:23Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
       }
     }
   ],
-  "event_count": 61,
+  "event_count": 62,
   "matured_20d": 14,
   "matured_60d": 0,
   "status": "results_available",
