@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-13T03:31:11+00:00",
+  "generated_at": "2026-12-02T11:01:28+00:00",
   "editorial_reviewed_at": "2026-09-12T18:31:51+08:00",
   "editorial_window_end": "2026-09-12",
   "status": "pending_ai_review",
-  "candidate_count": 120,
+  "candidate_count": 121,
   "company_count": 14,
   "counts": {
     "risk": 69,
     "improvement": 11,
-    "conclusion": 40
+    "conclusion": 41
   },
   "calibration_updated_at": "2026-09-12T18:31:51+08:00",
   "lower_priority_count": 53,
@@ -226,7 +226,7 @@
       "headline": "分部趨勢與投資論點聯動更新：新一期待覆核",
       "evidence": [
         "新一期待覆核；先完成口徑／數字覆核，不改變既有論點。分部證據分數 +0/8，只調整 SEC 證據權重，不直接改寫投資論點總狀態。",
-        "新一期尚未通過安全勾稽：Exhibit 99.1 已出現，但季度期末尚未確認。",
+        "新一期尚未通過安全勾稽：單期分部輸入尚未更新到新季度。",
         "FY2027 Q2 已收錄分部合計 QoQ +13.3%、YoY +36.5%。",
         "其他項目抵銷主要成長：Data center 占合計季增 105.4%；高於 100% 代表其他項目合計衰退。",
         "資料中心與客製 AI 晶片維持成長：支持；已收錄分部合計 QoQ +13.3%、YoY +36.5%；只代表本表已收錄且同口徑項目。",
@@ -234,7 +234,7 @@
       ],
       "why_candidate": "只有分部 linkage fingerprint 相較最近 AI 覆核改變才列入；需讀官方分部表後決定是否改寫正式結論。",
       "filing_date": "2026-08-27",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "47ef4059aafdd34daf7d"
       ],
@@ -277,7 +277,7 @@
       ],
       "why_candidate": "只有分部 linkage fingerprint 相較最近 AI 覆核改變才列入；需讀官方分部表後決定是否改寫正式結論。",
       "filing_date": "2026-08-12",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "5b2232f5e39f02142789"
       ],
@@ -322,7 +322,7 @@
       ],
       "why_candidate": "只有分部 linkage fingerprint 相較最近 AI 覆核改變才列入；需讀官方分部表後決定是否改寫正式結論。",
       "filing_date": "2026-07-29",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "338b45c834c3fcad88e5"
       ],
@@ -365,7 +365,7 @@
       ],
       "why_candidate": "只有分部 linkage fingerprint 相較最近 AI 覆核改變才列入；需讀官方分部表後決定是否改寫正式結論。",
       "filing_date": "2026-07-24",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "de565697fcf0e93a99e9"
       ],
@@ -408,7 +408,7 @@
       ],
       "why_candidate": "只有分部 linkage fingerprint 相較最近 AI 覆核改變才列入；需讀官方分部表後決定是否改寫正式結論。",
       "filing_date": "2026-07-23",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "46cfbfa304521a6bbd25"
       ],
@@ -451,7 +451,7 @@
       ],
       "why_candidate": "只有分部 linkage fingerprint 相較最近 AI 覆核改變才列入；需讀官方分部表後決定是否改寫正式結論。",
       "filing_date": "2026-07-23",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "beb22f050d3c353632f1"
       ],
@@ -459,6 +459,42 @@
         {
           "label": "官方分部表",
           "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049213/exhibit991.htm"
+        }
+      ],
+      "rule_quality": {
+        "reviewed_count": 0,
+        "accepted_count": 0,
+        "acceptance_rate": null,
+        "sample_status": "insufficient"
+      }
+    },
+    {
+      "id": "31ee0a12f29f52f2",
+      "ticker": "MRVL",
+      "type": "conclusion",
+      "type_label": "🟡 結論變化候選",
+      "status": "pending_ai_review",
+      "confidence": "high",
+      "rule_key": "quarterly_fingerprint",
+      "materiality": {},
+      "display_priority": "normal",
+      "priority_reason": "目前規則樣本不足或採納率未達降級門檻，維持原顯示優先級。",
+      "headline": "最新季度數字已變更，需要重算財務連續性與結論",
+      "evidence": [
+        "財報期末 2026-10-31；營收 YoY +52.1%。",
+        "毛利率 +52.8%；FCF 為正。",
+        "稀釋股數 YoY +6.8%。"
+      ],
+      "why_candidate": "季度指紋與上次 AI 覆核基準不同；規則只列候選，不自行改寫結論。",
+      "filing_date": "2026-12-01",
+      "detected_at": "2026-12-02T11:01:28+00:00",
+      "source_keys": [
+        "0001835632-26-000034"
+      ],
+      "sources": [
+        {
+          "label": "10-Q 原文",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.html"
         }
       ],
       "rule_quality": {
@@ -487,7 +523,7 @@
       ],
       "why_candidate": "季度指紋與上次 AI 覆核基準不同；規則只列候選，不自行改寫結論。",
       "filing_date": "2026-11-04",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "0001973239-26-000142"
       ],
@@ -523,7 +559,7 @@
       ],
       "why_candidate": "季度指紋與上次 AI 覆核基準不同；規則只列候選，不自行改寫結論。",
       "filing_date": "2026-11-04",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "0000820318-26-000023"
       ],
@@ -2071,7 +2107,7 @@
       ],
       "why_candidate": "只有分部 linkage fingerprint 相較最近 AI 覆核改變才列入；需讀官方分部表後決定是否改寫正式結論。",
       "filing_date": "2026-08-13",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "3c8e6ed9d2bb390f9967"
       ],
@@ -2114,7 +2150,7 @@
       ],
       "why_candidate": "只有分部 linkage fingerprint 相較最近 AI 覆核改變才列入；需讀官方分部表後決定是否改寫正式結論。",
       "filing_date": "2026-07-30",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "3022c43c787c6c960f91"
       ],
@@ -2157,7 +2193,7 @@
       ],
       "why_candidate": "只有分部 linkage fingerprint 相較最近 AI 覆核改變才列入；需讀官方分部表後決定是否改寫正式結論。",
       "filing_date": "2026-07-30",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "24eee0fba02590f8fb78"
       ],
@@ -2201,7 +2237,7 @@
       ],
       "why_candidate": "只有分部 linkage fingerprint 相較最近 AI 覆核改變才列入；需讀官方分部表後決定是否改寫正式結論。",
       "filing_date": "2026-07-29",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "13cf79032ad77af56d0d"
       ],
@@ -2244,7 +2280,7 @@
       ],
       "why_candidate": "只有分部 linkage fingerprint 相較最近 AI 覆核改變才列入；需讀官方分部表後決定是否改寫正式結論。",
       "filing_date": "2026-07-29",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "cbac7ccb51e004dd6d32"
       ],
@@ -2280,7 +2316,7 @@
       ],
       "why_candidate": "季度指紋與上次 AI 覆核基準不同；規則只列候選，不自行改寫結論。",
       "filing_date": "2026-11-12",
-      "detected_at": "2026-11-13T03:31:11+00:00",
+      "detected_at": "2026-12-02T11:01:28+00:00",
       "source_keys": [
         "0001193125-26-458517"
       ],

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "source_dates": {
-    "event_calendar": "2026-12-01",
-    "quarterly_financials": "2026-11-13T03:31:11+00:00",
+    "event_calendar": "2026-12-02",
+    "quarterly_financials": "2026-12-02T11:01:28+00:00",
     "forward_guidance": "2026-08-16",
     "guidance_history": "2026-08-16",
     "thesis_status": "2026-11-04T11:50:37+00:00"
@@ -17,8 +17,8 @@
   },
   "tracked_count": 14,
   "holding_count": 8,
-  "preparation_due_count": 1,
-  "post_review_due_count": 0,
+  "preparation_due_count": 0,
+  "post_review_due_count": 1,
   "pending_guidance_company_count": 11,
   "default_ticker": "MRVL",
   "companies": [
@@ -27,20 +27,20 @@
       "data_ticker": "MRVL",
       "name": "Marvell",
       "position": "holding",
-      "attention_score": 220,
-      "phase": "preparation_due",
-      "phase_label": "財報前 7 天準備期",
+      "attention_score": 193,
+      "phase": "post_review_due",
+      "phase_label": "財報後 14 天核對期",
       "next_earnings": {
-        "date": "2026-12-01",
-        "days_until": 0,
+        "date": "2027-03-04",
+        "days_until": 92,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/MRVL/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
-        "preparation_due": true,
+        "preparation_due": false,
         "guidance": {
           "status": "available",
           "rows": [
@@ -151,57 +151,57 @@
         }
       },
       "post_event": {
-        "review_due": false,
+        "review_due": true,
         "latest_result": {
-          "period_end": "2026-08-01",
-          "filing_date": "2026-08-28",
+          "period_end": "2026-10-31",
+          "filing_date": "2026-12-01",
           "form": "10-Q",
-          "accession": "0001835632-26-000025",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/0001835632-26-000025-index.html",
+          "accession": "0001835632-26-000034",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.html",
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 95,
-          "review_due": false
+          "days_since_filing": 1,
+          "review_due": true
         },
         "kpis": [
           {
             "metric": "revenue",
             "label": "營收",
             "display": "amount",
-            "value": 2739300000.0,
-            "qoq": 13.297212341798325,
-            "yoy": 36.54852699267235,
+            "value": 3155200000.0,
+            "qoq": 15.18271091154675,
+            "yoy": 52.09448059773438,
             "state": "improved",
-            "interpretation": "營收 YoY +36.5%"
+            "interpretation": "營收 YoY +52.1%"
           },
           {
             "metric": "gross_margin",
             "label": "毛利率",
             "display": "percent",
-            "value": 0.5313766290658197,
-            "qoq": 0.991083371467405,
-            "yoy": 2.7613107805663173,
-            "state": "improved",
-            "interpretation": "毛利率 YoY +2.8pp"
+            "value": 0.5284292596348884,
+            "qoq": -0.29473694309313236,
+            "yoy": 1.273873179685514,
+            "state": "stable",
+            "interpretation": "毛利率 YoY +1.3pp"
           },
           {
             "metric": "operating_margin",
             "label": "營業利益率",
             "display": "percent",
-            "value": 0.16781659548059724,
-            "qoq": 2.744104746173712,
-            "yoy": 2.3207652755907553,
+            "value": 0.20407581135902636,
+            "qoq": 3.625921587842912,
+            "yoy": 3.1600516107158443,
             "state": "improved",
-            "interpretation": "營業利益率 YoY +2.3pp"
+            "interpretation": "營業利益率 YoY +3.2pp"
           },
           {
             "metric": "free_cash_flow",
             "label": "自由現金流",
             "display": "amount",
-            "value": 478800000.0,
-            "qoq": -0.8900848685572393,
-            "yoy": 15.624245351364397,
+            "value": 594000000.0,
+            "qoq": 24.06015037593985,
+            "yoy": 16.74528301886793,
             "state": "improved",
             "interpretation": "自由現金流為正"
           },
@@ -209,11 +209,11 @@
             "metric": "diluted_shares",
             "label": "稀釋股數",
             "display": "shares",
-            "value": 921200000.0,
-            "qoq": 3.1232508675696824,
-            "yoy": 5.836397058823528,
+            "value": 922300000.0,
+            "qoq": 0.11940946591402213,
+            "yoy": 6.784763227972679,
             "state": "stable",
-            "interpretation": "稀釋股數 YoY +5.8%"
+            "interpretation": "稀釋股數 YoY +6.8%"
           }
         ],
         "completed_guidance": {
@@ -296,12 +296,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-01-28",
-        "days_until": 58,
+        "days_until": 57,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/INTC/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -405,7 +405,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 32,
+          "days_since_filing": 33,
           "review_due": false
         },
         "kpis": [
@@ -540,12 +540,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-01-28",
-        "days_until": 58,
+        "days_until": 57,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/NOK/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -671,7 +671,7 @@
           ],
           "currency": "EUR",
           "source_basis": "Nokia 官方 IFRS reported 季報；2025 與 2026 Q1 已採 2026-07-23 停業單位重編數字，金額為 EUR。",
-          "days_since_filing": 131,
+          "days_since_filing": 132,
           "review_due": false
         },
         "kpis": [
@@ -792,12 +792,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-02-03",
-        "days_until": 64,
+        "days_until": 63,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/COHR/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -921,7 +921,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 27,
+          "days_since_filing": 28,
           "review_due": false
         },
         "kpis": [
@@ -1056,12 +1056,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-02-03",
-        "days_until": 64,
+        "days_until": 63,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/GOOG/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -1154,7 +1154,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 33,
+          "days_since_filing": 34,
           "review_due": false
         },
         "kpis": [
@@ -1275,12 +1275,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-01-27",
-        "days_until": 57,
+        "days_until": 56,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/TSLA/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -1373,7 +1373,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 40,
+          "days_since_filing": 41,
           "review_due": false
         },
         "kpis": [
@@ -1494,12 +1494,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-02-03",
-        "days_until": 64,
+        "days_until": 63,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/ARM/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -1613,7 +1613,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 27,
+          "days_since_filing": 28,
           "review_due": false
         },
         "kpis": [
@@ -1748,12 +1748,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-02-24",
-        "days_until": 85,
+        "days_until": 84,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/NVDA/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -1867,7 +1867,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 97,
+          "days_since_filing": 98,
           "review_due": false
         },
         "kpis": [
@@ -2002,12 +2002,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-03-22",
-        "days_until": 111,
+        "days_until": 110,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/ONDS/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -2111,7 +2111,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 19,
+          "days_since_filing": 20,
           "review_due": false
         },
         "kpis": [
@@ -2232,12 +2232,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-01-27",
-        "days_until": 57,
+        "days_until": 56,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/META/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -2361,7 +2361,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 40,
+          "days_since_filing": 41,
           "review_due": false
         },
         "kpis": [
@@ -2496,12 +2496,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-01-14",
-        "days_until": 44,
+        "days_until": 43,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/TSM/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -2625,7 +2625,7 @@
           "quality_notes": [],
           "currency": "TWD",
           "source_basis": "TSMC 官方 TIFRS consolidated 季度管理報告；金額為新台幣。",
-          "days_since_filing": 138,
+          "days_since_filing": 139,
           "review_due": false
         },
         "kpis": [
@@ -2760,12 +2760,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-01-27",
-        "days_until": 57,
+        "days_until": 56,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/MSFT/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -2869,7 +2869,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 34,
+          "days_since_filing": 35,
           "review_due": false
         },
         "kpis": [
@@ -3004,12 +3004,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-01-28",
-        "days_until": 58,
+        "days_until": 57,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/AAPL/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -3102,7 +3102,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 28,
+          "days_since_filing": 29,
           "review_due": false
         },
         "kpis": [
@@ -3223,12 +3223,12 @@
       "phase_label": "已知日期，尚未進入 30 天",
       "next_earnings": {
         "date": "2027-02-04",
-        "days_until": 65,
+        "days_until": 64,
         "confidence": "estimated",
         "source_label": "Yahoo Finance 行事曆",
         "source_url": "https://finance.yahoo.com/quote/AMZN/calendar/",
         "source_status": "fresh",
-        "last_success_at": "2026-12-01"
+        "last_success_at": "2026-12-02"
       },
       "pre_event": {
         "preparation_due": false,
@@ -3342,7 +3342,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 32,
+          "days_since_filing": 33,
           "review_due": false
         },
         "kpis": [

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-11-30",
-  "a_snapshot_count": 39,
+  "history_as_of": "2026-12-01",
+  "a_snapshot_count": 40,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -1469,7 +1469,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-02T10:55:37Z"
     },
     {
       "id": "2026-11-30:sector:utilities:cooling",
@@ -1490,10 +1491,95 @@
         "60d": {
           "status": "pending"
         }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-02T10:55:37Z"
+    },
+    {
+      "id": "2026-12-01:sector:consumer-staples:cooling",
+      "signal_as_of": "2026-12-01",
+      "sector": "sector:consumer-staples",
+      "from_state": "confirmed_leading",
+      "state": "cooling",
+      "etf": "XLP",
+      "dataset_id": "sha256:cd676ca1211f73703dc2713ae5b5f7ababb2ccc21cb3b4d451d0cf2b980983df",
+      "first_seen_at_utc": "2026-12-02T10:55:37Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-01:sector:industrials:confirmed_leading",
+      "signal_as_of": "2026-12-01",
+      "sector": "sector:industrials",
+      "from_state": "cooling",
+      "state": "confirmed_leading",
+      "etf": "XLI",
+      "dataset_id": "sha256:cd676ca1211f73703dc2713ae5b5f7ababb2ccc21cb3b4d451d0cf2b980983df",
+      "first_seen_at_utc": "2026-12-02T10:55:37Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-01:sector:materials:early_improvement",
+      "signal_as_of": "2026-12-01",
+      "sector": "sector:materials",
+      "from_state": "neutral_mixed",
+      "state": "early_improvement",
+      "etf": "XLB",
+      "dataset_id": "sha256:cd676ca1211f73703dc2713ae5b5f7ababb2ccc21cb3b4d451d0cf2b980983df",
+      "first_seen_at_utc": "2026-12-02T10:55:37Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-01:sector:real-estate:neutral_mixed",
+      "signal_as_of": "2026-12-01",
+      "sector": "sector:real-estate",
+      "from_state": "confirmed_leading",
+      "state": "neutral_mixed",
+      "etf": "XLRE",
+      "dataset_id": "sha256:cd676ca1211f73703dc2713ae5b5f7ababb2ccc21cb3b4d451d0cf2b980983df",
+      "first_seen_at_utc": "2026-12-02T10:55:37Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
       }
     }
   ],
-  "event_count": 57,
+  "event_count": 61,
   "matured_20d": 14,
   "matured_60d": 0,
   "status": "results_available",
