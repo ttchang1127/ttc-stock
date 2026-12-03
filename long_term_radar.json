@@ -3,8 +3,8 @@
   "generated_at": "2026-12-03",
   "source_dates": {
     "quarterly_generated": "2026-12-02T11:01:28+00:00",
-    "financial_health_generated": "2026-12-03T15:11:25+00:00",
-    "valuation_generated": "2026-12-03T15:11:25+00:00",
+    "financial_health_generated": "2026-12-03T22:14:48+00:00",
+    "valuation_generated": "2026-12-03T22:14:49+00:00",
     "guidance_as_of": "2026-08-16",
     "thesis_updated": "2026-11-04T11:50:37+00:00",
     "capital_allocation_updated": "2026-12-02T11:01:25+00:00"
@@ -337,7 +337,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 53,
+          "score": 52,
           "coverage": {
             "known": 3,
             "total": 3
@@ -346,9 +346,9 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": 0.0252,
-              "display": "+2.5%",
-              "score": 57,
+              "value": 0.0129,
+              "display": "+1.3%",
+              "score": 56,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "正值代表 DCF 中位估值高於現價；結果高度依賴成長與 WACC 假設。"
@@ -356,9 +356,9 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.026714873838811267,
-              "display": "2.7%",
-              "score": 42,
+              "value": 0.026393734689922056,
+              "display": "2.6%",
+              "score": 41,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "常態化自由現金流除以目前市值。"
@@ -366,9 +366,9 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 30.4,
-              "display": "30.4x",
-              "score": 63,
+              "value": 30.7,
+              "display": "30.7x",
+              "score": 62,
               "weight": 1,
               "source": "valuation.json",
               "note": "負 EPS 不顯示本益比；高成長公司仍須搭配成長率判讀。"
@@ -1068,8 +1068,8 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.3597,
-              "display": "-36.0%",
+              "value": -0.3619,
+              "display": "-36.2%",
               "score": 14,
               "weight": 1.25,
               "source": "valuation.json",
@@ -1078,7 +1078,7 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.01464087363653834,
+              "value": 0.014590260325203412,
               "display": "1.5%",
               "score": 30,
               "weight": 1.25,
@@ -1088,8 +1088,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 36.0,
-              "display": "36.0x",
+              "value": 36.1,
+              "display": "36.1x",
               "score": 55,
               "weight": 1,
               "source": "valuation.json",
@@ -1779,8 +1779,8 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": 0.07,
-              "display": "+7.0%",
+              "value": 0.0709,
+              "display": "+7.1%",
               "score": 61,
               "weight": 1.25,
               "source": "valuation.json",
@@ -1789,7 +1789,7 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.027853297984543057,
+              "value": 0.027877745870851768,
               "display": "2.8%",
               "score": 43,
               "weight": 1.25,
@@ -1799,8 +1799,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 26.1,
-              "display": "26.1x",
+              "value": 26.0,
+              "display": "26.0x",
               "score": 69,
               "weight": 1,
               "source": "valuation.json",
@@ -2490,17 +2490,17 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": 0.5362,
-              "display": "+53.6%",
+              "value": 0.5325,
+              "display": "+53.2%",
               "score": null,
               "weight": 1.25,
               "source": "valuation.json",
-              "note": "中位數 $961.69 與現價 $626.01 相差 +54%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+              "note": "中位數 $961.69 與現價 $627.51 相差 +53%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
             },
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.03747875730365446,
+              "value": 0.037389168076462094,
               "display": "3.7%",
               "score": 52,
               "weight": 1.25,
@@ -2911,7 +2911,7 @@
         {
           "source": "valuation.json",
           "label": "DCF 可信度",
-          "detail": "中位數 $961.69 與現價 $626.01 相差 +54%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+          "detail": "中位數 $961.69 與現價 $627.51 相差 +53%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
         }
       ]
     },
@@ -3214,9 +3214,9 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.3629,
-              "display": "-36.3%",
-              "score": 14,
+              "value": -0.3662,
+              "display": "-36.6%",
+              "score": 13,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "正值代表 DCF 中位估值高於現價；結果高度依賴成長與 WACC 假設。"
@@ -3224,7 +3224,7 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.0256895511192468,
+              "value": 0.025557714875936263,
               "display": "2.6%",
               "score": 41,
               "weight": 1.25,
@@ -3234,8 +3234,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 38.4,
-              "display": "38.4x",
+              "value": 38.6,
+              "display": "38.6x",
               "score": 52,
               "weight": 1,
               "source": "valuation.json",
@@ -3922,7 +3922,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 38,
+          "score": 37,
           "coverage": {
             "known": 2,
             "total": 3
@@ -3931,17 +3931,17 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.7726,
-              "display": "-77.3%",
+              "value": -0.7745,
+              "display": "-77.5%",
               "score": null,
               "weight": 1.25,
               "source": "valuation.json",
-              "note": "中位數 $58.36 與現價 $256.68 相差 -77%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+              "note": "中位數 $58.36 與現價 $258.78 相差 -77%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
             },
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.008042364436338606,
+              "value": 0.007976945249622119,
               "display": "0.8%",
               "score": 23,
               "weight": 1.25,
@@ -3951,9 +3951,9 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 35.8,
-              "display": "35.8x",
-              "score": 56,
+              "value": 36.1,
+              "display": "36.1x",
+              "score": 55,
               "weight": 1,
               "source": "valuation.json",
               "note": "負 EPS 不顯示本益比；高成長公司仍須搭配成長率判讀。"
@@ -4347,7 +4347,7 @@
         {
           "source": "valuation.json",
           "label": "DCF 可信度",
-          "detail": "中位數 $58.36 與現價 $256.68 相差 -77%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+          "detail": "中位數 $58.36 與現價 $258.78 相差 -77%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
         }
       ]
     },
@@ -4650,17 +4650,17 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.9039,
-              "display": "-90.4%",
+              "value": -0.9049,
+              "display": "-90.5%",
               "score": null,
               "weight": 1.25,
               "source": "valuation.json",
-              "note": "中位數 $17.09 與現價 $177.90 相差 -90%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+              "note": "中位數 $17.09 與現價 $179.63 相差 -90%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
             },
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.005171810029756002,
+              "value": 0.005122000803282263,
               "display": "0.5%",
               "score": 20,
               "weight": 1.25,
@@ -4670,8 +4670,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 210.2,
-              "display": "210.2x",
+              "value": 212.2,
+              "display": "212.2x",
               "score": 0,
               "weight": 1,
               "source": "valuation.json",
@@ -5069,7 +5069,7 @@
         {
           "source": "valuation.json",
           "label": "DCF 可信度",
-          "detail": "中位數 $17.09 與現價 $177.90 相差 -90%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+          "detail": "中位數 $17.09 與現價 $179.63 相差 -90%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
         }
       ]
     },
@@ -5382,7 +5382,7 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": -0.016043681118515445,
+              "value": -0.016061707726513778,
               "display": "-1.6%",
               "score": 10,
               "weight": 1.25,
@@ -6123,17 +6123,17 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.7926,
+              "value": -0.7931,
               "display": "-79.3%",
               "score": null,
               "weight": 1.25,
               "source": "valuation.json",
-              "note": "中位數 $87.90 與現價 $423.83 相差 -79%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+              "note": "中位數 $87.90 與現價 $424.76 相差 -79%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
             },
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.004356643548786082,
+              "value": 0.0043471048010217655,
               "display": "0.4%",
               "score": 19,
               "weight": 1.25,
@@ -6143,8 +6143,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 387.9,
-              "display": "387.9x",
+              "value": 388.7,
+              "display": "388.7x",
               "score": 0,
               "weight": 1,
               "source": "valuation.json",
@@ -6545,7 +6545,7 @@
         {
           "source": "valuation.json",
           "label": "DCF 可信度",
-          "detail": "中位數 $87.90 與現價 $423.83 相差 -79%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+          "detail": "中位數 $87.90 與現價 $424.76 相差 -79%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
         }
       ]
     },
@@ -6848,8 +6848,8 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": 0.0931,
-              "display": "+9.3%",
+              "value": 0.088,
+              "display": "+8.8%",
               "score": 62,
               "weight": 1.25,
               "source": "valuation.json",
@@ -6858,7 +6858,7 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.02520112187275393,
+              "value": 0.025083830768242943,
               "display": "2.5%",
               "score": 40,
               "weight": 1.25,
@@ -6868,8 +6868,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 26.5,
-              "display": "26.5x",
+              "value": 26.6,
+              "display": "26.6x",
               "score": 68,
               "weight": 1,
               "source": "valuation.json",
@@ -7567,17 +7567,17 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.9272,
-              "display": "-92.7%",
+              "value": -0.9284,
+              "display": "-92.8%",
               "score": null,
               "weight": 1.25,
               "source": "valuation.json",
-              "note": "中位數 $19.33 與現價 $265.45 相差 -93%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+              "note": "中位數 $19.33 與現價 $270.04 相差 -93%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
             },
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.004870141086035459,
+              "value": 0.004787360951296521,
               "display": "0.5%",
               "score": 20,
               "weight": 1.25,
@@ -7587,9 +7587,9 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 65.9,
-              "display": "65.9x",
-              "score": 27,
+              "value": 67.1,
+              "display": "67.1x",
+              "score": 26,
               "weight": 1,
               "source": "valuation.json",
               "note": "負 EPS 不顯示本益比；高成長公司仍須搭配成長率判讀。"
@@ -7999,7 +7999,7 @@
         {
           "source": "valuation.json",
           "label": "DCF 可信度",
-          "detail": "中位數 $19.33 與現價 $265.45 相差 -93%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+          "detail": "中位數 $19.33 與現價 $270.04 相差 -93%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
         }
       ]
     },
@@ -8302,17 +8302,17 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.6693,
-              "display": "-66.9%",
+              "value": -0.6679,
+              "display": "-66.8%",
               "score": null,
               "weight": 1.25,
               "source": "valuation.json",
-              "note": "中位數 $53.61 與現價 $162.13 相差 -67%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+              "note": "中位數 $53.61 與現價 $161.45 相差 -67%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
             },
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.010665968572125926,
+              "value": 0.010711222139619924,
               "display": "1.1%",
               "score": 26,
               "weight": 1.25,
@@ -8322,8 +8322,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 52.8,
-              "display": "52.8x",
+              "value": 52.6,
+              "display": "52.6x",
               "score": 37,
               "weight": 1,
               "source": "valuation.json",
@@ -8728,7 +8728,7 @@
         {
           "source": "valuation.json",
           "label": "DCF 可信度",
-          "detail": "中位數 $53.61 與現價 $162.13 相差 -67%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+          "detail": "中位數 $53.61 與現價 $161.45 相差 -67%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
         }
       ]
     },
@@ -9022,7 +9022,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 10,
+          "score": 11,
           "coverage": {
             "known": 1,
             "total": 3
@@ -9041,9 +9041,9 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": -0.015045052316441014,
+              "value": -0.014765910051768702,
               "display": "-1.5%",
-              "score": 10,
+              "score": 11,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "常態化自由現金流除以目前市值。"
@@ -9770,8 +9770,8 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.3293,
-              "display": "-32.9%",
+              "value": -0.3277,
+              "display": "-32.8%",
               "score": 17,
               "weight": 1.25,
               "source": "valuation.json",
@@ -9780,7 +9780,7 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.027724706524371773,
+              "value": 0.027791999501372674,
               "display": "2.8%",
               "score": 43,
               "weight": 1.25,
@@ -9790,8 +9790,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 71.9,
-              "display": "71.9x",
+              "value": 71.7,
+              "display": "71.7x",
               "score": 24,
               "weight": 1,
               "source": "valuation.json",
