@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-03",
-  "a_snapshot_count": 42,
+  "history_as_of": "2026-12-04",
+  "a_snapshot_count": 43,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -712,7 +712,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-04",
+          "etf_return_pct": 3.4305,
+          "spy_return_pct": -1.4907,
+          "excess_pp": 4.9212,
+          "max_adverse_excess_pp": 0.0
         },
         "60d": {
           "status": "pending"
@@ -737,7 +742,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-04",
+          "etf_return_pct": -0.4216,
+          "spy_return_pct": -1.4907,
+          "excess_pp": 1.0691,
+          "max_adverse_excess_pp": -2.8234
         },
         "60d": {
           "status": "pending"
@@ -762,7 +772,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-04",
+          "etf_return_pct": 2.5182,
+          "spy_return_pct": -1.4907,
+          "excess_pp": 4.0089,
+          "max_adverse_excess_pp": -1.4993
         },
         "60d": {
           "status": "pending"
@@ -1655,7 +1670,10 @@
       "dataset_id": "sha256:743b202b4a057ab5ecfac2df5e7153f4f845e355946d320d86e32e72ea28fc62",
       "first_seen_at_utc": "2026-12-02T18:17:23Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-04",
+        "etf_adj_close": 62.93000030517578,
+        "spy_adj_close": 728.5549926757812
       },
       "outcomes": {
         "20d": {
@@ -1677,7 +1695,10 @@
       "dataset_id": "sha256:18d7fabc7c9380c591e609ae62a75a4f476ef15bfb6e039717734c99aca55aba",
       "first_seen_at_utc": "2026-12-03T15:05:31Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-04",
+        "etf_adj_close": 185.39500427246094,
+        "spy_adj_close": 728.5549926757812
       },
       "outcomes": {
         "20d": {
@@ -1688,10 +1709,136 @@
         }
       },
       "eligibility_confirmed_at_utc": "2026-12-03T22:09:29Z"
+    },
+    {
+      "id": "2026-12-04:sector:energy:neutral_mixed",
+      "signal_as_of": "2026-12-04",
+      "sector": "sector:energy",
+      "from_state": "early_improvement",
+      "state": "neutral_mixed",
+      "etf": "XLE",
+      "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
+      "first_seen_at_utc": "2026-12-04T20:52:05Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-04:sector:financials:clear_lagging",
+      "signal_as_of": "2026-12-04",
+      "sector": "sector:financials",
+      "from_state": "confirmed_leading",
+      "state": "clear_lagging",
+      "etf": "XLF",
+      "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
+      "first_seen_at_utc": "2026-12-04T20:52:05Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-04:sector:health-care:neutral_mixed",
+      "signal_as_of": "2026-12-04",
+      "sector": "sector:health-care",
+      "from_state": "cooling",
+      "state": "neutral_mixed",
+      "etf": "XLV",
+      "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
+      "first_seen_at_utc": "2026-12-04T20:52:05Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-04:sector:information-technology:neutral_mixed",
+      "signal_as_of": "2026-12-04",
+      "sector": "sector:information-technology",
+      "from_state": "early_improvement",
+      "state": "neutral_mixed",
+      "etf": "XLK",
+      "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
+      "first_seen_at_utc": "2026-12-04T20:52:05Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-04:sector:materials:neutral_mixed",
+      "signal_as_of": "2026-12-04",
+      "sector": "sector:materials",
+      "from_state": "early_improvement",
+      "state": "neutral_mixed",
+      "etf": "XLB",
+      "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
+      "first_seen_at_utc": "2026-12-04T20:52:05Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-04:sector:real-estate:confirmed_leading",
+      "signal_as_of": "2026-12-04",
+      "sector": "sector:real-estate",
+      "from_state": "neutral_mixed",
+      "state": "confirmed_leading",
+      "etf": "XLRE",
+      "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
+      "first_seen_at_utc": "2026-12-04T20:52:05Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
     }
   ],
-  "event_count": 63,
-  "matured_20d": 23,
+  "event_count": 69,
+  "matured_20d": 26,
   "matured_60d": 0,
   "status": "results_available",
   "price_source_status": "available"
