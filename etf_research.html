@@ -24,7 +24,7 @@
 
     <section class="panel" aria-labelledby="mapTitle"><div class="panel-head"><div>
       <h2 id="mapTitle">科技股地圖 <span class="research-badge">研究中</span></h2>
-      <p class="panel-desc" id="mapSubtitle">市值門檻：100 億美元；持股觀察名單保留。</p>
+      <p class="panel-desc" id="mapSubtitle">市值門檻：100 億美元；指定觀察股可低於門檻。</p>
     </div></div>
       <div class="tech-controls">
         <div class="period-btns" role="group" aria-label="漲跌期間">
@@ -43,7 +43,7 @@
         </div>
         <label class="check-label"><input id="techAdjacent" type="checkbox"> 顯示科技相鄰</label>
         <label class="check-label"><input id="techEqual" type="checkbox" checked> 每家公司等大</label>
-        <label class="control-label">搜尋 <input id="techSearch" type="search" placeholder="代號或公司名稱" autocomplete="off"></label>
+        <label class="control-label">搜尋 <input id="techSearch" type="search" placeholder="代號、公司或題材" autocomplete="off"></label>
       </div>
       <p class="tech-mode-note" id="techModeNote" aria-live="polite"></p>
       <div class="tech-path" id="techPath" aria-live="polite"></div>
@@ -82,7 +82,7 @@
 
     <section class="panel"><details><summary>股票來源、分類與資料限制</summary><div class="method-grid">
       <div class="method-card"><strong>股票池</strong><span>以 VGT 持股、S&P 500、Nasdaq-100、SOX 成分與人工補充找候選，再依人工產業鏈分類納入。Nasdaq-100 並非科技股指數；未分類的 VGT 成分不會自動塞進地圖。</span></div>
-      <div class="method-card"><strong>門檻與去重</strong><span>市值至少 100 億美元；觀察持股例外保留。Alphabet 的 GOOG／GOOGL 只算一家公司，以 GOOGL 顯示。跨業務公司只佔一個主位置，以題材標籤補充。</span></div>
+      <div class="method-card"><strong>門檻與去重</strong><span>市值至少 100 億美元；指定觀察股例外保留。Alphabet 的 GOOG／GOOGL 只算一家公司，以 GOOGL 顯示。跨業務公司只佔一個主位置，以題材標籤補充。</span></div>
       <div class="method-card"><strong>價格與市值</strong><span>Nasdaq 公開報價的美元公司市值與歷史收盤價。期間為 1／5／21／63／126 個交易日；歷史收盤價未調整股息或拆股，遇拆股需另行核對。缺資料的方塊以灰色呈現。</span></div>
       <div class="method-card"><strong>相對基準</strong><span>SPY 為美股大盤對照，VGT 為美國資訊科技 ETF 對照，均不是本地圖股票池。相對值＝個股原始收盤價報酬－同期間基準原始收盤價報酬，以百分點呈現；兩者收盤日不同或缺資料就不計算。這不是含息總報酬，也不是買賣訊號。</span></div>
       <div class="method-card"><strong>廣度權重</strong><span>市值加權欄使用目前可取得的公司市值描述當下大型股影響，並非期初投資權重、ETF 持股報酬或可交易投資組合。</span></div>
@@ -93,6 +93,6 @@
     </div></details></section>
     <footer class="footer">資料：Nasdaq、SEC EDGAR N-PORT、既有市場股票池｜本頁為研究工具，不構成投資建議。</footer>
   </main>
-  <script src="assets/tech_stock_map.js?v=20261108a" defer></script>
+  <script src="assets/tech_stock_map.js?v=20261204a" defer></script>
 </body>
 </html>

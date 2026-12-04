@@ -351,7 +351,7 @@
       $('techHighlights').innerHTML = `<span><strong>${data.coverage.visible}</strong> 家公司</span>` +
         `<span><strong>${data.coverage.priced}</strong> 家有近期股價</span>` +
         `<span>VGT 持股日 <strong>${escapeHtml(data.sources.vgt_report_date)}</strong></span>`;
-      $('mapSubtitle').textContent = `分類版本 ${data.taxonomy_version}；市值門檻 ${capText(data.minimum_market_cap_usd)}。科技相鄰預設不顯示。`;
+      $('mapSubtitle').textContent = `分類版本 ${data.taxonomy_version}；市值門檻 ${capText(data.minimum_market_cap_usd)}；指定觀察股可低於門檻。`;
       const families = [...new Map(data.stocks.map(s => [s.family_id, s.family])).entries()];
       $('techFocus').insertAdjacentHTML('beforeend', families.map(([id, name]) =>
         `<option value="family:${escapeHtml(id)}">${escapeHtml(name)}</option>`).join(''));

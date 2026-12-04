@@ -78,7 +78,9 @@ class TechnologyResearchPageTests(unittest.TestCase):
         stocks = {stock['ticker'] for stock in json.loads((ROOT / 'tech_stock_map.json').read_text())['stocks']}
         self.assertIn('id="techSecSummary"', self.html)
         self.assertIn("'tech_stock_sec_review.json'", self.script)
-        self.assertTrue(stocks <= review['companies'].keys())
+        # AXTI joined the price map after this fixed SEC review snapshot.
+        self.assertEqual(stocks - review['companies'].keys(), {'AXTI'})
+        self.assertIn('此公司不在本次 SEC 快取範圍', self.script)
         self.assertEqual(review['scope'], {
             'companies_cached': 182, 'filings_cached': 885,
             'representative_companies': 113, 'representative_claims': 224,

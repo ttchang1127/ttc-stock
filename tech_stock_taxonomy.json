@@ -1,5 +1,5 @@
 {
-  "version": "tech-chain-3",
+  "version": "tech-chain-4",
   "minimum_market_cap_usd": 10000000000,
   "description": "美股掛牌科技產業鏈研究池；每家公司只有一個地圖位置，題材標籤可重疊。新增股票須先指定主分類與理由。",
   "source_urls": {
@@ -15,7 +15,7 @@
       {"id": "memory", "label": "記憶體與快閃儲存", "reason": "主要產品涉及 DRAM、NAND 或快閃儲存", "tickers": ["MU", "SNDK"]},
       {"id": "analog_power", "label": "類比、電源與車用晶片", "reason": "主要產品為類比、電源管理、射頻或車用半導體", "tickers": ["TXN", "ADI", "ON", "NXPI", "MPWR", "MCHP", "STM", "QCOM", "QRVO", "SWKS", "ALGM", "POWI", "NVTS", "CRUS", "DIOD", "SLAB", "SMTC", "SITM"]},
       {"id": "foundry", "label": "晶圓代工與 IDM", "reason": "主要業務含晶圓製造或自有產能的晶片設計製造", "tickers": ["TSM", "INTC", "GFS"]},
-      {"id": "semicap", "label": "半導體設備與材料", "reason": "主要產品為晶圓製造、檢測、封裝設備或製程材料", "tickers": ["ASML", "AMAT", "LRCX", "KLAC", "TER", "ENTG", "ONTO", "NVMI", "ACLS", "ACMR", "FORM", "KLIC", "UCTT", "VECO", "AMKR", "Q", "AEIS"]},
+      {"id": "semicap", "label": "半導體設備與材料", "reason": "主要產品為晶圓製造、檢測、封裝設備或製程材料", "tickers": ["ASML", "AMAT", "LRCX", "KLAC", "TER", "ENTG", "ONTO", "NVMI", "ACLS", "ACMR", "FORM", "KLIC", "UCTT", "VECO", "AMKR", "Q", "AEIS", "AXTI"]},
       {"id": "chip_ip", "label": "晶片 IP 與 EDA", "reason": "主要產品為晶片設計授權或電子設計自動化軟體", "tickers": ["ARM", "SNPS", "CDNS"]},
       {"id": "programmable", "label": "可程式邏輯晶片", "reason": "主要產品為 FPGA 等可程式邏輯半導體", "tickers": ["LSCC"]}
     ]},
@@ -55,6 +55,10 @@
     "AMD": {"tags": ["GPU", "CPU"]},
     "INTC": {"tags": ["CPU", "晶圓代工"]},
     "COHR": {"tags": ["光通訊", "資料中心"]},
+    "AXTI": {"tags": ["太空", "衛星太陽能", "衛星通訊", "化合物半導體基板"], "reason": "AXT, Inc. 製造化合物半導體及鍺基板，其中鍺基板用於衛星多接面太陽能電池，半絕緣砷化鎵基板可用於衛星通訊元件"},
+    "ASTS": {"tags": ["太空", "衛星通訊"]},
+    "VSAT": {"tags": ["太空", "衛星通訊"]},
+    "IRDM": {"tags": ["太空", "衛星通訊"]},
     "MRVL": {"tags": ["客製 ASIC", "網通晶片"]},
     "NOK": {"tags": ["電信網路", "網通設備"]},
     "NVDA": {"tags": ["AI 加速器", "資料中心"]},
@@ -67,6 +71,6 @@
     "HUT": "數位資產挖礦，非核心科技業務",
     "FSLR": "太陽能製造，非本頁科技產業鏈"
   },
-  "always_show": ["NVDA", "GOOGL", "MRVL", "ARM", "NOK", "INTC", "COHR", "TSLA"],
+  "always_show": ["NVDA", "GOOGL", "MRVL", "ARM", "NOK", "INTC", "COHR", "TSLA", "AXTI"],
   "reference_etfs": ["SMH", "SOXX", "IGV", "SKYY", "CIBR"]
 }
