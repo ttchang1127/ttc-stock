@@ -105,6 +105,16 @@ class DashboardSecTabTests(unittest.TestCase):
         self.assertIn("const SEC_TICKER_ALIASES = { GOOG: 'GOOGL' }", self.html)
         self.assertIn("button.setAttribute('aria-pressed', active ? 'true' : 'false')", self.html)
 
+    def test_axti_watchlist_has_price_history_and_dashboard_access(self):
+        series = json.loads((ROOT / "prices.json").read_text())["series"]
+        axti = series["AXTI"]
+        self.assertGreaterEqual(len(axti["dates"]), 126)
+        self.assertEqual(len(axti["dates"]), len(axti["closes"]))
+        self.assertEqual(axti["dates"][-1], series["SPY"]["dates"][-1])
+        self.assertIn('data-watch-ticker="AXTI" onclick="selectQuickTicker(this.dataset.watchTicker)"', self.html)
+        self.assertIn('ticker: "AXTI"', self.html)
+        self.assertNotIn('data-sec-core-ticker="AXTI"', self.html)
+
     def test_exhibit_991_cards_show_verbatim_evidence_and_missing_state(self):
         self.assertEqual(self.exhibit_991["schema_version"], 1)
         self.assertEqual(len(self.exhibit_991["categories"]), 7)

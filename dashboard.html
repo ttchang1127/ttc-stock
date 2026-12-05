@@ -580,6 +580,7 @@
     .icon-tsm   { background: linear-gradient(135deg, #ef4444, #b91c1c); }
     .icon-arm   { background: linear-gradient(135deg, #0284c7, #0369a1); }
     .icon-cohr  { background: linear-gradient(135deg, #d97706, #b45309); }
+    .icon-axti  { background: linear-gradient(135deg, #0e7490, #4338ca); }
     .icon-intc  { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
     .icon-mrvl  { background: linear-gradient(135deg, #9333ea, #7e22ce); }
     .icon-nok   { background: linear-gradient(135deg, #475569, #334155); }
@@ -2958,7 +2959,7 @@
         <p style="font-size: 0.875rem; color: #94a3b8; margin-bottom: 14px;">點選下方標的或輸入美股代號 (如 NVDA, TSM, ARM, ONDS, TSLA, GOOG)，系統將**即時運算 4色 MACD 柱狀體**（亮綠/暗綠/亮紅/暗粉），並全面連動下方全網頁圖表與數據列！</p>
         
         <div class="quick-chips">
-          <span style="font-size: 0.8rem; color: var(--text-muted); margin-right: 4px;">核心持股快捷標的:</span>
+          <span style="font-size: 0.8rem; color: var(--text-muted); margin-right: 4px;">追蹤標的快捷鍵</span>
           <button class="chip-btn" onclick="selectQuickTicker('NVDA')">NVDA (輝達)</button>
           <button class="chip-btn" onclick="selectQuickTicker('TSM')">TSM (台積電)</button>
           <button class="chip-btn" onclick="selectQuickTicker('MSFT')">MSFT (微軟)</button>
@@ -2973,6 +2974,7 @@
           <button class="chip-btn" onclick="selectQuickTicker('MRVL')">MRVL (Marvell)</button>
           <button class="chip-btn" onclick="selectQuickTicker('INTC')">INTC (英特爾)</button>
           <button class="chip-btn" onclick="selectQuickTicker('NOK')">NOK (諾基亞)</button>
+          <button class="chip-btn" data-watch-ticker="AXTI" onclick="selectQuickTicker(this.dataset.watchTicker)">AXTI (AXT・觀察)</button>
         </div>
 
         <div class="macd-input-group">
@@ -3059,7 +3061,7 @@
           <input type="text" id="searchInput" placeholder="搜尋股票代號或公司名稱..." oninput="filterData()">
         </div>
         <div class="filter-tags">
-          <button class="filter-btn active" onclick="setFilter('all', this)">全部持股標的</button>
+          <button class="filter-btn active" onclick="setFilter('all', this)">全部追蹤標的</button>
           <button class="filter-btn" onclick="setFilter('macd-bull', this)">🟢 MACD 多頭/黃金交叉</button>
           <button class="filter-btn" onclick="setFilter('macd-bear', this)">🔴 MACD 下修修整</button>
           <button class="filter-btn" onclick="setFilter('high-margin', this)">毛利率 &gt; 50%</button>
@@ -4172,6 +4174,30 @@
         moat: "寬廣護城河 (32億用戶社交網路)",
         championTag: "毛利率冠軍 (82.0%)",
         thesisFile: "META_Master_Investment_Thesis_2026.md"
+      },
+      {
+        ticker: "AXTI",
+        name: "AXT, Inc.",
+        iconClass: "icon-axti",
+        price: null,
+        pe: null,
+        grossMargin: null,
+        netMargin: null,
+        ocf: null,
+        sortino: null,
+        fScore: null,
+        macdStatus: "—",
+        macdClass: "",
+        macdHist: null,
+        macdDif: null,
+        macdSig: null,
+        vooWeight: "—",
+        vgtWeight: "—",
+        dcfMedian: null,
+        dcfRange: null,
+        moat: "尚未評級。主要產品為磷化銦、砷化鎵與鍺基板，應用包括資料中心連接及衛星元件。",
+        championTag: "觀察股｜化合物半導體基板",
+        investorRelationsUrl: "https://investors.axt.com/Investors/Overview/default.aspx"
       }
     ];
 
@@ -4488,7 +4514,7 @@
         item.dcfRange = dcf ? `$${dcf.p25.toFixed(2)} ~ $${dcf.p75.toFixed(2)}` : null;
         // Why there's no number matters as much as the number itself -- 假設未設定
         // (nobody has set g/WACC yet) reads very differently from 缺 FCF (SEC gap).
-        item.dcfStatus = v ? v.dcf_status : '資料未載入';
+        item.dcfStatus = v ? v.dcf_status : (valDb ? '尚無估值資料' : '資料未載入');
         // null where EPS is negative, which is what pe_note says; showing a
         // multiple of negative earnings is worse than showing nothing.
         if (v) {
@@ -8461,7 +8487,7 @@
         <div class="info-box" style="grid-column: span 2;">
           <h4>🩺 財務健全度${item.fiscalYearEnd ? `（FY${item.fiscalYearEnd}）` : ''}</h4>
           ${item.healthFlagCount == null
-            ? '<p style="color:#94a3b8;">financial_health.json 未載入</p>'
+            ? '<p style="color:#94a3b8;">目前無財務健全度資料。</p>'
             : `<p style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px; font-size:0.85rem;">
                  <span>流動比率 <strong>${item.currentRatio ?? '—'}</strong></span>
                  <span>負債佔資產 <strong>${item.liabilitiesToAssets == null ? '—' : (item.liabilitiesToAssets * 100).toFixed(1) + '%'}</strong></span>
@@ -8496,7 +8522,9 @@
         <div class="info-box" style="grid-column: span 2;">
           <h4>📁 投資研究報告連結</h4>
           <p style="font-size: 0.85rem; color: #94a3b8;">
-            可在 Obsidian 中開啟: <code>30_Analysis/${item.thesisFile}</code><br>
+            ${item.investorRelationsUrl
+              ? `<a href="${item.investorRelationsUrl}" target="_blank" rel="noopener noreferrer" style="color:#38bdf8;">公司投資人關係與官方財報</a>`
+              : `可在 Obsidian 中開啟: <code>30_Analysis/${item.thesisFile}</code><br>
             ${item.ticker === 'NVDA' ? `<a href="nvda_report.html" target="_blank" style="display:inline-block; margin-top:8px; padding:8px 16px; background:linear-gradient(135deg, #76b900, #10b981); color:#fff; text-decoration:none; border-radius:10px; font-weight:700; font-size:0.85rem; box-shadow: 0 4px 14px rgba(118, 185, 0, 0.3);">🌐 開啟 NVIDIA (NVDA) 2026 獨立網頁報告 (nvda_report.html)</a>` : ''}
             ${item.ticker === 'TSM' ? `<a href="tsm_report.html" target="_blank" style="display:inline-block; margin-top:8px; padding:8px 16px; background:linear-gradient(135deg, #ef4444, #818cf8); color:#fff; text-decoration:none; border-radius:10px; font-weight:700; font-size:0.85rem; box-shadow: 0 4px 14px rgba(239, 68, 68, 0.3);">🌐 開啟 台積電 (TSM ADR) 2026 獨立網頁報告 (tsm_report.html)</a>` : ''}
             ${(item.ticker === 'GOOG' || item.ticker === 'GOOGL') ? `<a href="goog_report.html" target="_blank" style="display:inline-block; margin-top:8px; padding:8px 16px; background:linear-gradient(135deg, #4285f4, #ea4335); color:#fff; text-decoration:none; border-radius:10px; font-weight:700; font-size:0.85rem; box-shadow: 0 4px 14px rgba(66, 133, 244, 0.3);">🌐 開啟 Alphabet / Google (GOOG) 2026 獨立網頁報告 (goog_report.html)</a>` : ''}
@@ -8511,7 +8539,7 @@
             ${item.ticker === 'AAPL' ? `<a href="aapl_report.html" target="_blank" style="display:inline-block; margin-top:8px; padding:8px 16px; background:linear-gradient(135deg, #a855f7, #c084fc); color:#fff; text-decoration:none; border-radius:10px; font-weight:700; font-size:0.85rem; box-shadow: 0 4px 14px rgba(168, 85, 247, 0.3);">🌐 開啟 Apple (AAPL) 2026 獨立網頁報告 (aapl_report.html)</a>` : ''}
             ${item.ticker === 'MSFT' ? `<a href="msft_report.html" target="_blank" style="display:inline-block; margin-top:8px; padding:8px 16px; background:linear-gradient(135deg, #00a4ef, #38bdf8); color:#fff; text-decoration:none; border-radius:10px; font-weight:700; font-size:0.85rem; box-shadow: 0 4px 14px rgba(0, 164, 239, 0.3);">🌐 開啟 Microsoft (MSFT) 2026 獨立網頁報告 (msft_report.html)</a>` : ''}
             ${item.ticker === 'META' ? `<a href="meta_report.html" target="_blank" style="display:inline-block; margin-top:8px; padding:8px 16px; background:linear-gradient(135deg, #0668e1, #38bdf8); color:#fff; text-decoration:none; border-radius:10px; font-weight:700; font-size:0.85rem; box-shadow: 0 4px 14px rgba(6, 104, 225, 0.3);">🌐 開啟 Meta (META) 2026 獨立網頁報告 (meta_report.html)</a>` : ''}
-            <a href="https://github.com/ttchang1127/ttc-stock/blob/main/30_Analysis/${item.thesisFile}" target="_blank" style="display:inline-block; margin-top:8px; margin-left: ${(item.ticker==='NVDA'||item.ticker==='TSM'||item.ticker==='GOOG'||item.ticker==='GOOGL'||item.ticker==='ARM'||item.ticker==='MRVL'||item.ticker==='COHR'||item.ticker==='TSLA'||item.ticker==='INTC'||item.ticker==='NOK'||item.ticker==='ONDS'||item.ticker==='AAPL'||item.ticker==='MSFT'||item.ticker==='META') ? '8px' : '0px'}; padding:6px 14px; background:rgba(56, 189, 248, 0.15); border:1px solid rgba(56, 189, 248, 0.3); color:#38bdf8; text-decoration:none; border-radius:8px; font-weight:700; font-size:0.85rem;">📄 在 GitHub 查看 ${item.ticker} Master 報告 Markdown</a>
+            <a href="https://github.com/ttchang1127/ttc-stock/blob/main/30_Analysis/${item.thesisFile}" target="_blank" style="display:inline-block; margin-top:8px; margin-left: ${(item.ticker==='NVDA'||item.ticker==='TSM'||item.ticker==='GOOG'||item.ticker==='GOOGL'||item.ticker==='ARM'||item.ticker==='MRVL'||item.ticker==='COHR'||item.ticker==='TSLA'||item.ticker==='INTC'||item.ticker==='NOK'||item.ticker==='ONDS'||item.ticker==='AAPL'||item.ticker==='MSFT'||item.ticker==='META') ? '8px' : '0px'}; padding:6px 14px; background:rgba(56, 189, 248, 0.15); border:1px solid rgba(56, 189, 248, 0.3); color:#38bdf8; text-decoration:none; border-radius:8px; font-weight:700; font-size:0.85rem;">📄 在 GitHub 查看 ${item.ticker} Master 報告 Markdown</a>`}
           </p>
         </div>
       `;

@@ -27,7 +27,7 @@ OUTPUT_PATH = REPO_ROOT / "prices.json"
 # GOOG and does not track AMZN.
 DEFAULT_TICKERS = [
     "NVDA", "GOOG", "GOOGL", "AMZN", "ARM", "MRVL", "COHR", "TSLA",
-    "INTC", "NOK", "ONDS", "TSM", "AAPL", "MSFT", "META",
+    "INTC", "NOK", "ONDS", "TSM", "AAPL", "MSFT", "META", "AXTI",
     # Market proxy, needed to regress beta for a CAPM cost of equity.
     "SPY",
     # ETFs in user portfolio
