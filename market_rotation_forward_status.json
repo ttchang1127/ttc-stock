@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-07",
-  "a_snapshot_count": 44,
+  "history_as_of": "2026-12-08",
+  "a_snapshot_count": 45,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -922,7 +922,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-08",
+          "etf_return_pct": 1.1624,
+          "spy_return_pct": -3.7638,
+          "excess_pp": 4.9263,
+          "max_adverse_excess_pp": 0.0
         },
         "60d": {
           "status": "pending"
@@ -947,7 +952,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-08",
+          "etf_return_pct": -3.419,
+          "spy_return_pct": -3.7638,
+          "excess_pp": 0.3449,
+          "max_adverse_excess_pp": -1.7572
         },
         "60d": {
           "status": "pending"
@@ -1899,11 +1909,54 @@
         "60d": {
           "status": "pending"
         }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-08T23:34:44Z"
+    },
+    {
+      "id": "2026-12-08:sector:consumer-staples:confirmed_leading",
+      "signal_as_of": "2026-12-08",
+      "sector": "sector:consumer-staples",
+      "from_state": "cooling",
+      "state": "confirmed_leading",
+      "etf": "XLP",
+      "dataset_id": "sha256:fede1788bbe77456e2425f88f5554905e0d10788503417fcdd6299c9638eb36f",
+      "first_seen_at_utc": "2026-12-08T23:34:44Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-08:sector:health-care:early_improvement",
+      "signal_as_of": "2026-12-08",
+      "sector": "sector:health-care",
+      "from_state": "neutral_mixed",
+      "state": "early_improvement",
+      "etf": "XLV",
+      "dataset_id": "sha256:fede1788bbe77456e2425f88f5554905e0d10788503417fcdd6299c9638eb36f",
+      "first_seen_at_utc": "2026-12-08T23:34:44Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
       }
     }
   ],
-  "event_count": 70,
-  "matured_20d": 30,
+  "event_count": 72,
+  "matured_20d": 32,
   "matured_60d": 0,
   "status": "results_available",
   "price_source_status": "available"
