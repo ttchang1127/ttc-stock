@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-04",
-  "a_snapshot_count": 43,
+  "history_as_of": "2026-12-07",
+  "a_snapshot_count": 44,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -802,7 +802,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-07",
+          "etf_return_pct": -0.799,
+          "spy_return_pct": -2.3018,
+          "excess_pp": 1.5028,
+          "max_adverse_excess_pp": -0.7586
         },
         "60d": {
           "status": "pending"
@@ -827,7 +832,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-07",
+          "etf_return_pct": -2.0291,
+          "spy_return_pct": -2.3018,
+          "excess_pp": 0.2727,
+          "max_adverse_excess_pp": -1.5617
         },
         "60d": {
           "status": "pending"
@@ -852,7 +862,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-07",
+          "etf_return_pct": 0.2609,
+          "spy_return_pct": -2.3018,
+          "excess_pp": 2.5627,
+          "max_adverse_excess_pp": -1.9261
         },
         "60d": {
           "status": "pending"
@@ -877,7 +892,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-07",
+          "etf_return_pct": 2.0227,
+          "spy_return_pct": -2.3018,
+          "excess_pp": 4.3244,
+          "max_adverse_excess_pp": -1.7
         },
         "60d": {
           "status": "pending"
@@ -1720,7 +1740,10 @@
       "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
       "first_seen_at_utc": "2026-12-04T20:52:05Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-07",
+        "etf_adj_close": 62.4900016784668,
+        "spy_adj_close": 721.1400146484375
       },
       "outcomes": {
         "20d": {
@@ -1742,7 +1765,10 @@
       "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
       "first_seen_at_utc": "2026-12-04T20:52:05Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-07",
+        "etf_adj_close": 56.25,
+        "spy_adj_close": 721.1400146484375
       },
       "outcomes": {
         "20d": {
@@ -1764,7 +1790,10 @@
       "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
       "first_seen_at_utc": "2026-12-04T20:52:05Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-07",
+        "etf_adj_close": 185.33999633789062,
+        "spy_adj_close": 721.1400146484375
       },
       "outcomes": {
         "20d": {
@@ -1786,7 +1815,10 @@
       "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
       "first_seen_at_utc": "2026-12-04T20:52:05Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-07",
+        "etf_adj_close": 157.22999572753906,
+        "spy_adj_close": 721.1400146484375
       },
       "outcomes": {
         "20d": {
@@ -1808,7 +1840,10 @@
       "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
       "first_seen_at_utc": "2026-12-04T20:52:05Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-07",
+        "etf_adj_close": 51.720001220703125,
+        "spy_adj_close": 721.1400146484375
       },
       "outcomes": {
         "20d": {
@@ -1830,7 +1865,10 @@
       "dataset_id": "sha256:c82812113ec6c5fa57de1f10b84253e0dfb60dcedcf351b80e507bc454e825d4",
       "first_seen_at_utc": "2026-12-04T20:52:05Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-07",
+        "etf_adj_close": 44.189998626708984,
+        "spy_adj_close": 721.1400146484375
       },
       "outcomes": {
         "20d": {
@@ -1841,10 +1879,31 @@
         }
       },
       "eligibility_confirmed_at_utc": "2026-12-05T04:26:42Z"
+    },
+    {
+      "id": "2026-12-07:sector:utilities:confirmed_leading",
+      "signal_as_of": "2026-12-07",
+      "sector": "sector:utilities",
+      "from_state": "cooling",
+      "state": "confirmed_leading",
+      "etf": "XLU",
+      "dataset_id": "sha256:3302b85434a343be013dc9691fdb9c2dc967dc5dca4adb10e6bf5293e36375fb",
+      "first_seen_at_utc": "2026-12-08T08:17:36Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
     }
   ],
-  "event_count": 69,
-  "matured_20d": 26,
+  "event_count": 70,
+  "matured_20d": 30,
   "matured_60d": 0,
   "status": "results_available",
   "price_source_status": "available"
