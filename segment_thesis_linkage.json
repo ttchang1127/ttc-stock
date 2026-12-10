@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T11:01:28+00:00",
+  "updated_at": "2026-12-10T03:07:51+00:00",
   "tracked_count": 14,
   "counts": {
-    "support": 2,
+    "support": 1,
     "pressure": 0,
     "mixed": 1,
-    "needs_review": 11
+    "needs_review": 12
   },
   "methodology": {
     "scope": "14 家個股；ETF 不納入。只連結同公司、同一期已核對的分部資料與現有三項投資論點。",
@@ -24,16 +24,17 @@
       "basis": "運算平台營收（新口徑）",
       "source_date": "2026-08-26",
       "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027",
-      "signal": "support",
-      "label": "分部趨勢提供支持",
-      "score": 3,
-      "alignment": "支持既有論點",
-      "conclusion": "分部趨勢提供支持；支持既有論點。分部證據分數 +3/8，只調整 SEC 證據權重，不直接改寫投資論點總狀態。",
+      "signal": "needs_review",
+      "label": "新一期待覆核",
+      "score": 0,
+      "alignment": "先完成口徑／數字覆核，不改變既有論點",
+      "conclusion": "新一期待覆核；先完成口徑／數字覆核，不改變既有論點。分部證據分數 +0/8，只調整 SEC 證據權重，不直接改寫投資論點總狀態。",
       "comparable": true,
-      "pending_review": false,
+      "pending_review": true,
       "latest_change_summary": "相較前季未觸發重大分部轉折門檻。",
       "events": [],
       "evidence": [
+        "新一期尚未通過安全勾稽：單期分部輸入尚未更新到新季度。",
         "FY2027 Q2 已收錄分部合計 QoQ +17.9%、YoY —。",
         "相較前季未觸發既定的分部重大轉折門檻。"
       ],
@@ -73,7 +74,7 @@
         "下一季先確認分部名稱與 basis_id 是否相同；不同即切斷趨勢。",
         "核對主要成長驅動、分部占比與利益率是否連續兩期同向；單季變化不直接升降投資評等。"
       ],
-      "fingerprint": "a779fa46394503344e37"
+      "fingerprint": "c415d0764f1864c2c7e6"
     },
     {
       "ticker": "TSM",

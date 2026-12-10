@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-08",
-  "a_snapshot_count": 45,
+  "history_as_of": "2026-12-09",
+  "a_snapshot_count": 46,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -1900,7 +1900,10 @@
       "dataset_id": "sha256:3302b85434a343be013dc9691fdb9c2dc967dc5dca4adb10e6bf5293e36375fb",
       "first_seen_at_utc": "2026-12-08T08:17:36Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-09",
+        "etf_adj_close": 43.720001220703125,
+        "spy_adj_close": 724.75
       },
       "outcomes": {
         "20d": {
@@ -1955,9 +1958,72 @@
         }
       },
       "eligibility_confirmed_at_utc": "2026-12-09T07:43:48Z"
+    },
+    {
+      "id": "2026-12-09:sector:industrials:cooling",
+      "signal_as_of": "2026-12-09",
+      "sector": "sector:industrials",
+      "from_state": "confirmed_leading",
+      "state": "cooling",
+      "etf": "XLI",
+      "dataset_id": "sha256:11441ed976415eb8b55b7408660e8acc8981a2b6d082f9a3a3368d222426c876",
+      "first_seen_at_utc": "2026-12-10T03:02:33Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-09:sector:real-estate:neutral_mixed",
+      "signal_as_of": "2026-12-09",
+      "sector": "sector:real-estate",
+      "from_state": "confirmed_leading",
+      "state": "neutral_mixed",
+      "etf": "XLRE",
+      "dataset_id": "sha256:11441ed976415eb8b55b7408660e8acc8981a2b6d082f9a3a3368d222426c876",
+      "first_seen_at_utc": "2026-12-10T03:02:33Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-09:sector:utilities:neutral_mixed",
+      "signal_as_of": "2026-12-09",
+      "sector": "sector:utilities",
+      "from_state": "confirmed_leading",
+      "state": "neutral_mixed",
+      "etf": "XLU",
+      "dataset_id": "sha256:11441ed976415eb8b55b7408660e8acc8981a2b6d082f9a3a3368d222426c876",
+      "first_seen_at_utc": "2026-12-10T03:02:33Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
     }
   ],
-  "event_count": 72,
+  "event_count": 75,
   "matured_20d": 32,
   "matured_60d": 0,
   "status": "results_available",

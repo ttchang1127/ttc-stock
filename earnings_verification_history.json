@@ -1,18 +1,214 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:41:03+08:00",
-  "current_snapshot_id": "f4583cb1f86784c8",
-  "previous_snapshot_id": "acf19e394336f224",
-  "batch_id": "4097603065df",
-  "notify_count": 0,
+  "updated_at": "2026-12-10T11:08:02+08:00",
+  "current_snapshot_id": "986b57b5fccc60e0",
+  "previous_snapshot_id": "f4583cb1f86784c8",
+  "batch_id": "cc36a581d474",
+  "notify_count": 1,
   "critical_count": 0,
   "notification_policy": "首次建立比較基準，不發通知，也不回填不存在的財報前判斷；之後只通知財報前／後階段、新季度、官方指引、KPI 風險／改善、指引驗證與論點結論變化。每日倒數與未跨狀態的數值波動不通知。",
-  "notifications": [],
+  "notifications": [
+    {
+      "ticker": "NVDA",
+      "status": "changed",
+      "notify": true,
+      "label": "驗證狀態更新",
+      "direction": "neutral",
+      "kinds": [
+        "result",
+        "financial"
+      ],
+      "critical": false,
+      "reasons": [
+        "取得新季度 2026-10-25（10-Q）",
+        "毛利率：毛利率 YoY +2.6pp → 毛利率 YoY +1.4pp"
+      ]
+    }
+  ],
   "current": {
-    "snapshot_id": "f4583cb1f86784c8",
-    "captured_at": "2026-12-09T07:41:03+08:00",
-    "source_date": "2026-12-09",
+    "snapshot_id": "986b57b5fccc60e0",
+    "captured_at": "2026-12-10T11:08:02+08:00",
+    "source_date": "2026-12-10",
     "companies": {
+      "NVDA": {
+        "ticker": "NVDA",
+        "position": "holding",
+        "phase": "post_review_due",
+        "phase_label": "財報後 14 天核對期",
+        "next_earnings": {
+          "date": "2027-02-24",
+          "confidence": "estimated",
+          "source_label": "Yahoo Finance 行事曆",
+          "source_url": "https://finance.yahoo.com/quote/NVDA/calendar/",
+          "source_status": "fresh"
+        },
+        "guidance": {
+          "status": "available",
+          "note": null,
+          "rows": [
+            {
+              "period": "FY2027 Q2",
+              "metric": "營收",
+              "low": 89.18,
+              "high": 92.82,
+              "unit": "USD bn",
+              "source_date": "2026-05-20",
+              "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027"
+            },
+            {
+              "period": "FY2027 Q2",
+              "metric": "GAAP 毛利率",
+              "low": 74.4,
+              "high": 75.4,
+              "unit": "%",
+              "source_date": "2026-05-20",
+              "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027"
+            }
+          ]
+        },
+        "checkpoints": [
+          {
+            "topic": "管理層指引",
+            "question": "實際結果是否落在 FY2027 Q2 的官方指引區間？",
+            "why": "指引只能與相同期間、相同口徑的實績比較。"
+          },
+          {
+            "topic": "營運連續性",
+            "question": "營收、毛利率與營業利益率是否延續八季方向？",
+            "why": "單季驚喜可能只是季節性，需同時比較 QoQ 與 YoY。"
+          },
+          {
+            "topic": "現金與每股品質",
+            "question": "自由現金流是否改善，稀釋股數是否跨越 10% 風險門檻？",
+            "why": "成長若沒有轉成現金或被稀釋，股東實際受益可能下降。"
+          },
+          {
+            "topic": "論點：AI 加速運算需求維持高成長",
+            "question": "本季證據是否仍命中／接近失效條件：營收 YoY ≤ -5%，或營收連續至少 3 季下降。",
+            "why": "2026-07-26 營收 USD 96,221.0M，YoY +105.9%；連續 8 季上升。"
+          }
+        ],
+        "latest_result": {
+          "period_end": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "accession": "0001045810-26-000101",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+          "currency": "USD"
+        },
+        "kpis": [
+          {
+            "metric": "revenue",
+            "label": "營收",
+            "display": "amount",
+            "value": 115844000000.0,
+            "qoq": 20.393677055944124,
+            "yoy": 103.2136968038452,
+            "state": "improved",
+            "interpretation": "營收 YoY +103.2%"
+          },
+          {
+            "metric": "gross_margin",
+            "label": "毛利率",
+            "display": "percent",
+            "value": 0.748213114188046,
+            "qoq": -0.15400581963607163,
+            "yoy": 1.4097407069497137,
+            "state": "stable",
+            "interpretation": "毛利率 YoY +1.4pp"
+          },
+          {
+            "metric": "operating_margin",
+            "label": "營業利益率",
+            "display": "percent",
+            "value": 0.6691757881288629,
+            "qoq": 0.6804788035328246,
+            "yoy": 3.7487895626319268,
+            "state": "improved",
+            "interpretation": "營業利益率 YoY +3.7pp"
+          },
+          {
+            "metric": "free_cash_flow",
+            "label": "自由現金流",
+            "display": "amount",
+            "value": 43832000000.0,
+            "qoq": 104.82242990654207,
+            "yoy": 98.20031652724394,
+            "state": "improved",
+            "interpretation": "自由現金流為正"
+          },
+          {
+            "metric": "diluted_shares",
+            "label": "稀釋股數",
+            "display": "shares",
+            "value": 24186000000.0,
+            "qoq": -0.40765904879555004,
+            "yoy": -1.21308663154025,
+            "state": "stable",
+            "interpretation": "稀釋股數 YoY -1.2%"
+          }
+        ],
+        "completed_guidance": {
+          "period": "FY2027 Q1",
+          "period_end": "2026-04-26",
+          "low": 76.44,
+          "high": 79.56,
+          "actual": 81.615,
+          "guidance_date": "2026-02-25",
+          "guidance_source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+          "metric": "營收",
+          "unit": "USD bn",
+          "comparison_basis": "公司發布的下一季營收中點 ±2%；表內已換算成上下限。",
+          "outcome": "above",
+          "outcome_label": "高於指引",
+          "vs_midpoint_pct": 4.6346153846153815
+        },
+        "thesis": {
+          "status": "maintained",
+          "label": "論點維持",
+          "items": [
+            {
+              "id": "ai_growth",
+              "title": "AI 加速運算需求維持高成長",
+              "status": "supported",
+              "label": "支持",
+              "evidence": "2026-07-26 營收 USD 96,221.0M，YoY +105.9%；連續 8 季上升。",
+              "invalidation": "營收 YoY ≤ -5%，或營收連續至少 3 季下降。"
+            },
+            {
+              "id": "pricing_moat",
+              "title": "平台與軟體生態維持定價能力",
+              "status": "supported",
+              "label": "支持",
+              "evidence": "2026-07-26 毛利率 75.0%，YoY +2.6pp；未形成連續方向。",
+              "invalidation": "毛利率低於 55%，或連續至少 3 季顯著下降。"
+            },
+            {
+              "id": "cash_per_share",
+              "title": "成長能轉化為每股現金流",
+              "status": "supported",
+              "label": "支持",
+              "evidence": "2026-07-26 FCF USD 21,400.0M（連續 8 季為正）；稀釋股數 YoY -1.0%。",
+              "invalidation": "FCF 連續至少 4 季為負，或稀釋股數 YoY ≥ 10%。"
+            }
+          ]
+        },
+        "comparison": {
+          "status": "changed",
+          "notify": true,
+          "label": "驗證狀態更新",
+          "direction": "neutral",
+          "kinds": [
+            "result",
+            "financial"
+          ],
+          "critical": false,
+          "reasons": [
+            "取得新季度 2026-10-25（10-Q）",
+            "毛利率：毛利率 YoY +2.6pp → 毛利率 YoY +1.4pp"
+          ]
+        }
+      },
       "MRVL": {
         "ticker": "MRVL",
         "position": "holding",
@@ -186,19 +382,10 @@
           ]
         },
         "comparison": {
-          "status": "changed",
-          "notify": true,
-          "label": "驗證狀態更新",
-          "direction": "neutral",
-          "kinds": [
-            "result",
-            "financial"
-          ],
-          "critical": false,
-          "reasons": [
-            "取得新季度 2026-10-31（10-Q）",
-            "毛利率：毛利率 YoY +2.8pp → 毛利率 YoY +1.3pp"
-          ]
+          "status": "unchanged",
+          "notify": false,
+          "label": "沒有需通知的實質變化",
+          "reasons": []
         }
       },
       "INTC": {
@@ -1139,176 +1326,6 @@
               "status": "supported",
               "label": "支持",
               "evidence": "2026-06-30 FCF USD 705.0M（連續 7 季為正）；稀釋股數 YoY +1.2%。",
-              "invalidation": "FCF 連續至少 4 季為負，或稀釋股數 YoY ≥ 10%。"
-            }
-          ]
-        },
-        "comparison": {
-          "status": "unchanged",
-          "notify": false,
-          "label": "沒有需通知的實質變化",
-          "reasons": []
-        }
-      },
-      "NVDA": {
-        "ticker": "NVDA",
-        "position": "holding",
-        "phase": "scheduled_later",
-        "phase_label": "已知日期，尚未進入 30 天",
-        "next_earnings": {
-          "date": "2027-02-24",
-          "confidence": "estimated",
-          "source_label": "Yahoo Finance 行事曆",
-          "source_url": "https://finance.yahoo.com/quote/NVDA/calendar/",
-          "source_status": "fresh"
-        },
-        "guidance": {
-          "status": "available",
-          "note": null,
-          "rows": [
-            {
-              "period": "FY2027 Q2",
-              "metric": "營收",
-              "low": 89.18,
-              "high": 92.82,
-              "unit": "USD bn",
-              "source_date": "2026-05-20",
-              "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027"
-            },
-            {
-              "period": "FY2027 Q2",
-              "metric": "GAAP 毛利率",
-              "low": 74.4,
-              "high": 75.4,
-              "unit": "%",
-              "source_date": "2026-05-20",
-              "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027"
-            }
-          ]
-        },
-        "checkpoints": [
-          {
-            "topic": "管理層指引",
-            "question": "實際結果是否落在 FY2027 Q2 的官方指引區間？",
-            "why": "指引只能與相同期間、相同口徑的實績比較。"
-          },
-          {
-            "topic": "營運連續性",
-            "question": "營收、毛利率與營業利益率是否延續八季方向？",
-            "why": "單季驚喜可能只是季節性，需同時比較 QoQ 與 YoY。"
-          },
-          {
-            "topic": "現金與每股品質",
-            "question": "自由現金流是否改善，稀釋股數是否跨越 10% 風險門檻？",
-            "why": "成長若沒有轉成現金或被稀釋，股東實際受益可能下降。"
-          },
-          {
-            "topic": "論點：AI 加速運算需求維持高成長",
-            "question": "本季證據是否仍命中／接近失效條件：營收 YoY ≤ -5%，或營收連續至少 3 季下降。",
-            "why": "2026-07-26 營收 USD 96,221.0M，YoY +105.9%；連續 8 季上升。"
-          }
-        ],
-        "latest_result": {
-          "period_end": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "accession": "0001045810-26-000075",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html",
-          "currency": "USD"
-        },
-        "kpis": [
-          {
-            "metric": "revenue",
-            "label": "營收",
-            "display": "amount",
-            "value": 96221000000.0,
-            "qoq": 17.896220057587463,
-            "yoy": 105.85114348672526,
-            "state": "improved",
-            "interpretation": "營收 YoY +105.9%"
-          },
-          {
-            "metric": "gross_margin",
-            "label": "毛利率",
-            "display": "percent",
-            "value": 0.7497531723844068,
-            "qoq": 0.04178786271317181,
-            "yoy": 2.5516388266998757,
-            "state": "improved",
-            "interpretation": "毛利率 YoY +2.6pp"
-          },
-          {
-            "metric": "operating_margin",
-            "label": "營業利益率",
-            "display": "percent",
-            "value": 0.6623710000935347,
-            "qoq": 0.6413149208280733,
-            "yoy": 5.3937651784697005,
-            "state": "improved",
-            "interpretation": "營業利益率 YoY +5.4pp"
-          },
-          {
-            "metric": "free_cash_flow",
-            "label": "自由現金流",
-            "display": "amount",
-            "value": 21400000000.0,
-            "qoq": -55.95529668429826,
-            "yoy": 58.871566443949504,
-            "state": "improved",
-            "interpretation": "自由現金流為正"
-          },
-          {
-            "metric": "diluted_shares",
-            "label": "稀釋股數",
-            "display": "shares",
-            "value": 24285000000.0,
-            "qoq": -0.4345865278176375,
-            "yoy": -1.0068481982716482,
-            "state": "stable",
-            "interpretation": "稀釋股數 YoY -1.0%"
-          }
-        ],
-        "completed_guidance": {
-          "period": "FY2027 Q1",
-          "period_end": "2026-04-26",
-          "low": 76.44,
-          "high": 79.56,
-          "actual": 81.615,
-          "guidance_date": "2026-02-25",
-          "guidance_source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
-          "metric": "營收",
-          "unit": "USD bn",
-          "comparison_basis": "公司發布的下一季營收中點 ±2%；表內已換算成上下限。",
-          "outcome": "above",
-          "outcome_label": "高於指引",
-          "vs_midpoint_pct": 4.6346153846153815
-        },
-        "thesis": {
-          "status": "maintained",
-          "label": "論點維持",
-          "items": [
-            {
-              "id": "ai_growth",
-              "title": "AI 加速運算需求維持高成長",
-              "status": "supported",
-              "label": "支持",
-              "evidence": "2026-07-26 營收 USD 96,221.0M，YoY +105.9%；連續 8 季上升。",
-              "invalidation": "營收 YoY ≤ -5%，或營收連續至少 3 季下降。"
-            },
-            {
-              "id": "pricing_moat",
-              "title": "平台與軟體生態維持定價能力",
-              "status": "supported",
-              "label": "支持",
-              "evidence": "2026-07-26 毛利率 75.0%，YoY +2.6pp；未形成連續方向。",
-              "invalidation": "毛利率低於 55%，或連續至少 3 季顯著下降。"
-            },
-            {
-              "id": "cash_per_share",
-              "title": "成長能轉化為每股現金流",
-              "status": "supported",
-              "label": "支持",
-              "evidence": "2026-07-26 FCF USD 21,400.0M（連續 8 季為正）；稀釋股數 YoY -1.0%。",
               "invalidation": "FCF 連續至少 4 季為負，或稀釋股數 YoY ≥ 10%。"
             }
           ]
@@ -2296,6 +2313,30 @@
     }
   },
   "history": [
+    {
+      "snapshot_id": "986b57b5fccc60e0",
+      "captured_at": "2026-12-10T11:08:02+08:00",
+      "source_date": "2026-12-10",
+      "notify_count": 1,
+      "notifications": [
+        {
+          "ticker": "NVDA",
+          "status": "changed",
+          "notify": true,
+          "label": "驗證狀態更新",
+          "direction": "neutral",
+          "kinds": [
+            "result",
+            "financial"
+          ],
+          "critical": false,
+          "reasons": [
+            "取得新季度 2026-10-25（10-Q）",
+            "毛利率：毛利率 YoY +2.6pp → 毛利率 YoY +1.4pp"
+          ]
+        }
+      ]
+    },
     {
       "snapshot_id": "f4583cb1f86784c8",
       "captured_at": "2026-12-02T19:01:40+08:00",
@@ -3305,7 +3346,7 @@
       "cycle_id": "a7a99734d4957a74a265",
       "ticker": "NVDA",
       "position": "holding",
-      "status": "waiting_result",
+      "status": "completed",
       "scheduled_earnings_date": "2026-11-17",
       "latest_scheduled_earnings_date": "2026-11-17",
       "schedule_revisions": [],
@@ -3481,8 +3522,118 @@
           }
         }
       },
-      "post": null,
-      "differences": []
+      "post": {
+        "captured_at": "2026-12-10T11:08:02+08:00",
+        "latest_result": {
+          "period_end": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "accession": "0001045810-26-000101",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+          "currency": "USD"
+        },
+        "kpis": [
+          {
+            "metric": "revenue",
+            "label": "營收",
+            "display": "amount",
+            "value": 115844000000.0,
+            "qoq": 20.393677055944124,
+            "yoy": 103.2136968038452,
+            "state": "improved",
+            "interpretation": "營收 YoY +103.2%"
+          },
+          {
+            "metric": "gross_margin",
+            "label": "毛利率",
+            "display": "percent",
+            "value": 0.748213114188046,
+            "qoq": -0.15400581963607163,
+            "yoy": 1.4097407069497137,
+            "state": "stable",
+            "interpretation": "毛利率 YoY +1.4pp"
+          },
+          {
+            "metric": "operating_margin",
+            "label": "營業利益率",
+            "display": "percent",
+            "value": 0.6691757881288629,
+            "qoq": 0.6804788035328246,
+            "yoy": 3.7487895626319268,
+            "state": "improved",
+            "interpretation": "營業利益率 YoY +3.7pp"
+          },
+          {
+            "metric": "free_cash_flow",
+            "label": "自由現金流",
+            "display": "amount",
+            "value": 43832000000.0,
+            "qoq": 104.82242990654207,
+            "yoy": 98.20031652724394,
+            "state": "improved",
+            "interpretation": "自由現金流為正"
+          },
+          {
+            "metric": "diluted_shares",
+            "label": "稀釋股數",
+            "display": "shares",
+            "value": 24186000000.0,
+            "qoq": -0.40765904879555004,
+            "yoy": -1.21308663154025,
+            "state": "stable",
+            "interpretation": "稀釋股數 YoY -1.2%"
+          }
+        ],
+        "completed_guidance": {
+          "period": "FY2027 Q1",
+          "period_end": "2026-04-26",
+          "low": 76.44,
+          "high": 79.56,
+          "actual": 81.615,
+          "guidance_date": "2026-02-25",
+          "guidance_source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+          "metric": "營收",
+          "unit": "USD bn",
+          "comparison_basis": "公司發布的下一季營收中點 ±2%；表內已換算成上下限。",
+          "outcome": "above",
+          "outcome_label": "高於指引",
+          "vs_midpoint_pct": 4.6346153846153815
+        },
+        "thesis": {
+          "status": "maintained",
+          "label": "論點維持",
+          "items": [
+            {
+              "id": "ai_growth",
+              "title": "AI 加速運算需求維持高成長",
+              "status": "supported",
+              "label": "支持",
+              "evidence": "2026-07-26 營收 USD 96,221.0M，YoY +105.9%；連續 8 季上升。",
+              "invalidation": "營收 YoY ≤ -5%，或營收連續至少 3 季下降。"
+            },
+            {
+              "id": "pricing_moat",
+              "title": "平台與軟體生態維持定價能力",
+              "status": "supported",
+              "label": "支持",
+              "evidence": "2026-07-26 毛利率 75.0%，YoY +2.6pp；未形成連續方向。",
+              "invalidation": "毛利率低於 55%，或連續至少 3 季顯著下降。"
+            },
+            {
+              "id": "cash_per_share",
+              "title": "成長能轉化為每股現金流",
+              "status": "supported",
+              "label": "支持",
+              "evidence": "2026-07-26 FCF USD 21,400.0M（連續 8 季為正）；稀釋股數 YoY -1.0%。",
+              "invalidation": "FCF 連續至少 4 季為負，或稀釋股數 YoY ≥ 10%。"
+            }
+          ]
+        }
+      },
+      "differences": [
+        "取得新季度 2026-10-25（10-Q）",
+        "毛利率：毛利率 YoY +2.6pp → 毛利率 YoY +1.4pp"
+      ]
     },
     {
       "cycle_id": "8dbf0fad93a323912250",

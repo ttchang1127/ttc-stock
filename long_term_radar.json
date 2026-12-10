@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-10",
   "source_dates": {
-    "quarterly_generated": "2026-12-02T11:01:28+00:00",
-    "financial_health_generated": "2026-12-09T07:48:45+00:00",
-    "valuation_generated": "2026-12-09T07:48:45+00:00",
+    "quarterly_generated": "2026-12-10T03:07:51+00:00",
+    "financial_health_generated": "2026-12-10T03:07:51+00:00",
+    "valuation_generated": "2026-12-10T03:07:51+00:00",
     "guidance_as_of": "2026-08-16",
     "thesis_updated": "2026-11-04T11:50:37+00:00",
-    "capital_allocation_updated": "2026-12-02T11:01:25+00:00"
+    "capital_allocation_updated": "2026-12-10T03:07:48+00:00"
   },
   "tracked_count": 14,
   "methodology": {
@@ -52,15 +52,15 @@
       "data_ticker": "NVDA",
       "name": "NVIDIA CORP",
       "position": "holding",
-      "latest_period": "2026-07-26",
+      "latest_period": "2026-10-25",
       "score_basis": {
-        "quarterly_period": "2026-07-26",
-        "quarterly_filed": "2026-08-26",
+        "quarterly_period": "2026-10-25",
+        "quarterly_filed": "2026-12-09",
         "annual_period": "2026-01-25",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
-      "overall_score": 87,
+      "overall_score": 88,
       "overall_label": "長期體質強",
       "coverage": {
         "known": 7,
@@ -80,8 +80,8 @@
             {
               "id": "revenue_yoy",
               "label": "最近一季營收 YoY",
-              "value": 1.0585114348672526,
-              "display": "+105.9%",
+              "value": 1.032136968038452,
+              "display": "+103.2%",
               "score": 100,
               "weight": 1.5,
               "source": "quarterly_financials.json",
@@ -90,8 +90,8 @@
             {
               "id": "revenue_cagr_3y",
               "label": "季度營收三年 CAGR",
-              "value": 0.9241414209659231,
-              "display": "+92.4%",
+              "value": 0.8559735551092031,
+              "display": "+85.6%",
               "score": 100,
               "weight": 1,
               "source": "quarterly_financials.json",
@@ -112,7 +112,7 @@
         {
           "id": "profitability",
           "label": "獲利能力與護城河",
-          "score": 92,
+          "score": 91,
           "coverage": {
             "known": 4,
             "total": 4
@@ -121,8 +121,8 @@
             {
               "id": "gross_margin",
               "label": "最新毛利率",
-              "value": 0.7497531723844068,
-              "display": "75.0%",
+              "value": 0.748213114188046,
+              "display": "74.8%",
               "score": 95,
               "weight": 1,
               "source": "quarterly_financials.json",
@@ -131,8 +131,8 @@
             {
               "id": "operating_margin",
               "label": "最新營業利益率",
-              "value": 0.6623710000935347,
-              "display": "66.2%",
+              "value": 0.6691757881288629,
+              "display": "66.9%",
               "score": 100,
               "weight": 1.25,
               "source": "quarterly_financials.json",
@@ -141,9 +141,9 @@
             {
               "id": "gross_margin_yoy",
               "label": "毛利率 YoY 變化",
-              "value": 0.025516388266998757,
-              "display": "+2.6pp",
-              "score": 68,
+              "value": 0.014097407069497137,
+              "display": "+1.4pp",
+              "score": 62,
               "weight": 1,
               "source": "quarterly_financials.json",
               "note": "百分點變化；改善不代表絕對毛利率已足夠。"
@@ -163,7 +163,7 @@
         {
           "id": "cash_flow",
           "label": "現金流品質",
-          "score": 72,
+          "score": 78,
           "coverage": {
             "known": 4,
             "total": 4
@@ -172,9 +172,9 @@
             {
               "id": "quarterly_fcf_margin",
               "label": "最新季度 FCF 利潤率",
-              "value": 0.22240467257667246,
-              "display": "22.2%",
-              "score": 75,
+              "value": 0.3783709126066089,
+              "display": "37.8%",
+              "score": 93,
               "weight": 1.5,
               "source": "quarterly_financials.json",
               "note": "自由現金流除以同季營收。"
@@ -337,7 +337,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 60,
+          "score": 59,
           "coverage": {
             "known": 3,
             "total": 3
@@ -346,9 +346,9 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": 0.1744,
-              "display": "+17.4%",
-              "score": 69,
+              "value": 0.1531,
+              "display": "+15.3%",
+              "score": 67,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "正值代表 DCF 中位估值高於現價；結果高度依賴成長與 WACC 假設。"
@@ -356,9 +356,9 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.030602992701844783,
-              "display": "3.1%",
-              "score": 46,
+              "value": 0.030045651269105963,
+              "display": "3.0%",
+              "score": 45,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "常態化自由現金流除以目前市值。"
@@ -366,9 +366,9 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 26.5,
-              "display": "26.5x",
-              "score": 68,
+              "value": 27.1,
+              "display": "27.1x",
+              "score": 67,
               "weight": 1,
               "source": "valuation.json",
               "note": "負 EPS 不顯示本益比；高成長公司仍須搭配成長率判讀。"
@@ -380,12 +380,12 @@
         "basis": "五項季度指標最多八季；財務壓力使用最多四個會計年度。這些是實際數值趨勢，不是歷史雷達分數。",
         "summary": {
           "counts": {
-            "improving": 4,
-            "stable": 0,
+            "improving": 3,
+            "stable": 1,
             "deteriorating": 2,
             "unknown": 0
           },
-          "strongest_improvement": "營收成長",
+          "strongest_improvement": "營業利益率",
           "main_deterioration": "財務壓力（年度）",
           "level_counts": {
             "healthy": 6,
@@ -400,11 +400,11 @@
             "id": "revenue_yoy",
             "label": "營收成長",
             "frequency": "quarterly",
-            "state": "improving",
-            "state_label": "改善",
-            "latest_display": "+105.9%",
-            "change_display": "較前季 YoY +20.6pp",
-            "signal_strength": 10.312,
+            "state": "deteriorating",
+            "state_label": "惡化",
+            "latest_display": "+103.2%",
+            "change_display": "較前季 YoY -2.6pp",
+            "signal_strength": -1.319,
             "current_level": {
               "state": "healthy",
               "label": "高成長，留意低基期",
@@ -413,15 +413,10 @@
             "history_position": {
               "state": "favorable",
               "label": "近 8 季較有利位置",
-              "percentile": 100
+              "percentile": 86
             },
             "note": "最多八季營收年增率；箭頭比較本季 YoY 與前季 YoY，判斷成長加速或減速。",
             "points": [
-              {
-                "period": "2024-10-27",
-                "value": 0.9360927152317882,
-                "display": "+93.6%"
-              },
               {
                 "period": "2025-01-26",
                 "value": 0.7794417047459621,
@@ -456,6 +451,11 @@
                 "period": "2026-07-26",
                 "value": 1.0585114348672526,
                 "display": "+105.9%"
+              },
+              {
+                "period": "2026-10-25",
+                "value": 1.032136968038452,
+                "display": "+103.2%"
               }
             ]
           },
@@ -465,26 +465,21 @@
             "frequency": "quarterly",
             "state": "improving",
             "state_label": "改善",
-            "latest_display": "75.0%",
-            "change_display": "較去年同期 +2.6pp",
-            "signal_strength": 2.552,
+            "latest_display": "74.8%",
+            "change_display": "較去年同期 +1.4pp",
+            "signal_strength": 1.41,
             "current_level": {
               "state": "healthy",
               "label": "毛利率 ≥40%",
               "basis": "40%／20% 是跨公司初篩線，不取代同產業比較；旁列自身歷史位置補充判讀。"
             },
             "history_position": {
-              "state": "favorable",
-              "label": "近 8 季較有利位置",
-              "percentile": 86
+              "state": "neutral",
+              "label": "近 8 季中段位置",
+              "percentile": 57
             },
             "note": "最多八季實際比率；箭頭以最新季對去年同期的百分點變化判定。",
             "points": [
-              {
-                "period": "2024-10-27",
-                "value": 0.7455675275069836,
-                "display": "74.6%"
-              },
               {
                 "period": "2025-01-26",
                 "value": 0.7302890849457171,
@@ -519,6 +514,11 @@
                 "period": "2026-07-26",
                 "value": 0.7497531723844068,
                 "display": "75.0%"
+              },
+              {
+                "period": "2026-10-25",
+                "value": 0.748213114188046,
+                "display": "74.8%"
               }
             ]
           },
@@ -528,9 +528,9 @@
             "frequency": "quarterly",
             "state": "improving",
             "state_label": "改善",
-            "latest_display": "66.2%",
-            "change_display": "較去年同期 +5.4pp",
-            "signal_strength": 5.394,
+            "latest_display": "66.9%",
+            "change_display": "較去年同期 +3.7pp",
+            "signal_strength": 3.749,
             "current_level": {
               "state": "healthy",
               "label": "營業利益率 ≥15%",
@@ -543,11 +543,6 @@
             },
             "note": "最多八季實際比率；箭頭以最新季對去年同期的百分點變化判定。",
             "points": [
-              {
-                "period": "2024-10-27",
-                "value": 0.6233681090017673,
-                "display": "62.3%"
-              },
               {
                 "period": "2025-01-26",
                 "value": 0.6110701482291322,
@@ -582,6 +577,11 @@
                 "period": "2026-07-26",
                 "value": 0.6623710000935347,
                 "display": "66.2%"
+              },
+              {
+                "period": "2026-10-25",
+                "value": 0.6691757881288629,
+                "display": "66.9%"
               }
             ]
           },
@@ -589,11 +589,11 @@
             "id": "fcf_margin",
             "label": "FCF 利潤率",
             "frequency": "quarterly",
-            "state": "deteriorating",
-            "state_label": "惡化",
-            "latest_display": "22.2%",
-            "change_display": "較去年同期 -6.6pp",
-            "signal_strength": -3.288,
+            "state": "stable",
+            "state_label": "持平",
+            "latest_display": "37.8%",
+            "change_display": "較去年同期 -1.0pp",
+            "signal_strength": -0.479,
             "current_level": {
               "state": "healthy",
               "label": "FCF 利潤率 ≥10%",
@@ -602,15 +602,10 @@
             "history_position": {
               "state": "unfavorable",
               "label": "近 8 季較不利位置",
-              "percentile": 0
+              "percentile": 29
             },
             "note": "最多八季自由現金流除以同季營收；現金流季間波動較大，以 2pp 作為方向門檻。",
             "points": [
-              {
-                "period": "2024-10-27",
-                "value": 0.47927712217091384,
-                "display": "47.9%"
-              },
               {
                 "period": "2025-01-26",
                 "value": 0.3954132872289034,
@@ -645,6 +640,11 @@
                 "period": "2026-07-26",
                 "value": 0.22240467257667246,
                 "display": "22.2%"
+              },
+              {
+                "period": "2026-10-25",
+                "value": 0.3783709126066089,
+                "display": "37.8%"
               }
             ]
           },
@@ -654,26 +654,21 @@
             "frequency": "quarterly",
             "state": "improving",
             "state_label": "改善",
-            "latest_display": "-1.0%",
-            "change_display": "YoY -1.0%；股數下降較有利",
-            "signal_strength": 2.014,
+            "latest_display": "-1.2%",
+            "change_display": "YoY -1.2%；股數下降較有利",
+            "signal_strength": 2.426,
             "current_level": {
               "state": "healthy",
               "label": "股數未增加",
               "basis": "0%／2% 區分未稀釋、輕度稀釋與需留意的股東權益稀釋。"
             },
             "history_position": {
-              "state": "neutral",
-              "label": "近 6 季中段位置",
-              "percentile": 40
+              "state": "favorable",
+              "label": "近 6 季較有利位置",
+              "percentile": 80
             },
             "note": "最多八季稀釋加權平均股數年增率；採反向判讀，股數下降為改善。",
             "points": [
-              {
-                "period": "2024-10-27",
-                "value": -0.006655974338412141,
-                "display": "-0.7%"
-              },
               {
                 "period": "2025-01-26",
                 "value": null,
@@ -708,6 +703,11 @@
                 "period": "2026-07-26",
                 "value": -0.010068481982716482,
                 "display": "-1.0%"
+              },
+              {
+                "period": "2026-10-25",
+                "value": -0.0121308663154025,
+                "display": "-1.2%"
               }
             ]
           },
@@ -779,8 +779,8 @@
         "quarterly_period": "2026-06-30",
         "quarterly_filed": "2026-07-16",
         "annual_period": "2025-12-31",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 81,
       "overall_label": "長期體質強",
@@ -1059,7 +1059,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 36,
+          "score": 35,
           "coverage": {
             "known": 3,
             "total": 3
@@ -1068,9 +1068,9 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.2893,
-              "display": "-28.9%",
-              "score": 21,
+              "value": -0.2972,
+              "display": "-29.7%",
+              "score": 20,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "正值代表 DCF 中位估值高於現價；結果高度依賴成長與 WACC 假設。"
@@ -1078,7 +1078,7 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.016250051520236772,
+              "value": 0.016069669903912204,
               "display": "1.6%",
               "score": 31,
               "weight": 1.25,
@@ -1088,8 +1088,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 32.4,
-              "display": "32.4x",
+              "value": 32.8,
+              "display": "32.8x",
               "score": 60,
               "weight": 1,
               "source": "valuation.json",
@@ -1490,8 +1490,8 @@
         "quarterly_period": "2026-09-30",
         "quarterly_filed": "2026-10-28",
         "annual_period": "2026-06-30",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 80,
       "overall_label": "長期體質強",
@@ -1770,7 +1770,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 56,
+          "score": 57,
           "coverage": {
             "known": 3,
             "total": 3
@@ -1779,9 +1779,9 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": 0.049,
-              "display": "+4.9%",
-              "score": 59,
+              "value": 0.0925,
+              "display": "+9.2%",
+              "score": 62,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "正值代表 DCF 中位估值高於現價；結果高度依賴成長與 WACC 假設。"
@@ -1789,9 +1789,9 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.027306605170553538,
-              "display": "2.7%",
-              "score": 42,
+              "value": 0.028439087714808294,
+              "display": "2.8%",
+              "score": 43,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "常態化自由現金流除以目前市值。"
@@ -1799,9 +1799,9 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 26.6,
-              "display": "26.6x",
-              "score": 68,
+              "value": 25.5,
+              "display": "25.5x",
+              "score": 69,
               "weight": 1,
               "source": "valuation.json",
               "note": "負 EPS 不顯示本益比；高成長公司仍須搭配成長率判讀。"
@@ -2201,8 +2201,8 @@
         "quarterly_period": "2026-09-30",
         "quarterly_filed": "2026-10-22",
         "annual_period": "2025-12-31",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 78,
       "overall_label": "長期體質穩健",
@@ -2481,7 +2481,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 68,
+          "score": 69,
           "coverage": {
             "known": 3,
             "total": 3
@@ -2490,9 +2490,9 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": 0.4557,
-              "display": "+45.6%",
-              "score": 87,
+              "value": 0.4769,
+              "display": "+47.7%",
+              "score": 89,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "正值代表 DCF 中位估值高於現價；結果高度依賴成長與 WACC 假設。"
@@ -2500,7 +2500,7 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.035515238502710676,
+              "value": 0.03603064769516521,
               "display": "3.6%",
               "score": 51,
               "weight": 1.25,
@@ -2510,8 +2510,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 28.1,
-              "display": "28.1x",
+              "value": 27.7,
+              "display": "27.7x",
               "score": 66,
               "weight": 1,
               "source": "valuation.json",
@@ -2920,8 +2920,8 @@
         "quarterly_period": "2026-09-26",
         "quarterly_filed": "2026-11-03",
         "annual_period": "2026-09-26",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 71,
       "overall_label": "長期體質穩健",
@@ -3209,8 +3209,8 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.3791,
-              "display": "-37.9%",
+              "value": -0.376,
+              "display": "-37.6%",
               "score": 12,
               "weight": 1.25,
               "source": "valuation.json",
@@ -3219,7 +3219,7 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.025037970356499063,
+              "value": 0.02516448577715529,
               "display": "2.5%",
               "score": 40,
               "weight": 1.25,
@@ -3229,8 +3229,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 39.4,
-              "display": "39.4x",
+              "value": 39.2,
+              "display": "39.2x",
               "score": 51,
               "weight": 1,
               "source": "valuation.json",
@@ -3637,8 +3637,8 @@
         "quarterly_period": "2026-09-30",
         "quarterly_filed": "2026-10-30",
         "annual_period": "2025-12-31",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 63,
       "overall_label": "優劣混合，需聚焦弱項",
@@ -3926,17 +3926,17 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.775,
-              "display": "-77.5%",
+              "value": -0.7734,
+              "display": "-77.3%",
               "score": null,
               "weight": 1.25,
               "source": "valuation.json",
-              "note": "中位數 $58.36 與現價 $259.43 相差 -78%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+              "note": "中位數 $58.36 與現價 $257.55 相差 -77%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
             },
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.007956959070644148,
+              "value": 0.008015041318956364,
               "display": "0.8%",
               "score": 23,
               "weight": 1.25,
@@ -3946,8 +3946,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 36.2,
-              "display": "36.2x",
+              "value": 35.9,
+              "display": "35.9x",
               "score": 55,
               "weight": 1,
               "source": "valuation.json",
@@ -4342,7 +4342,7 @@
         {
           "source": "valuation.json",
           "label": "DCF 可信度",
-          "detail": "中位數 $58.36 與現價 $259.43 相差 -78%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+          "detail": "中位數 $58.36 與現價 $257.55 相差 -77%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
         }
       ]
     },
@@ -4356,8 +4356,8 @@
         "quarterly_period": "2026-09-30",
         "quarterly_filed": "2026-11-04",
         "annual_period": "2026-03-31",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 70,
       "overall_label": "長期體質穩健",
@@ -4636,7 +4636,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 13,
+          "score": 12,
           "coverage": {
             "known": 2,
             "total": 3
@@ -4645,17 +4645,17 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.8886,
-              "display": "-88.9%",
+              "value": -0.8939,
+              "display": "-89.4%",
               "score": null,
               "weight": 1.25,
               "source": "valuation.json",
-              "note": "中位數 $17.09 與現價 $153.43 相差 -89%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+              "note": "中位數 $17.09 與現價 $161.14 相差 -89%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
             },
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.005996643448436373,
+              "value": 0.005709724489844811,
               "display": "0.6%",
               "score": 21,
               "weight": 1.25,
@@ -4665,9 +4665,9 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 181.3,
-              "display": "181.3x",
-              "score": 2,
+              "value": 190.4,
+              "display": "190.4x",
+              "score": 1,
               "weight": 1,
               "source": "valuation.json",
               "note": "負 EPS 不顯示本益比；高成長公司仍須搭配成長率判讀。"
@@ -5064,7 +5064,7 @@
         {
           "source": "valuation.json",
           "label": "DCF 可信度",
-          "detail": "中位數 $17.09 與現價 $153.43 相差 -89%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+          "detail": "中位數 $17.09 與現價 $161.14 相差 -89%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
         }
       ]
     },
@@ -5078,8 +5078,8 @@
         "quarterly_period": "2026-09-30",
         "quarterly_filed": "2026-11-12",
         "annual_period": "2025-12-31",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 38,
       "overall_label": "長期風險偏高",
@@ -5377,8 +5377,8 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": -0.01809483528683198,
-              "display": "-1.8%",
+              "value": -0.01734820373373454,
+              "display": "-1.7%",
               "score": 10,
               "weight": 1.25,
               "source": "valuation.json",
@@ -5829,8 +5829,8 @@
         "quarterly_period": "2026-09-30",
         "quarterly_filed": "2026-10-22",
         "annual_period": "2025-12-31",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 51,
       "overall_label": "優劣混合，需聚焦弱項",
@@ -6118,17 +6118,17 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.759,
-              "display": "-75.9%",
+              "value": -0.7482,
+              "display": "-74.8%",
               "score": null,
               "weight": 1.25,
               "source": "valuation.json",
-              "note": "中位數 $87.90 與現價 $364.70 相差 -76%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+              "note": "中位數 $87.90 與現價 $349.02 相差 -75%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
             },
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.0050630003709405125,
+              "value": 0.005290459673606112,
               "display": "0.5%",
               "score": 20,
               "weight": 1.25,
@@ -6138,8 +6138,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 333.8,
-              "display": "333.8x",
+              "value": 319.4,
+              "display": "319.4x",
               "score": 0,
               "weight": 1,
               "source": "valuation.json",
@@ -6540,7 +6540,7 @@
         {
           "source": "valuation.json",
           "label": "DCF 可信度",
-          "detail": "中位數 $87.90 與現價 $364.70 相差 -76%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+          "detail": "中位數 $87.90 與現價 $349.02 相差 -75%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
         }
       ]
     },
@@ -6554,8 +6554,8 @@
         "quarterly_period": "2026-09-30",
         "quarterly_filed": "2026-10-29",
         "annual_period": "2025-12-31",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 72,
       "overall_label": "長期體質穩健",
@@ -6834,7 +6834,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 57,
+          "score": 58,
           "coverage": {
             "known": 3,
             "total": 3
@@ -6843,9 +6843,9 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": 0.1178,
-              "display": "+11.8%",
-              "score": 64,
+              "value": 0.1237,
+              "display": "+12.4%",
+              "score": 65,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "正值代表 DCF 中位估值高於現價；結果高度依賴成長與 WACC 假設。"
@@ -6853,7 +6853,7 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.025771697012262458,
+              "value": 0.025907683209211475,
               "display": "2.6%",
               "score": 41,
               "weight": 1.25,
@@ -6863,8 +6863,8 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 25.9,
-              "display": "25.9x",
+              "value": 25.8,
+              "display": "25.8x",
               "score": 69,
               "weight": 1,
               "source": "valuation.json",
@@ -7273,8 +7273,8 @@
         "quarterly_period": "2026-09-30",
         "quarterly_filed": "2026-11-04",
         "annual_period": "2026-06-30",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 53,
       "overall_label": "優劣混合，需聚焦弱項",
@@ -7553,7 +7553,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 26,
+          "score": 24,
           "coverage": {
             "known": 2,
             "total": 3
@@ -7562,19 +7562,19 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.9161,
-              "display": "-91.6%",
+              "value": -0.9197,
+              "display": "-92.0%",
               "score": null,
               "weight": 1.25,
               "source": "valuation.json",
-              "note": "中位數 $19.33 與現價 $230.50 相差 -92%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+              "note": "中位數 $19.33 與現價 $240.76 相差 -92%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
             },
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.005608585471965781,
-              "display": "0.6%",
-              "score": 21,
+              "value": 0.005369575308556706,
+              "display": "0.5%",
+              "score": 20,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "常態化自由現金流除以目前市值。"
@@ -7582,9 +7582,9 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 57.2,
-              "display": "57.2x",
-              "score": 33,
+              "value": 59.8,
+              "display": "59.8x",
+              "score": 30,
               "weight": 1,
               "source": "valuation.json",
               "note": "負 EPS 不顯示本益比；高成長公司仍須搭配成長率判讀。"
@@ -7994,7 +7994,7 @@
         {
           "source": "valuation.json",
           "label": "DCF 可信度",
-          "detail": "中位數 $19.33 與現價 $230.50 相差 -92%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+          "detail": "中位數 $19.33 與現價 $240.76 相差 -92%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
         }
       ]
     },
@@ -8008,8 +8008,8 @@
         "quarterly_period": "2026-10-31",
         "quarterly_filed": "2026-12-01",
         "annual_period": "2026-01-31",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 67,
       "overall_label": "長期體質穩健",
@@ -8288,7 +8288,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 34,
+          "score": 32,
           "coverage": {
             "known": 2,
             "total": 3
@@ -8297,19 +8297,19 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.6348,
-              "display": "-63.5%",
+              "value": -0.6516,
+              "display": "-65.2%",
               "score": null,
               "weight": 1.25,
               "source": "valuation.json",
-              "note": "中位數 $53.61 與現價 $146.79 相差 -63%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+              "note": "中位數 $53.61 與現價 $153.88 相差 -65%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
             },
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.011780957929297887,
-              "display": "1.2%",
-              "score": 27,
+              "value": 0.01123815190045254,
+              "display": "1.1%",
+              "score": 26,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "常態化自由現金流除以目前市值。"
@@ -8317,9 +8317,9 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 47.8,
-              "display": "47.8x",
-              "score": 42,
+              "value": 50.1,
+              "display": "50.1x",
+              "score": 40,
               "weight": 1,
               "source": "valuation.json",
               "note": "負 EPS 不顯示本益比；高成長公司仍須搭配成長率判讀。"
@@ -8723,7 +8723,7 @@
         {
           "source": "valuation.json",
           "label": "DCF 可信度",
-          "detail": "中位數 $53.61 與現價 $146.79 相差 -63%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
+          "detail": "中位數 $53.61 與現價 $153.88 相差 -65%，超過 ±50% 門檻。這個幅度通常反映假設不適用，而非市場錯價 —— 請以下方的隱含成長率判讀，不要把中位數當成目標價"
         }
       ]
     },
@@ -8737,8 +8737,8 @@
         "quarterly_period": "2026-09-26",
         "quarterly_filed": "2026-10-30",
         "annual_period": "2025-12-27",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 48,
       "overall_label": "長期風險偏高",
@@ -9036,8 +9036,8 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": -0.0168227332947522,
-              "display": "-1.7%",
+              "value": -0.01617964010190329,
+              "display": "-1.6%",
               "score": 10,
               "weight": 1.25,
               "source": "valuation.json",
@@ -9476,8 +9476,8 @@
         "quarterly_period": "2026-06-30",
         "quarterly_filed": "2026-07-23",
         "annual_period": "2025-12-31",
-        "price_date": "2026-12-08",
-        "score_updated_at": "2026-12-09"
+        "price_date": "2026-12-09",
+        "score_updated_at": "2026-12-10"
       },
       "overall_score": 58,
       "overall_label": "優劣混合，需聚焦弱項",
@@ -9756,7 +9756,7 @@
         {
           "id": "valuation",
           "label": "估值安全邊際",
-          "score": 31,
+          "score": 30,
           "coverage": {
             "known": 3,
             "total": 3
@@ -9765,9 +9765,9 @@
             {
               "id": "dcf_margin",
               "label": "DCF 中位數相對現價",
-              "value": -0.2934,
-              "display": "-29.3%",
-              "score": 21,
+              "value": -0.3066,
+              "display": "-30.7%",
+              "score": 19,
               "weight": 1.25,
               "source": "valuation.json",
               "note": "正值代表 DCF 中位估值高於現價；結果高度依賴成長與 WACC 假設。"
@@ -9775,7 +9775,7 @@
             {
               "id": "fcf_yield",
               "label": "常態化 FCF 收益率",
-              "value": 0.029209958659605975,
+              "value": 0.028661586469500733,
               "display": "2.9%",
               "score": 44,
               "weight": 1.25,
@@ -9785,9 +9785,9 @@
             {
               "id": "pe",
               "label": "本益比",
-              "value": 68.2,
-              "display": "68.2x",
-              "score": 26,
+              "value": 69.5,
+              "display": "69.5x",
+              "score": 25,
               "weight": 1,
               "source": "valuation.json",
               "note": "負 EPS 不顯示本益比；高成長公司仍須搭配成長率判讀。"
