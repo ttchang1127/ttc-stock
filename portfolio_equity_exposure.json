@@ -7,8 +7,8 @@
  ],
  "currency": "USD",
  "holdings_updated_at": "2026-09-27",
- "price_as_of": "2026-12-10",
- "research_as_of": "2026-12-10",
+ "price_as_of": "2026-12-11",
+ "research_as_of": "2026-12-11",
  "coverage": {
   "total_positions": 8,
   "priced_positions": 8,
@@ -19,13 +19,13 @@
  "issuer_concentration": {
   "top1": {
    "ticker": "GOOG",
-   "weight": 22.41
+   "weight": 21.85
   },
-  "top3_weight": 56.46,
-  "effective_positions": 6.74
+  "top3_weight": 55.69,
+  "effective_positions": 6.82
  },
  "sector_concentration": {
-  "effective_sectors": 1.96,
+  "effective_sectors": 1.94,
   "sectors": [
    {
     "name": "Information Technology",
@@ -40,21 +40,19 @@
      "NVDA"
     ],
     "rotation": {
-     "state": "neutral_mixed",
-     "state_label": "中性混合",
+     "state": "clear_lagging",
+     "state_label": "明確落後",
      "confirmed": true,
-     "days_in_state": 5,
-     "pending": "clear_lagging",
-     "pending_label": "明確落後",
-     "risk_tags": [
-      "pending_change"
-     ],
-     "relative_20d": -4.27,
-     "own_return_20d": -9.43,
+     "days_in_state": 1,
+     "pending": null,
+     "pending_label": null,
+     "risk_tags": [],
+     "relative_20d": -3.37,
+     "own_return_20d": -7.77,
      "top_contributor": null,
      "single_issuer_dominance": false
     },
-    "weight": 66.99
+    "weight": 67.64
    },
    {
     "name": "Communication Services",
@@ -67,18 +65,18 @@
      "state": "neutral_mixed",
      "state_label": "中性混合",
      "confirmed": true,
-     "days_in_state": 20,
-     "pending": null,
-     "pending_label": null,
+     "days_in_state": 21,
+     "pending": "confirmed_leading",
+     "pending_label": "已確認領先",
      "risk_tags": [
-      "volume_unconfirmed"
+      "pending_change"
      ],
-     "relative_20d": 5.96,
-     "own_return_20d": 0.8,
+     "relative_20d": 7.79,
+     "own_return_20d": 3.4,
      "top_contributor": "CHTR",
      "single_issuer_dominance": false
     },
-    "weight": 22.41
+    "weight": 21.85
    },
    {
     "name": "Consumer Discretionary",
@@ -91,21 +89,20 @@
      "state": "neutral_mixed",
      "state_label": "中性混合",
      "confirmed": true,
-     "days_in_state": 14,
+     "days_in_state": 15,
      "pending": null,
      "pending_label": null,
      "risk_tags": [
       "relative_only",
-      "single_issuer_dominance",
       "liquidity_concentration",
       "volume_unconfirmed"
      ],
-     "relative_20d": 0.2,
-     "own_return_20d": -4.96,
-     "top_contributor": "DPZ",
-     "single_issuer_dominance": true
+     "relative_20d": 1.97,
+     "own_return_20d": -2.43,
+     "top_contributor": "CMG",
+     "single_issuer_dominance": false
     },
-    "weight": 10.6
+    "weight": 10.51
    }
   ]
  },
@@ -124,16 +121,18 @@
     "state": "clear_lagging",
     "state_label": "明確落後",
     "confirmed": true,
-    "days_in_state": 3,
-    "pending": null,
-    "pending_label": null,
-    "risk_tags": [],
-    "relative_20d": -10.88,
-    "own_return_20d": -16.04,
+    "days_in_state": 4,
+    "pending": "early_improvement",
+    "pending_label": "早期改善",
+    "risk_tags": [
+     "pending_change"
+    ],
+    "relative_20d": -8.4,
+    "own_return_20d": -12.8,
     "top_contributor": null,
     "single_issuer_dominance": false
    },
-   "weight": 38.11
+   "weight": 38.59
   },
   {
    "name": "Interactive Media & Services",
@@ -150,14 +149,18 @@
     "pending": null,
     "pending_label": null,
     "risk_tags": [
+     "relative_only",
+     "single_issuer_dominance",
+     "liquidity_concentration",
+     "volume_unconfirmed",
      "small_sample"
     ],
-    "relative_20d": -0.6,
-    "own_return_20d": -5.77,
-    "top_contributor": null,
-    "single_issuer_dominance": false
+    "relative_20d": 0.7,
+    "own_return_20d": -3.69,
+    "top_contributor": "META",
+    "single_issuer_dominance": true
    },
-   "weight": 22.41
+   "weight": 21.85
   },
   {
    "name": "Communications Equipment",
@@ -170,20 +173,46 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 7,
+    "days_in_state": 8,
+    "pending": null,
+    "pending_label": null,
+    "risk_tags": [
+     "single_issuer_dominance"
+    ],
+    "relative_20d": 6.19,
+    "own_return_20d": 1.8,
+    "top_contributor": "FFIV",
+    "single_issuer_dominance": true
+   },
+   "weight": 18.49
+  },
+  {
+   "name": "Electronic Components",
+   "name_zh": "Electronic Components",
+   "group_id": "industry:electronic-components",
+   "tickers": [
+    "COHR"
+   ],
+   "rotation": {
+    "state": "small_sample_clue",
+    "state_label": "小樣本線索",
+    "confirmed": true,
+    "days_in_state": 162,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "relative_only",
      "single_issuer_dominance",
-     "volume_unconfirmed"
+     "liquidity_concentration",
+     "volume_unconfirmed",
+     "small_sample"
     ],
-    "relative_20d": 4.79,
-    "own_return_20d": -0.37,
-    "top_contributor": "FFIV",
+    "relative_20d": 0.83,
+    "own_return_20d": -3.56,
+    "top_contributor": "COHR",
     "single_issuer_dominance": true
    },
-   "weight": 18.89
+   "weight": 10.55
   },
   {
    "name": "Automobile Manufacturers",
@@ -202,21 +231,139 @@
     "risk_tags": [
      "small_sample"
     ],
-    "relative_20d": -3.41,
-    "own_return_20d": -8.57,
+    "relative_20d": -1.05,
+    "own_return_20d": -5.44,
     "top_contributor": null,
     "single_issuer_dominance": false
    },
-   "weight": 10.6
+   "weight": 10.51
+  }
+ ],
+ "positions": [
+  {
+   "ticker": "NOK",
+   "shares": 600,
+   "price": 7.47,
+   "price_date": "2026-12-11",
+   "price_status": "ok",
+   "market_value": 4482.0,
+   "sector": "Information Technology",
+   "sector_zh": "資訊科技",
+   "sector_id": "sector:information-technology",
+   "industry": "Communications Equipment",
+   "industry_id": "industry:communications-equipment",
+   "classification_source": "人工分類（覆核 2026-09-27）：不在 S&P 500／Nasdaq-100 股票池，沒有指數分類；業務與股票池中的通訊設備公司（CSCO、ANET、CIEN）相同",
+   "sector_rotation": {
+    "state": "clear_lagging",
+    "state_label": "明確落後",
+    "confirmed": true,
+    "days_in_state": 1,
+    "pending": null,
+    "pending_label": null,
+    "risk_tags": [],
+    "relative_20d": -3.37,
+    "own_return_20d": -7.77,
+    "top_contributor": null,
+    "single_issuer_dominance": false
+   },
+   "industry_rotation": {
+    "state": "neutral_mixed",
+    "state_label": "中性混合",
+    "confirmed": true,
+    "days_in_state": 8,
+    "pending": null,
+    "pending_label": null,
+    "risk_tags": [
+     "single_issuer_dominance"
+    ],
+    "relative_20d": 6.19,
+    "own_return_20d": 1.8,
+    "top_contributor": "FFIV",
+    "single_issuer_dominance": true
+   },
+   "weight": 18.49,
+   "research_priority": "review_now",
+   "reasons": [
+    "所屬板塊已確認「明確落後」（1 個交易日）：覆核投資論點是否仍成立"
+   ],
+   "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
   },
   {
-   "name": "Electronic Components",
-   "name_zh": "Electronic Components",
-   "group_id": "industry:electronic-components",
-   "tickers": [
-    "COHR"
+   "ticker": "MRVL",
+   "shares": 25,
+   "price": 148.86,
+   "price_date": "2026-12-11",
+   "price_status": "ok",
+   "market_value": 3721.5,
+   "sector": "Information Technology",
+   "sector_zh": "資訊科技",
+   "sector_id": "sector:information-technology",
+   "industry": "Semiconductors",
+   "industry_id": "industry:semiconductors",
+   "classification_source": "GICS（S&P 500／Nasdaq-100 成分）",
+   "sector_rotation": {
+    "state": "clear_lagging",
+    "state_label": "明確落後",
+    "confirmed": true,
+    "days_in_state": 1,
+    "pending": null,
+    "pending_label": null,
+    "risk_tags": [],
+    "relative_20d": -3.37,
+    "own_return_20d": -7.77,
+    "top_contributor": null,
+    "single_issuer_dominance": false
+   },
+   "industry_rotation": {
+    "state": "clear_lagging",
+    "state_label": "明確落後",
+    "confirmed": true,
+    "days_in_state": 4,
+    "pending": "early_improvement",
+    "pending_label": "早期改善",
+    "risk_tags": [
+     "pending_change"
+    ],
+    "relative_20d": -8.4,
+    "own_return_20d": -12.8,
+    "top_contributor": null,
+    "single_issuer_dominance": false
+   },
+   "weight": 15.35,
+   "research_priority": "review_now",
+   "reasons": [
+    "所屬板塊已確認「明確落後」（1 個交易日）：覆核投資論點是否仍成立",
+    "所屬次產業已確認「明確落後」（4 個交易日）：覆核投資論點是否仍成立"
    ],
-   "rotation": {
+   "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
+  },
+  {
+   "ticker": "COHR",
+   "shares": 10,
+   "price": 255.83,
+   "price_date": "2026-12-11",
+   "price_status": "ok",
+   "market_value": 2558.3,
+   "sector": "Information Technology",
+   "sector_zh": "資訊科技",
+   "sector_id": "sector:information-technology",
+   "industry": "Electronic Components",
+   "industry_id": "industry:electronic-components",
+   "classification_source": "GICS（S&P 500 成分）",
+   "sector_rotation": {
+    "state": "clear_lagging",
+    "state_label": "明確落後",
+    "confirmed": true,
+    "days_in_state": 1,
+    "pending": null,
+    "pending_label": null,
+    "risk_tags": [],
+    "relative_20d": -3.37,
+    "own_return_20d": -7.77,
+    "top_contributor": null,
+    "single_issuer_dominance": false
+   },
+   "industry_rotation": {
     "state": "small_sample_clue",
     "state_label": "小樣本線索",
     "confirmed": true,
@@ -224,72 +371,31 @@
     "pending": null,
     "pending_label": null,
     "risk_tags": [
+     "relative_only",
+     "single_issuer_dominance",
+     "liquidity_concentration",
+     "volume_unconfirmed",
      "small_sample"
     ],
-    "relative_20d": -2.02,
-    "own_return_20d": -7.19,
-    "top_contributor": null,
-    "single_issuer_dominance": false
+    "relative_20d": 0.83,
+    "own_return_20d": -3.56,
+    "top_contributor": "COHR",
+    "single_issuer_dominance": true
    },
-   "weight": 9.99
-  }
- ],
- "positions": [
-  {
-   "ticker": "MRVL",
-   "shares": 25,
-   "price": 145.17,
-   "price_date": "2026-12-10",
-   "price_status": "ok",
-   "market_value": 3629.25,
-   "sector": "Information Technology",
-   "sector_zh": "資訊科技",
-   "sector_id": "sector:information-technology",
-   "industry": "Semiconductors",
-   "industry_id": "industry:semiconductors",
-   "classification_source": "GICS（S&P 500／Nasdaq-100 成分）",
-   "sector_rotation": {
-    "state": "neutral_mixed",
-    "state_label": "中性混合",
-    "confirmed": true,
-    "days_in_state": 5,
-    "pending": "clear_lagging",
-    "pending_label": "明確落後",
-    "risk_tags": [
-     "pending_change"
-    ],
-    "relative_20d": -4.27,
-    "own_return_20d": -9.43,
-    "top_contributor": null,
-    "single_issuer_dominance": false
-   },
-   "industry_rotation": {
-    "state": "clear_lagging",
-    "state_label": "明確落後",
-    "confirmed": true,
-    "days_in_state": 3,
-    "pending": null,
-    "pending_label": null,
-    "risk_tags": [],
-    "relative_20d": -10.88,
-    "own_return_20d": -16.04,
-    "top_contributor": null,
-    "single_issuer_dominance": false
-   },
-   "weight": 15.15,
+   "weight": 10.55,
    "research_priority": "review_now",
    "reasons": [
-    "所屬次產業已確認「明確落後」（3 個交易日）：覆核投資論點是否仍成立"
+    "所屬板塊已確認「明確落後」（1 個交易日）：覆核投資論點是否仍成立"
    ],
    "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
   },
   {
    "ticker": "ARM",
    "shares": 15,
-   "price": 152.12,
-   "price_date": "2026-12-10",
+   "price": 156.95,
+   "price_date": "2026-12-11",
    "price_status": "ok",
-   "market_value": 2281.8,
+   "market_value": 2354.25,
    "sector": "Information Technology",
    "sector_zh": "資訊科技",
    "sector_id": "sector:information-technology",
@@ -297,17 +403,15 @@
    "industry_id": "industry:semiconductors",
    "classification_source": "ICB mapped to GICS sector（Nasdaq-100 成分）",
    "sector_rotation": {
-    "state": "neutral_mixed",
-    "state_label": "中性混合",
+    "state": "clear_lagging",
+    "state_label": "明確落後",
     "confirmed": true,
-    "days_in_state": 5,
-    "pending": "clear_lagging",
-    "pending_label": "明確落後",
-    "risk_tags": [
-     "pending_change"
-    ],
-    "relative_20d": -4.27,
-    "own_return_20d": -9.43,
+    "days_in_state": 1,
+    "pending": null,
+    "pending_label": null,
+    "risk_tags": [],
+    "relative_20d": -3.37,
+    "own_return_20d": -7.77,
     "top_contributor": null,
     "single_issuer_dominance": false
    },
@@ -315,29 +419,32 @@
     "state": "clear_lagging",
     "state_label": "明確落後",
     "confirmed": true,
-    "days_in_state": 3,
-    "pending": null,
-    "pending_label": null,
-    "risk_tags": [],
-    "relative_20d": -10.88,
-    "own_return_20d": -16.04,
+    "days_in_state": 4,
+    "pending": "early_improvement",
+    "pending_label": "早期改善",
+    "risk_tags": [
+     "pending_change"
+    ],
+    "relative_20d": -8.4,
+    "own_return_20d": -12.8,
     "top_contributor": null,
     "single_issuer_dominance": false
    },
-   "weight": 9.53,
+   "weight": 9.71,
    "research_priority": "review_now",
    "reasons": [
-    "所屬次產業已確認「明確落後」（3 個交易日）：覆核投資論點是否仍成立"
+    "所屬板塊已確認「明確落後」（1 個交易日）：覆核投資論點是否仍成立",
+    "所屬次產業已確認「明確落後」（4 個交易日）：覆核投資論點是否仍成立"
    ],
    "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
   },
   {
    "ticker": "NVDA",
    "shares": 15,
-   "price": 125.57,
-   "price_date": "2026-12-10",
+   "price": 127.53,
+   "price_date": "2026-12-11",
    "price_status": "ok",
-   "market_value": 1883.55,
+   "market_value": 1912.95,
    "sector": "Information Technology",
    "sector_zh": "資訊科技",
    "sector_id": "sector:information-technology",
@@ -345,17 +452,15 @@
    "industry_id": "industry:semiconductors",
    "classification_source": "GICS（S&P 500／Nasdaq-100 成分）",
    "sector_rotation": {
-    "state": "neutral_mixed",
-    "state_label": "中性混合",
+    "state": "clear_lagging",
+    "state_label": "明確落後",
     "confirmed": true,
-    "days_in_state": 5,
-    "pending": "clear_lagging",
-    "pending_label": "明確落後",
-    "risk_tags": [
-     "pending_change"
-    ],
-    "relative_20d": -4.27,
-    "own_return_20d": -9.43,
+    "days_in_state": 1,
+    "pending": null,
+    "pending_label": null,
+    "risk_tags": [],
+    "relative_20d": -3.37,
+    "own_return_20d": -7.77,
     "top_contributor": null,
     "single_issuer_dominance": false
    },
@@ -363,29 +468,32 @@
     "state": "clear_lagging",
     "state_label": "明確落後",
     "confirmed": true,
-    "days_in_state": 3,
-    "pending": null,
-    "pending_label": null,
-    "risk_tags": [],
-    "relative_20d": -10.88,
-    "own_return_20d": -16.04,
+    "days_in_state": 4,
+    "pending": "early_improvement",
+    "pending_label": "早期改善",
+    "risk_tags": [
+     "pending_change"
+    ],
+    "relative_20d": -8.4,
+    "own_return_20d": -12.8,
     "top_contributor": null,
     "single_issuer_dominance": false
    },
-   "weight": 7.87,
+   "weight": 7.89,
    "research_priority": "review_now",
    "reasons": [
-    "所屬次產業已確認「明確落後」（3 個交易日）：覆核投資論點是否仍成立"
+    "所屬板塊已確認「明確落後」（1 個交易日）：覆核投資論點是否仍成立",
+    "所屬次產業已確認「明確落後」（4 個交易日）：覆核投資論點是否仍成立"
    ],
    "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
   },
   {
    "ticker": "INTC",
    "shares": 25,
-   "price": 53.28,
-   "price_date": "2026-12-10",
+   "price": 54.65,
+   "price_date": "2026-12-11",
    "price_status": "ok",
-   "market_value": 1332.0,
+   "market_value": 1366.25,
    "sector": "Information Technology",
    "sector_zh": "資訊科技",
    "sector_id": "sector:information-technology",
@@ -393,17 +501,15 @@
    "industry_id": "industry:semiconductors",
    "classification_source": "GICS（S&P 500／Nasdaq-100 成分）",
    "sector_rotation": {
-    "state": "neutral_mixed",
-    "state_label": "中性混合",
+    "state": "clear_lagging",
+    "state_label": "明確落後",
     "confirmed": true,
-    "days_in_state": 5,
-    "pending": "clear_lagging",
-    "pending_label": "明確落後",
-    "risk_tags": [
-     "pending_change"
-    ],
-    "relative_20d": -4.27,
-    "own_return_20d": -9.43,
+    "days_in_state": 1,
+    "pending": null,
+    "pending_label": null,
+    "risk_tags": [],
+    "relative_20d": -3.37,
+    "own_return_20d": -7.77,
     "top_contributor": null,
     "single_issuer_dominance": false
    },
@@ -411,29 +517,32 @@
     "state": "clear_lagging",
     "state_label": "明確落後",
     "confirmed": true,
-    "days_in_state": 3,
-    "pending": null,
-    "pending_label": null,
-    "risk_tags": [],
-    "relative_20d": -10.88,
-    "own_return_20d": -16.04,
+    "days_in_state": 4,
+    "pending": "early_improvement",
+    "pending_label": "早期改善",
+    "risk_tags": [
+     "pending_change"
+    ],
+    "relative_20d": -8.4,
+    "own_return_20d": -12.8,
     "top_contributor": null,
     "single_issuer_dominance": false
    },
-   "weight": 5.56,
+   "weight": 5.64,
    "research_priority": "review_now",
    "reasons": [
-    "所屬次產業已確認「明確落後」（3 個交易日）：覆核投資論點是否仍成立"
+    "所屬板塊已確認「明確落後」（1 個交易日）：覆核投資論點是否仍成立",
+    "所屬次產業已確認「明確落後」（4 個交易日）：覆核投資論點是否仍成立"
    ],
    "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
   },
   {
    "ticker": "GOOG",
    "shares": 20,
-   "price": 268.34,
-   "price_date": "2026-12-10",
+   "price": 264.8,
+   "price_date": "2026-12-11",
    "price_status": "ok",
-   "market_value": 5366.8,
+   "market_value": 5296.0,
    "sector": "Communication Services",
    "sector_zh": "通訊服務",
    "sector_id": "sector:communication-services",
@@ -444,14 +553,14 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 20,
-    "pending": null,
-    "pending_label": null,
+    "days_in_state": 21,
+    "pending": "confirmed_leading",
+    "pending_label": "已確認領先",
     "risk_tags": [
-     "volume_unconfirmed"
+     "pending_change"
     ],
-    "relative_20d": 5.96,
-    "own_return_20d": 0.8,
+    "relative_20d": 7.79,
+    "own_return_20d": 3.4,
     "top_contributor": "CHTR",
     "single_issuer_dominance": false
    },
@@ -463,69 +572,21 @@
     "pending": null,
     "pending_label": null,
     "risk_tags": [
-     "small_sample"
-    ],
-    "relative_20d": -0.6,
-    "own_return_20d": -5.77,
-    "top_contributor": null,
-    "single_issuer_dominance": false
-   },
-   "weight": 22.41,
-   "research_priority": "monitor",
-   "reasons": [
-    "所屬板塊目前「中性混合」，沒有需要立即覆核的變化"
-   ],
-   "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
-  },
-  {
-   "ticker": "NOK",
-   "shares": 600,
-   "price": 7.54,
-   "price_date": "2026-12-10",
-   "price_status": "ok",
-   "market_value": 4524.0,
-   "sector": "Information Technology",
-   "sector_zh": "資訊科技",
-   "sector_id": "sector:information-technology",
-   "industry": "Communications Equipment",
-   "industry_id": "industry:communications-equipment",
-   "classification_source": "人工分類（覆核 2026-09-27）：不在 S&P 500／Nasdaq-100 股票池，沒有指數分類；業務與股票池中的通訊設備公司（CSCO、ANET、CIEN）相同",
-   "sector_rotation": {
-    "state": "neutral_mixed",
-    "state_label": "中性混合",
-    "confirmed": true,
-    "days_in_state": 5,
-    "pending": "clear_lagging",
-    "pending_label": "明確落後",
-    "risk_tags": [
-     "pending_change"
-    ],
-    "relative_20d": -4.27,
-    "own_return_20d": -9.43,
-    "top_contributor": null,
-    "single_issuer_dominance": false
-   },
-   "industry_rotation": {
-    "state": "neutral_mixed",
-    "state_label": "中性混合",
-    "confirmed": true,
-    "days_in_state": 7,
-    "pending": null,
-    "pending_label": null,
-    "risk_tags": [
      "relative_only",
      "single_issuer_dominance",
-     "volume_unconfirmed"
+     "liquidity_concentration",
+     "volume_unconfirmed",
+     "small_sample"
     ],
-    "relative_20d": 4.79,
-    "own_return_20d": -0.37,
-    "top_contributor": "FFIV",
+    "relative_20d": 0.7,
+    "own_return_20d": -3.69,
+    "top_contributor": "META",
     "single_issuer_dominance": true
    },
-   "weight": 18.89,
+   "weight": 21.85,
    "research_priority": "monitor",
    "reasons": [
-    "所屬板塊可能轉為「明確落後」，待確認",
+    "所屬板塊可能轉為「已確認領先」，待確認",
     "所屬次產業只是跌得比大盤少，本身仍在下跌"
    ],
    "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
@@ -533,10 +594,10 @@
   {
    "ticker": "TSLA",
    "shares": 7.29815,
-   "price": 347.87,
-   "price_date": "2026-12-10",
+   "price": 349.17,
+   "price_date": "2026-12-11",
    "price_status": "ok",
-   "market_value": 2538.81,
+   "market_value": 2548.3,
    "sector": "Consumer Discretionary",
    "sector_zh": "非必需消費",
    "sector_id": "sector:consumer-discretionary",
@@ -547,19 +608,18 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 14,
+    "days_in_state": 15,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "relative_only",
-     "single_issuer_dominance",
      "liquidity_concentration",
      "volume_unconfirmed"
     ],
-    "relative_20d": 0.2,
-    "own_return_20d": -4.96,
-    "top_contributor": "DPZ",
-    "single_issuer_dominance": true
+    "relative_20d": 1.97,
+    "own_return_20d": -2.43,
+    "top_contributor": "CMG",
+    "single_issuer_dominance": false
    },
    "industry_rotation": {
     "state": "small_sample_clue",
@@ -571,81 +631,31 @@
     "risk_tags": [
      "small_sample"
     ],
-    "relative_20d": -3.41,
-    "own_return_20d": -8.57,
+    "relative_20d": -1.05,
+    "own_return_20d": -5.44,
     "top_contributor": null,
     "single_issuer_dominance": false
    },
-   "weight": 10.6,
+   "weight": 10.51,
    "research_priority": "monitor",
    "reasons": [
     "所屬板塊只是跌得比大盤少，本身仍在下跌"
    ],
    "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
-  },
-  {
-   "ticker": "COHR",
-   "shares": 10,
-   "price": 239.19,
-   "price_date": "2026-12-10",
-   "price_status": "ok",
-   "market_value": 2391.9,
-   "sector": "Information Technology",
-   "sector_zh": "資訊科技",
-   "sector_id": "sector:information-technology",
-   "industry": "Electronic Components",
-   "industry_id": "industry:electronic-components",
-   "classification_source": "GICS（S&P 500 成分）",
-   "sector_rotation": {
-    "state": "neutral_mixed",
-    "state_label": "中性混合",
-    "confirmed": true,
-    "days_in_state": 5,
-    "pending": "clear_lagging",
-    "pending_label": "明確落後",
-    "risk_tags": [
-     "pending_change"
-    ],
-    "relative_20d": -4.27,
-    "own_return_20d": -9.43,
-    "top_contributor": null,
-    "single_issuer_dominance": false
-   },
-   "industry_rotation": {
-    "state": "small_sample_clue",
-    "state_label": "小樣本線索",
-    "confirmed": true,
-    "days_in_state": 162,
-    "pending": null,
-    "pending_label": null,
-    "risk_tags": [
-     "small_sample"
-    ],
-    "relative_20d": -2.02,
-    "own_return_20d": -7.19,
-    "top_contributor": null,
-    "single_issuer_dominance": false
-   },
-   "weight": 9.99,
-   "research_priority": "monitor",
-   "reasons": [
-    "所屬板塊可能轉為「明確落後」，待確認"
-   ],
-   "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
   }
  ],
  "needs_review": [
-  "資訊科技 占直接個股 67.0%，超過一半：同一個板塊的輪動變化會同時影響多數持股"
+  "資訊科技 占直接個股 67.6%，超過一半：同一個板塊的輪動變化會同時影響多數持股"
  ],
  "changes": [],
  "look_through": {
   "available": true,
-  "total_value": 80453.96,
-  "direct_share_pct": 29.77,
+  "total_value": 81026.82,
+  "direct_share_pct": 29.92,
   "funds": [
    {
     "ticker": "VGT",
-    "value": 25005.84,
+    "value": 25204.24,
     "report_date": "2026-08-31",
     "accession": "0000052848-26-001199",
     "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000005284826001199/primary_doc.xml",
@@ -654,7 +664,7 @@
    },
    {
     "ticker": "VOO",
-    "value": 31430.24,
+    "value": 31512.86,
     "report_date": "2026-06-30",
     "accession": "0000036405-26-000473",
     "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000473/primary_doc.xml",
@@ -667,52 +677,52 @@
    {
     "name": "Information Technology",
     "name_zh": "資訊科技",
-    "weight": 62.49
+    "weight": 62.74
    },
    {
     "name": "Communication Services",
     "name_zh": "通訊服務",
-    "weight": 10.46
+    "weight": 10.31
    },
    {
     "name": "Consumer Discretionary",
     "name_zh": "非必需消費",
-    "weight": 6.76
+    "weight": 6.73
    },
    {
     "name": "Financials",
     "name_zh": "金融",
-    "weight": 4.35
+    "weight": 4.33
    },
    {
     "name": "Unclassified",
     "name_zh": "未分類",
-    "weight": 4.3
+    "weight": 4.29
    },
    {
     "name": "Health Care",
     "name_zh": "醫療保健",
-    "weight": 3.47
+    "weight": 3.45
    },
    {
     "name": "Industrials",
     "name_zh": "工業",
-    "weight": 3.43
+    "weight": 3.41
    },
    {
     "name": "Consumer Staples",
     "name_zh": "必需消費",
-    "weight": 1.76
+    "weight": 1.75
    },
    {
     "name": "Utilities",
     "name_zh": "公用事業",
-    "weight": 0.86
+    "weight": 0.85
    },
    {
     "name": "Energy",
     "name_zh": "能源",
-    "weight": 0.78
+    "weight": 0.77
    },
    {
     "name": "Real Estate",
@@ -728,20 +738,20 @@
   "top_positions": [
    {
     "ticker": "NVDA",
-    "weight": 10.8,
-    "direct_weight": 2.34,
+    "weight": 10.81,
+    "direct_weight": 2.36,
     "via_weight": {
-     "VGT": 5.52,
-     "VOO": 2.94
+     "VGT": 5.53,
+     "VOO": 2.92
     },
     "overlap": true
    },
    {
     "ticker": "GOOG",
-    "weight": 8.95,
-    "direct_weight": 6.67,
+    "weight": 8.81,
+    "direct_weight": 6.54,
     "via_weight": {
-     "VOO": 2.28
+     "VOO": 2.27
     },
     "overlap": true
    },
@@ -751,31 +761,31 @@
     "direct_weight": 0.0,
     "via_weight": {
      "VGT": 4.92,
-     "VOO": 2.57
+     "VOO": 2.56
     },
     "overlap": false
    },
    {
     "ticker": "NOK",
-    "weight": 5.62,
-    "direct_weight": 5.62,
+    "weight": 5.53,
+    "direct_weight": 5.53,
     "via_weight": {},
     "overlap": false
    },
    {
     "ticker": "MSFT",
-    "weight": 5.2,
+    "weight": 5.19,
     "direct_weight": 0.0,
     "via_weight": {
      "VGT": 3.52,
-     "VOO": 1.68
+     "VOO": 1.67
     },
     "overlap": false
    },
    {
     "ticker": "MRVL",
-    "weight": 4.9,
-    "direct_weight": 4.51,
+    "weight": 4.98,
+    "direct_weight": 4.59,
     "via_weight": {
      "VGT": 0.23,
      "VOO": 0.16
@@ -784,17 +794,17 @@
    },
    {
     "ticker": "TSLA",
-    "weight": 3.87,
-    "direct_weight": 3.16,
+    "weight": 3.86,
+    "direct_weight": 3.15,
     "via_weight": {
-     "VOO": 0.72
+     "VOO": 0.71
     },
     "overlap": true
    },
    {
     "ticker": "COHR",
-    "weight": 3.08,
-    "direct_weight": 2.97,
+    "weight": 3.27,
+    "direct_weight": 3.16,
     "via_weight": {
      "VGT": 0.06,
      "VOO": 0.05
@@ -803,15 +813,15 @@
    },
    {
     "ticker": "ARM",
-    "weight": 2.84,
-    "direct_weight": 2.84,
+    "weight": 2.91,
+    "direct_weight": 2.91,
     "via_weight": {},
     "overlap": false
    },
    {
     "ticker": "INTC",
-    "weight": 2.54,
-    "direct_weight": 1.66,
+    "weight": 2.56,
+    "direct_weight": 1.69,
     "via_weight": {
      "VGT": 0.48,
      "VOO": 0.4
@@ -868,7 +878,7 @@
     "overlap": false
    }
   ],
-  "unmapped_weight_pct": 1.07,
+  "unmapped_weight_pct": 1.06,
   "note": "基金成分權重取自 SEC N-PORT 申報日，之後的價格變動與調倉不反映；未對應代號的成分依基金預設板塊歸類"
  },
  "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-10",
-  "a_snapshot_count": 47,
+  "history_as_of": "2026-12-11",
+  "a_snapshot_count": 48,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -1012,7 +1012,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-11",
+          "etf_return_pct": -10.129,
+          "spy_return_pct": -6.9342,
+          "excess_pp": -3.1948,
+          "max_adverse_excess_pp": -5.2176
         },
         "60d": {
           "status": "pending"
@@ -1037,7 +1042,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-11",
+          "etf_return_pct": -5.2181,
+          "spy_return_pct": -6.9342,
+          "excess_pp": 1.7161,
+          "max_adverse_excess_pp": -0.5164
         },
         "60d": {
           "status": "pending"
@@ -1062,7 +1072,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-11",
+          "etf_return_pct": -2.0828,
+          "spy_return_pct": -6.9342,
+          "excess_pp": 4.8513,
+          "max_adverse_excess_pp": 0.0
         },
         "60d": {
           "status": "pending"
@@ -1087,7 +1102,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-11",
+          "etf_return_pct": -4.9557,
+          "spy_return_pct": -6.9342,
+          "excess_pp": 1.9785,
+          "max_adverse_excess_pp": 0.0
         },
         "60d": {
           "status": "pending"
@@ -1980,7 +2000,10 @@
       "dataset_id": "sha256:11441ed976415eb8b55b7408660e8acc8981a2b6d082f9a3a3368d222426c876",
       "first_seen_at_utc": "2026-12-10T03:02:33Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-11",
+        "etf_adj_close": 163.52999877929688,
+        "spy_adj_close": 705.2899780273438
       },
       "outcomes": {
         "20d": {
@@ -2002,7 +2025,10 @@
       "dataset_id": "sha256:11441ed976415eb8b55b7408660e8acc8981a2b6d082f9a3a3368d222426c876",
       "first_seen_at_utc": "2026-12-10T03:02:33Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-11",
+        "etf_adj_close": 43.56999969482422,
+        "spy_adj_close": 705.2899780273438
       },
       "outcomes": {
         "20d": {
@@ -2024,7 +2050,10 @@
       "dataset_id": "sha256:11441ed976415eb8b55b7408660e8acc8981a2b6d082f9a3a3368d222426c876",
       "first_seen_at_utc": "2026-12-10T03:02:33Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-11",
+        "etf_adj_close": 41.810001373291016,
+        "spy_adj_close": 705.2899780273438
       },
       "outcomes": {
         "20d": {
@@ -2101,10 +2130,52 @@
         }
       },
       "eligibility_confirmed_at_utc": "2026-12-11T12:06:47Z"
+    },
+    {
+      "id": "2026-12-11:sector:information-technology:clear_lagging",
+      "signal_as_of": "2026-12-11",
+      "sector": "sector:information-technology",
+      "from_state": "neutral_mixed",
+      "state": "clear_lagging",
+      "etf": "XLK",
+      "dataset_id": "sha256:61027126e9aa6e4eefa854006d417eaceb894a564f8da3ef0a638f6fb75fc962",
+      "first_seen_at_utc": "2026-12-12T12:21:26Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-11:sector:materials:clear_lagging",
+      "signal_as_of": "2026-12-11",
+      "sector": "sector:materials",
+      "from_state": "neutral_mixed",
+      "state": "clear_lagging",
+      "etf": "XLB",
+      "dataset_id": "sha256:61027126e9aa6e4eefa854006d417eaceb894a564f8da3ef0a638f6fb75fc962",
+      "first_seen_at_utc": "2026-12-12T12:21:26Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
     }
   ],
-  "event_count": 78,
-  "matured_20d": 33,
+  "event_count": 80,
+  "matured_20d": 37,
   "matured_60d": 0,
   "status": "results_available",
   "price_source_status": "available"
