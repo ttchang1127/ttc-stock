@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-11",
-  "a_snapshot_count": 48,
+  "history_as_of": "2026-12-15",
+  "a_snapshot_count": 49,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -1132,7 +1132,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-14",
+          "etf_return_pct": 0.2164,
+          "spy_return_pct": -7.3872,
+          "excess_pp": 7.6036,
+          "max_adverse_excess_pp": -0.5312
         },
         "60d": {
           "status": "pending"
@@ -1157,7 +1162,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-14",
+          "etf_return_pct": -5.541,
+          "spy_return_pct": -7.3872,
+          "excess_pp": 1.8462,
+          "max_adverse_excess_pp": -2.4151
         },
         "60d": {
           "status": "pending"
@@ -1182,7 +1192,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-15",
+          "etf_return_pct": -9.9381,
+          "spy_return_pct": -6.0112,
+          "excess_pp": -3.9269,
+          "max_adverse_excess_pp": -3.9269
         },
         "60d": {
           "status": "pending"
@@ -1207,7 +1222,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-15",
+          "etf_return_pct": -8.869,
+          "spy_return_pct": -6.0112,
+          "excess_pp": -2.8578,
+          "max_adverse_excess_pp": -2.8578
         },
         "60d": {
           "status": "pending"
@@ -2075,7 +2095,10 @@
       "dataset_id": "sha256:4be841413364818dca71eccefb5f90ba76159bd8ce978e269d0c0f23e20537d3",
       "first_seen_at_utc": "2026-12-11T05:54:08Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-14",
+        "etf_adj_close": 89.05000305175781,
+        "spy_adj_close": 697.4299926757812
       },
       "outcomes": {
         "20d": {
@@ -2097,7 +2120,10 @@
       "dataset_id": "sha256:4be841413364818dca71eccefb5f90ba76159bd8ce978e269d0c0f23e20537d3",
       "first_seen_at_utc": "2026-12-11T05:54:08Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-14",
+        "etf_adj_close": 53.65999984741211,
+        "spy_adj_close": 697.4299926757812
       },
       "outcomes": {
         "20d": {
@@ -2119,7 +2145,10 @@
       "dataset_id": "sha256:4be841413364818dca71eccefb5f90ba76159bd8ce978e269d0c0f23e20537d3",
       "first_seen_at_utc": "2026-12-11T05:54:08Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-14",
+        "etf_adj_close": 178.39999389648438,
+        "spy_adj_close": 697.4299926757812
       },
       "outcomes": {
         "20d": {
@@ -2141,7 +2170,10 @@
       "dataset_id": "sha256:61027126e9aa6e4eefa854006d417eaceb894a564f8da3ef0a638f6fb75fc962",
       "first_seen_at_utc": "2026-12-12T12:21:26Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-14",
+        "etf_adj_close": 153.19000244140625,
+        "spy_adj_close": 697.4299926757812
       },
       "outcomes": {
         "20d": {
@@ -2163,7 +2195,10 @@
       "dataset_id": "sha256:61027126e9aa6e4eefa854006d417eaceb894a564f8da3ef0a638f6fb75fc962",
       "first_seen_at_utc": "2026-12-12T12:21:26Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-14",
+        "etf_adj_close": 49.099998474121094,
+        "spy_adj_close": 697.4299926757812
       },
       "outcomes": {
         "20d": {
@@ -2174,10 +2209,157 @@
         }
       },
       "eligibility_confirmed_at_utc": "2026-12-13T04:27:23Z"
+    },
+    {
+      "id": "2026-12-15:sector:communication-services:confirmed_leading",
+      "signal_as_of": "2026-12-15",
+      "sector": "sector:communication-services",
+      "from_state": "neutral_mixed",
+      "state": "confirmed_leading",
+      "etf": "XLC",
+      "dataset_id": "sha256:9cca5465ed7cf15ec20a875ab179d1bf29283236b6e53f5e5a2b09c2eab6ab29",
+      "first_seen_at_utc": "2026-12-15T16:51:47Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-15:sector:consumer-staples:cooling",
+      "signal_as_of": "2026-12-15",
+      "sector": "sector:consumer-staples",
+      "from_state": "neutral_mixed",
+      "state": "cooling",
+      "etf": "XLP",
+      "dataset_id": "sha256:9cca5465ed7cf15ec20a875ab179d1bf29283236b6e53f5e5a2b09c2eab6ab29",
+      "first_seen_at_utc": "2026-12-15T16:51:47Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-15:sector:energy:clear_lagging",
+      "signal_as_of": "2026-12-15",
+      "sector": "sector:energy",
+      "from_state": "neutral_mixed",
+      "state": "clear_lagging",
+      "etf": "XLE",
+      "dataset_id": "sha256:9cca5465ed7cf15ec20a875ab179d1bf29283236b6e53f5e5a2b09c2eab6ab29",
+      "first_seen_at_utc": "2026-12-15T16:51:47Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-15:sector:financials:clear_lagging",
+      "signal_as_of": "2026-12-15",
+      "sector": "sector:financials",
+      "from_state": "unconfirmed_rebound",
+      "state": "clear_lagging",
+      "etf": "XLF",
+      "dataset_id": "sha256:9cca5465ed7cf15ec20a875ab179d1bf29283236b6e53f5e5a2b09c2eab6ab29",
+      "first_seen_at_utc": "2026-12-15T16:51:47Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-15:sector:health-care:cooling",
+      "signal_as_of": "2026-12-15",
+      "sector": "sector:health-care",
+      "from_state": "neutral_mixed",
+      "state": "cooling",
+      "etf": "XLV",
+      "dataset_id": "sha256:9cca5465ed7cf15ec20a875ab179d1bf29283236b6e53f5e5a2b09c2eab6ab29",
+      "first_seen_at_utc": "2026-12-15T16:51:47Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-15:sector:industrials:neutral_mixed",
+      "signal_as_of": "2026-12-15",
+      "sector": "sector:industrials",
+      "from_state": "cooling",
+      "state": "neutral_mixed",
+      "etf": "XLI",
+      "dataset_id": "sha256:9cca5465ed7cf15ec20a875ab179d1bf29283236b6e53f5e5a2b09c2eab6ab29",
+      "first_seen_at_utc": "2026-12-15T16:51:47Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-15:sector:utilities:cooling",
+      "signal_as_of": "2026-12-15",
+      "sector": "sector:utilities",
+      "from_state": "neutral_mixed",
+      "state": "cooling",
+      "etf": "XLU",
+      "dataset_id": "sha256:9cca5465ed7cf15ec20a875ab179d1bf29283236b6e53f5e5a2b09c2eab6ab29",
+      "first_seen_at_utc": "2026-12-15T16:51:47Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
     }
   ],
-  "event_count": 80,
-  "matured_20d": 37,
+  "event_count": 87,
+  "matured_20d": 41,
   "matured_60d": 0,
   "status": "results_available",
   "price_source_status": "available"
