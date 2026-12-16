@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-15",
-  "a_snapshot_count": 49,
+  "history_as_of": "2026-12-16",
+  "a_snapshot_count": 50,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -2229,7 +2229,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-16T21:05:16Z"
     },
     {
       "id": "2026-12-15:sector:consumer-staples:cooling",
@@ -2250,7 +2251,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-16T21:05:16Z"
     },
     {
       "id": "2026-12-15:sector:energy:clear_lagging",
@@ -2271,7 +2273,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-16T21:05:16Z"
     },
     {
       "id": "2026-12-15:sector:financials:clear_lagging",
@@ -2292,7 +2295,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-16T21:05:16Z"
     },
     {
       "id": "2026-12-15:sector:health-care:cooling",
@@ -2313,7 +2317,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-16T21:05:16Z"
     },
     {
       "id": "2026-12-15:sector:industrials:neutral_mixed",
@@ -2334,7 +2339,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-16T21:05:16Z"
     },
     {
       "id": "2026-12-15:sector:utilities:cooling",
@@ -2355,10 +2361,53 @@
         "60d": {
           "status": "pending"
         }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-16T21:05:16Z"
+    },
+    {
+      "id": "2026-12-16:sector:information-technology:neutral_mixed",
+      "signal_as_of": "2026-12-16",
+      "sector": "sector:information-technology",
+      "from_state": "clear_lagging",
+      "state": "neutral_mixed",
+      "etf": "XLK",
+      "dataset_id": "sha256:439904223470a829063d91d38aea03408aee74c49398dbb9f0656bc28ac15fe0",
+      "first_seen_at_utc": "2026-12-16T21:05:16Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-16:sector:utilities:neutral_mixed",
+      "signal_as_of": "2026-12-16",
+      "sector": "sector:utilities",
+      "from_state": "cooling",
+      "state": "neutral_mixed",
+      "etf": "XLU",
+      "dataset_id": "sha256:439904223470a829063d91d38aea03408aee74c49398dbb9f0656bc28ac15fe0",
+      "first_seen_at_utc": "2026-12-16T21:05:16Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
       }
     }
   ],
-  "event_count": 87,
+  "event_count": 89,
   "matured_20d": 41,
   "matured_60d": 0,
   "status": "results_available",
