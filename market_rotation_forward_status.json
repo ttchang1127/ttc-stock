@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-17",
-  "a_snapshot_count": 51,
+  "history_as_of": "2026-12-18",
+  "a_snapshot_count": 52,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -2469,10 +2469,32 @@
         "60d": {
           "status": "pending"
         }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-18T17:44:14Z"
+    },
+    {
+      "id": "2026-12-18:sector:consumer-staples:neutral_mixed",
+      "signal_as_of": "2026-12-18",
+      "sector": "sector:consumer-staples",
+      "from_state": "cooling",
+      "state": "neutral_mixed",
+      "etf": "XLP",
+      "dataset_id": "sha256:96307830a5333b02cd4b0d382f6201e2ac3d9bb0192d00cfad35d8b78e7666c0",
+      "first_seen_at_utc": "2026-12-18T17:44:14Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
       }
     }
   ],
-  "event_count": 90,
+  "event_count": 91,
   "matured_20d": 44,
   "matured_60d": 0,
   "status": "results_available",
