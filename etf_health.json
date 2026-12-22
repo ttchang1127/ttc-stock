@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "label": "research",
- "generated_at": "2026-12-19T17:08:21+00:00",
- "as_of": "2026-12-18",
+ "generated_at": "2026-12-22T04:00:08+00:00",
+ "as_of": "2026-12-21",
  "rule_version": "etf-health-2",
  "etf_list_version": "theme-etf-2",
  "benchmark": "SPY",
- "benchmark_r20_pct": 1.94,
+ "benchmark_r20_pct": 6.39,
  "thresholds": {
   "direction_r20": 0.02,
   "broad_breadth_up": 0.6,
@@ -45,10 +45,10 @@
    "state": "broad_advance",
    "direction": "up",
    "etf": {
-    "r5_pct": 9.69,
-    "r20_pct": 20.83,
-    "r60_pct": 12.83,
-    "rs20_pct": 18.89,
+    "r5_pct": 12.37,
+    "r20_pct": 29.14,
+    "r60_pct": 16.96,
+    "rs20_pct": 22.75,
     "above_ma50": true
    },
    "constituents": {
@@ -59,36 +59,36 @@
     "coverage_pct": 97.2
    },
    "breadth": {
-    "above_ma20_weighted_pct": 92.1,
+    "above_ma20_weighted_pct": 92.4,
     "above_ma50_weighted_pct": 86.8,
     "above_ma50_equal_pct": 75.0
    },
    "returns": {
-    "cap_weighted_r20_pct": 22.72,
-    "equal_weighted_r20_pct": 18.82,
-    "equal_minus_cap_pp": -3.9,
-    "tracking_gap_pp": 1.89
+    "cap_weighted_r20_pct": 31.7,
+    "equal_weighted_r20_pct": 25.79,
+    "equal_minus_cap_pp": -5.91,
+    "tracking_gap_pp": 2.57
    },
    "concentration": {
-    "top3_share_pct": 46.5,
+    "top3_share_pct": 41.4,
     "top_contributors": [
      {
       "ticker": "FTNT",
       "weight_pct": 8.85,
-      "r20_pct": 44.39,
-      "contribution_pp": 4.06
+      "r20_pct": 56.66,
+      "contribution_pp": 5.18
      },
      {
       "ticker": "PANW",
       "weight_pct": 9.62,
-      "r20_pct": 34.76,
-      "contribution_pp": 3.45
+      "r20_pct": 43.67,
+      "contribution_pp": 4.34
      },
      {
       "ticker": "CSCO",
       "weight_pct": 7.75,
-      "r20_pct": 38.3,
-      "contribution_pp": 3.06
+      "r20_pct": 45.08,
+      "contribution_pp": 3.61
      }
     ]
    },
@@ -98,9 +98,80 @@
      "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -9.32,
-     "flow_20d_pct": -14.52
+     "sessions_recorded": 53,
+     "flow_5d_pct": -10.81,
+     "flow_20d_pct": -15.72
+    }
+   },
+   "flags": [
+    "holdings_old"
+   ]
+  },
+  {
+   "ticker": "SOXX",
+   "theme": "半導體",
+   "fund_name": "iShares Semiconductor ETF",
+   "holdings_report_date": "2026-06-30",
+   "holdings_accession": "0002071691-26-019781",
+   "state": "narrow_advance",
+   "direction": "up",
+   "etf": {
+    "r5_pct": 14.21,
+    "r20_pct": 19.73,
+    "r60_pct": -22.6,
+    "rs20_pct": 13.34,
+    "above_ma50": false
+   },
+   "constituents": {
+    "holdings": 33,
+    "common_stock": 30,
+    "mapped": 29,
+    "priced": 29,
+    "coverage_pct": 99.2
+   },
+   "breadth": {
+    "above_ma20_weighted_pct": 84.9,
+    "above_ma50_weighted_pct": 38.1,
+    "above_ma50_equal_pct": 37.9
+   },
+   "returns": {
+    "cap_weighted_r20_pct": 19.27,
+    "equal_weighted_r20_pct": 19.28,
+    "equal_minus_cap_pp": 0.02,
+    "tracking_gap_pp": 0.46
+   },
+   "concentration": {
+    "top3_share_pct": 37.3,
+    "top_contributors": [
+     {
+      "ticker": "MU",
+      "weight_pct": 8.54,
+      "r20_pct": 34.56,
+      "contribution_pp": 2.98
+     },
+     {
+      "ticker": "MRVL",
+      "weight_pct": 5.22,
+      "r20_pct": 43.03,
+      "contribution_pp": 2.27
+     },
+     {
+      "ticker": "AVGO",
+      "weight_pct": 6.08,
+      "r20_pct": 31.58,
+      "contribution_pp": 1.94
+     }
+    ]
+   },
+   "flows": {
+    "nport": {
+     "net_3m_pct": 13.07,
+     "months": "2026-04～2026-06"
+    },
+    "estimated": {
+     "sessions_recorded": 53,
+     "flow_5d_pct": -10.17,
+     "flow_20d_pct": -24.17
     }
    },
    "flags": [
@@ -116,10 +187,10 @@
    "state": "narrow_advance",
    "direction": "up",
    "etf": {
-    "r5_pct": 9.8,
-    "r20_pct": 11.49,
-    "r60_pct": -4.07,
-    "rs20_pct": 9.55,
+    "r5_pct": 11.02,
+    "r20_pct": 18.29,
+    "r60_pct": -1.94,
+    "rs20_pct": 11.9,
     "above_ma50": true
    },
    "constituents": {
@@ -130,36 +201,36 @@
     "coverage_pct": 100.0
    },
    "breadth": {
-    "above_ma20_weighted_pct": 66.2,
-    "above_ma50_weighted_pct": 48.8,
-    "above_ma50_equal_pct": 41.3
+    "above_ma20_weighted_pct": 65.5,
+    "above_ma50_weighted_pct": 48.4,
+    "above_ma50_equal_pct": 39.7
    },
    "returns": {
-    "cap_weighted_r20_pct": 9.67,
-    "equal_weighted_r20_pct": 7.62,
-    "equal_minus_cap_pp": -2.05,
-    "tracking_gap_pp": 1.82
+    "cap_weighted_r20_pct": 17.46,
+    "equal_weighted_r20_pct": 13.08,
+    "equal_minus_cap_pp": -4.39,
+    "tracking_gap_pp": 0.83
    },
    "concentration": {
-    "top3_share_pct": 29.9,
+    "top3_share_pct": 26.7,
     "top_contributors": [
      {
       "ticker": "P",
       "weight_pct": 3.89,
-      "r20_pct": 26.69,
-      "contribution_pp": 1.04
+      "r20_pct": 49.02,
+      "contribution_pp": 1.91
      },
      {
-      "ticker": "CSCO",
-      "weight_pct": 2.55,
-      "r20_pct": 38.3,
-      "contribution_pp": 0.98
+      "ticker": "ANET",
+      "weight_pct": 4.18,
+      "r20_pct": 37.61,
+      "contribution_pp": 1.57
      },
      {
-      "ticker": "NTSK",
-      "weight_pct": 1.5,
-      "r20_pct": 58.43,
-      "contribution_pp": 0.88
+      "ticker": "NET",
+      "weight_pct": 2.65,
+      "r20_pct": 44.75,
+      "contribution_pp": 1.19
      }
     ]
    },
@@ -169,9 +240,9 @@
      "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -7.09,
-     "flow_20d_pct": -13.3
+     "sessions_recorded": 53,
+     "flow_5d_pct": -10.32,
+     "flow_20d_pct": -16.71
     }
    },
    "flags": [
@@ -179,354 +250,70 @@
    ]
   },
   {
-   "ticker": "XBI",
-   "theme": "生技",
-   "fund_name": "State Street(R) SPDR(R) S&P(R) Biotech ETF",
-   "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0001410368-26-089400",
-   "state": "narrow_advance",
-   "direction": "up",
-   "etf": {
-    "r5_pct": 1.34,
-    "r20_pct": 9.93,
-    "r60_pct": 1.53,
-    "rs20_pct": 7.99,
-    "above_ma50": true
-   },
-   "constituents": {
-    "holdings": 161,
-    "common_stock": 150,
-    "mapped": 145,
-    "priced": 144,
-    "coverage_pct": 95.5
-   },
-   "breadth": {
-    "above_ma20_weighted_pct": 47.7,
-    "above_ma50_weighted_pct": 50.2,
-    "above_ma50_equal_pct": 44.4
-   },
-   "returns": {
-    "cap_weighted_r20_pct": 9.69,
-    "equal_weighted_r20_pct": 7.34,
-    "equal_minus_cap_pp": -2.36,
-    "tracking_gap_pp": 0.24
-   },
-   "concentration": {
-    "top3_share_pct": 27.2,
-    "top_contributors": [
-     {
-      "ticker": "SMMT",
-      "weight_pct": 1.01,
-      "r20_pct": 121.76,
-      "contribution_pp": 1.29
-     },
-     {
-      "ticker": "VKTX",
-      "weight_pct": 1.3,
-      "r20_pct": 50.08,
-      "contribution_pp": 0.68
-     },
-     {
-      "ticker": "RLAY",
-      "weight_pct": 1.1,
-      "r20_pct": 57.2,
-      "contribution_pp": 0.66
-     }
-    ]
-   },
-   "flows": {
-    "nport": {
-     "net_3m_pct": 12.37,
-     "months": "2026-04～2026-06"
-    },
-    "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -1.82,
-     "flow_20d_pct": -10.36
-    }
-   },
-   "flags": [
-    "holdings_old"
-   ]
-  },
-  {
-   "ticker": "XPH",
-   "theme": "製藥",
-   "fund_name": "State Street(R) SPDR(R) S&P(R) Pharmaceuticals ETF",
-   "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0001410368-26-089171",
-   "state": "mixed",
-   "direction": "up",
-   "etf": {
-    "r5_pct": 3.54,
-    "r20_pct": 8.78,
-    "r60_pct": 3.9,
-    "rs20_pct": 6.84,
-    "above_ma50": true
-   },
-   "constituents": {
-    "holdings": 67,
-    "common_stock": 65,
-    "mapped": 62,
-    "priced": 57,
-    "coverage_pct": 88.2
-   },
-   "breadth": {
-    "above_ma20_weighted_pct": 56.2,
-    "above_ma50_weighted_pct": 58.8,
-    "above_ma50_equal_pct": 57.9
-   },
-   "returns": {
-    "cap_weighted_r20_pct": 8.85,
-    "equal_weighted_r20_pct": 8.49,
-    "equal_minus_cap_pp": -0.36,
-    "tracking_gap_pp": 0.06
-   },
-   "concentration": {
-    "top3_share_pct": 34.4,
-    "top_contributors": [
-     {
-      "ticker": "MBX",
-      "weight_pct": 2.72,
-      "r20_pct": 47.76,
-      "contribution_pp": 1.47
-     },
-     {
-      "ticker": "NUVB",
-      "weight_pct": 1.89,
-      "r20_pct": 40.94,
-      "contribution_pp": 0.88
-     },
-     {
-      "ticker": "AMLX",
-      "weight_pct": 2.04,
-      "r20_pct": 29.89,
-      "contribution_pp": 0.69
-     }
-    ]
-   },
-   "flows": {
-    "nport": {
-     "net_3m_pct": 10.95,
-     "months": "2026-04～2026-06"
-    },
-    "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -4.38,
-     "flow_20d_pct": 8.83
-    }
-   },
-   "flags": [
-    "holdings_old"
-   ]
-  },
-  {
-   "ticker": "IGV",
-   "theme": "軟體",
-   "fund_name": "iShares Expanded Tech-Software Sector ETF",
-   "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0002071691-26-019778",
-   "state": "narrow_advance",
-   "direction": "up",
-   "etf": {
-    "r5_pct": 7.56,
-    "r20_pct": 8.67,
-    "r60_pct": -2.54,
-    "rs20_pct": 6.73,
-    "above_ma50": true
-   },
-   "constituents": {
-    "holdings": 111,
-    "common_stock": 107,
-    "mapped": 105,
-    "priced": 104,
-    "coverage_pct": 98.0
-   },
-   "breadth": {
-    "above_ma20_weighted_pct": 63.3,
-    "above_ma50_weighted_pct": 57.6,
-    "above_ma50_equal_pct": 42.3
-   },
-   "returns": {
-    "cap_weighted_r20_pct": 9.53,
-    "equal_weighted_r20_pct": 2.56,
-    "equal_minus_cap_pp": -6.97,
-    "tracking_gap_pp": 0.86
-   },
-   "concentration": {
-    "top3_share_pct": 83.0,
-    "top_contributors": [
-     {
-      "ticker": "PANW",
-      "weight_pct": 10.37,
-      "r20_pct": 34.76,
-      "contribution_pp": 3.68
-     },
-     {
-      "ticker": "PLTR",
-      "weight_pct": 7.7,
-      "r20_pct": 32.91,
-      "contribution_pp": 2.59
-     },
-     {
-      "ticker": "FTNT",
-      "weight_pct": 3.62,
-      "r20_pct": 44.39,
-      "contribution_pp": 1.64
-     }
-    ]
-   },
-   "flows": {
-    "nport": {
-     "net_3m_pct": 13.31,
-     "months": "2026-04～2026-06"
-    },
-    "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -6.36,
-     "flow_20d_pct": -20.35
-    }
-   },
-   "flags": [
-    "holdings_old"
-   ]
-  },
-  {
-   "ticker": "SOXX",
+   "ticker": "SMH",
    "theme": "半導體",
-   "fund_name": "iShares Semiconductor ETF",
+   "fund_name": "VanEck Semiconductor ETF",
    "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0002071691-26-019781",
-   "state": "mixed",
+   "holdings_accession": "0001410368-26-086937",
+   "state": "narrow_advance",
    "direction": "up",
    "etf": {
-    "r5_pct": 11.38,
-    "r20_pct": 7.99,
-    "r60_pct": -21.05,
-    "rs20_pct": 6.05,
+    "r5_pct": 12.6,
+    "r20_pct": 16.77,
+    "r60_pct": -22.98,
+    "rs20_pct": 10.39,
     "above_ma50": false
    },
    "constituents": {
-    "holdings": 33,
-    "common_stock": 30,
-    "mapped": 29,
-    "priced": 29,
-    "coverage_pct": 99.2
+    "holdings": 26,
+    "common_stock": 25,
+    "mapped": 24,
+    "priced": 24,
+    "coverage_pct": 98.7
    },
    "breadth": {
-    "above_ma20_weighted_pct": 99.0,
-    "above_ma50_weighted_pct": 50.3,
-    "above_ma50_equal_pct": 51.7
+    "above_ma20_weighted_pct": 88.6,
+    "above_ma50_weighted_pct": 29.2,
+    "above_ma50_equal_pct": 41.7
    },
    "returns": {
-    "cap_weighted_r20_pct": 7.29,
-    "equal_weighted_r20_pct": 8.11,
-    "equal_minus_cap_pp": 0.81,
-    "tracking_gap_pp": 0.7
+    "cap_weighted_r20_pct": 16.84,
+    "equal_weighted_r20_pct": 18.19,
+    "equal_minus_cap_pp": 1.35,
+    "tracking_gap_pp": 0.07
    },
    "concentration": {
-    "top3_share_pct": 49.8,
+    "top3_share_pct": 37.5,
     "top_contributors": [
      {
-      "ticker": "MU",
-      "weight_pct": 8.54,
-      "r20_pct": 16.79,
-      "contribution_pp": 1.45
+      "ticker": "NVDA",
+      "weight_pct": 17.55,
+      "r20_pct": 12.85,
+      "contribution_pp": 2.29
      },
      {
       "ticker": "MRVL",
-      "weight_pct": 5.22,
-      "r20_pct": 26.53,
-      "contribution_pp": 1.4
+      "weight_pct": 4.66,
+      "r20_pct": 43.03,
+      "contribution_pp": 2.03
      },
      {
-      "ticker": "AVGO",
-      "weight_pct": 6.08,
-      "r20_pct": 12.81,
-      "contribution_pp": 0.79
+      "ticker": "MU",
+      "weight_pct": 5.67,
+      "r20_pct": 34.56,
+      "contribution_pp": 1.99
      }
     ]
    },
    "flows": {
     "nport": {
-     "net_3m_pct": 13.07,
+     "net_3m_pct": 5.86,
      "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -14.23,
-     "flow_20d_pct": -22.38
-    }
-   },
-   "flags": [
-    "holdings_old"
-   ]
-  },
-  {
-   "ticker": "ITA",
-   "theme": "航太國防",
-   "fund_name": "iShares U.S. Aerospace & Defense ETF",
-   "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0001004726-26-007012",
-   "state": "broad_advance",
-   "direction": "up",
-   "etf": {
-    "r5_pct": 0.02,
-    "r20_pct": 7.55,
-    "r60_pct": 3.43,
-    "rs20_pct": 5.61,
-    "above_ma50": true
-   },
-   "constituents": {
-    "holdings": 52,
-    "common_stock": 49,
-    "mapped": 47,
-    "priced": 47,
-    "coverage_pct": 100.0
-   },
-   "breadth": {
-    "above_ma20_weighted_pct": 82.4,
-    "above_ma50_weighted_pct": 87.4,
-    "above_ma50_equal_pct": 74.5
-   },
-   "returns": {
-    "cap_weighted_r20_pct": 8.02,
-    "equal_weighted_r20_pct": 9.93,
-    "equal_minus_cap_pp": 1.91,
-    "tracking_gap_pp": 0.46
-   },
-   "concentration": {
-    "top3_share_pct": 44.1,
-    "top_contributors": [
-     {
-      "ticker": "GE",
-      "weight_pct": 22.61,
-      "r20_pct": 6.45,
-      "contribution_pp": 1.46
-     },
-     {
-      "ticker": "AXON",
-      "weight_pct": 3.17,
-      "r20_pct": 43.6,
-      "contribution_pp": 1.38
-     },
-     {
-      "ticker": "RTX",
-      "weight_pct": 14.82,
-      "r20_pct": 4.67,
-      "contribution_pp": 0.69
-     }
-    ]
-   },
-   "flows": {
-    "nport": {
-     "net_3m_pct": -3.34,
-     "months": "2026-04～2026-06"
-    },
-    "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -0.62,
-     "flow_20d_pct": -9.82
+     "sessions_recorded": 53,
+     "flow_5d_pct": -9.05,
+     "flow_20d_pct": -16.79
     }
    },
    "flags": [
@@ -542,11 +329,11 @@
    "state": "data_limited",
    "direction": "up",
    "etf": {
-    "r5_pct": 4.86,
-    "r20_pct": 7.1,
-    "r60_pct": -11.81,
-    "rs20_pct": 5.16,
-    "above_ma50": false
+    "r5_pct": 7.55,
+    "r20_pct": 15.65,
+    "r60_pct": -10.68,
+    "rs20_pct": 9.27,
+    "above_ma50": true
    },
    "constituents": {
     "holdings": 68,
@@ -556,36 +343,36 @@
     "coverage_pct": 58.4
    },
    "breadth": {
-    "above_ma20_weighted_pct": 66.6,
-    "above_ma50_weighted_pct": 26.3,
-    "above_ma50_equal_pct": 37.0
+    "above_ma20_weighted_pct": 84.2,
+    "above_ma50_weighted_pct": 27.1,
+    "above_ma50_equal_pct": 40.7
    },
    "returns": {
-    "cap_weighted_r20_pct": 2.32,
-    "equal_weighted_r20_pct": 3.96,
-    "equal_minus_cap_pp": 1.64,
-    "tracking_gap_pp": 4.78
+    "cap_weighted_r20_pct": 11.64,
+    "equal_weighted_r20_pct": 14.04,
+    "equal_minus_cap_pp": 2.4,
+    "tracking_gap_pp": 4.02
    },
    "concentration": {
-    "top3_share_pct": 145.1,
+    "top3_share_pct": 58.3,
     "top_contributors": [
      {
       "ticker": "FANUF",
       "weight_pct": 7.65,
-      "r20_pct": 11.54,
-      "contribution_pp": 1.52
+      "r20_pct": 21.36,
+      "contribution_pp": 2.8
+     },
+     {
+      "ticker": "NVDA",
+      "weight_pct": 9.64,
+      "r20_pct": 12.85,
+      "contribution_pp": 2.13
      },
      {
       "ticker": "AVAV",
       "weight_pct": 1.66,
-      "r20_pct": 43.19,
-      "contribution_pp": 1.23
-     },
-     {
-      "ticker": "DFKUY",
-      "weight_pct": 3.1,
-      "r20_pct": 11.65,
-      "contribution_pp": 0.62
+      "r20_pct": 65.08,
+      "contribution_pp": 1.86
      }
     ]
    },
@@ -595,9 +382,9 @@
      "months": "2026-06～2026-08"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -6.48,
-     "flow_20d_pct": -14.26
+     "sessions_recorded": 53,
+     "flow_5d_pct": -6.61,
+     "flow_20d_pct": -18.32
     }
    },
    "flags": [
@@ -606,70 +393,70 @@
    ]
   },
   {
-   "ticker": "GDX",
-   "theme": "金礦",
-   "fund_name": "VanEck Gold Miners ETF",
+   "ticker": "IGV",
+   "theme": "軟體",
+   "fund_name": "iShares Expanded Tech-Software Sector ETF",
    "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0001410368-26-086986",
+   "holdings_accession": "0002071691-26-019778",
    "state": "narrow_advance",
    "direction": "up",
    "etf": {
-    "r5_pct": -2.27,
-    "r20_pct": 7.04,
-    "r60_pct": -16.55,
-    "rs20_pct": 5.1,
-    "above_ma50": false
+    "r5_pct": 8.97,
+    "r20_pct": 14.13,
+    "r60_pct": -1.32,
+    "rs20_pct": 7.74,
+    "above_ma50": true
    },
    "constituents": {
-    "holdings": 62,
-    "common_stock": 61,
-    "mapped": 33,
-    "priced": 33,
-    "coverage_pct": 78.9
+    "holdings": 111,
+    "common_stock": 107,
+    "mapped": 105,
+    "priced": 104,
+    "coverage_pct": 98.0
    },
    "breadth": {
-    "above_ma20_weighted_pct": 35.9,
-    "above_ma50_weighted_pct": 22.3,
-    "above_ma50_equal_pct": 18.2
+    "above_ma20_weighted_pct": 63.5,
+    "above_ma50_weighted_pct": 55.8,
+    "above_ma50_equal_pct": 39.4
    },
    "returns": {
-    "cap_weighted_r20_pct": 6.49,
-    "equal_weighted_r20_pct": 7.78,
-    "equal_minus_cap_pp": 1.29,
-    "tracking_gap_pp": 0.55
+    "cap_weighted_r20_pct": 16.09,
+    "equal_weighted_r20_pct": 7.31,
+    "equal_minus_cap_pp": -8.78,
+    "tracking_gap_pp": 1.96
    },
    "concentration": {
-    "top3_share_pct": 41.6,
+    "top3_share_pct": 63.4,
     "top_contributors": [
      {
-      "ticker": "WPM",
-      "weight_pct": 5.6,
-      "r20_pct": 14.89,
-      "contribution_pp": 1.06
+      "ticker": "PANW",
+      "weight_pct": 10.37,
+      "r20_pct": 43.67,
+      "contribution_pp": 4.63
      },
      {
-      "ticker": "NEM",
-      "weight_pct": 10.41,
-      "r20_pct": 6.34,
-      "contribution_pp": 0.84
+      "ticker": "PLTR",
+      "weight_pct": 7.7,
+      "r20_pct": 44.29,
+      "contribution_pp": 3.48
      },
      {
-      "ticker": "AEM",
-      "weight_pct": 10.67,
-      "r20_pct": 5.98,
-      "contribution_pp": 0.81
+      "ticker": "FTNT",
+      "weight_pct": 3.62,
+      "r20_pct": 56.66,
+      "contribution_pp": 2.09
      }
     ]
    },
    "flows": {
     "nport": {
-     "net_3m_pct": -2.47,
+     "net_3m_pct": 13.31,
      "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": 1.4,
-     "flow_20d_pct": -0.91
+     "sessions_recorded": 53,
+     "flow_5d_pct": -7.56,
+     "flow_20d_pct": -21.96
     }
    },
    "flags": [
@@ -685,10 +472,10 @@
    "state": "data_limited",
    "direction": "up",
    "etf": {
-    "r5_pct": 5.8,
-    "r20_pct": 5.65,
-    "r60_pct": -10.97,
-    "rs20_pct": 3.71,
+    "r5_pct": 4.82,
+    "r20_pct": 13.89,
+    "r60_pct": -12.19,
+    "rs20_pct": 7.51,
     "above_ma50": false
    },
    "constituents": {
@@ -704,31 +491,31 @@
     "above_ma50_equal_pct": 28.6
    },
    "returns": {
-    "cap_weighted_r20_pct": 2.75,
-    "equal_weighted_r20_pct": -2.45,
-    "equal_minus_cap_pp": -5.2,
-    "tracking_gap_pp": 2.9
+    "cap_weighted_r20_pct": 12.1,
+    "equal_weighted_r20_pct": 6.55,
+    "equal_minus_cap_pp": -5.55,
+    "tracking_gap_pp": 1.79
    },
    "concentration": {
-    "top3_share_pct": 208.5,
+    "top3_share_pct": 69.9,
     "top_contributors": [
      {
       "ticker": "ENLT",
       "weight_pct": 7.19,
-      "r20_pct": 35.88,
-      "contribution_pp": 4.39
+      "r20_pct": 36.42,
+      "contribution_pp": 4.45
      },
      {
-      "ticker": "RUN",
-      "weight_pct": 3.78,
-      "r20_pct": 14.19,
-      "contribution_pp": 0.91
+      "ticker": "NXT",
+      "weight_pct": 8.78,
+      "r20_pct": 14.15,
+      "contribution_pp": 2.11
      },
      {
-      "ticker": "CWEN",
-      "weight_pct": 3.65,
-      "r20_pct": 7.15,
-      "contribution_pp": 0.44
+      "ticker": "FSLR",
+      "weight_pct": 9.85,
+      "r20_pct": 11.31,
+      "contribution_pp": 1.89
      }
     ]
    },
@@ -738,13 +525,155 @@
      "months": "2026-06～2026-08"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -6.39,
-     "flow_20d_pct": 5.5
+     "sessions_recorded": 53,
+     "flow_5d_pct": -5.67,
+     "flow_20d_pct": 2.81
     }
    },
    "flags": [
     "low_coverage"
+   ]
+  },
+  {
+   "ticker": "ITA",
+   "theme": "航太國防",
+   "fund_name": "iShares U.S. Aerospace & Defense ETF",
+   "holdings_report_date": "2026-06-30",
+   "holdings_accession": "0001004726-26-007012",
+   "state": "broad_advance",
+   "direction": "up",
+   "etf": {
+    "r5_pct": 2.78,
+    "r20_pct": 13.0,
+    "r60_pct": 4.92,
+    "rs20_pct": 6.62,
+    "above_ma50": true
+   },
+   "constituents": {
+    "holdings": 52,
+    "common_stock": 49,
+    "mapped": 47,
+    "priced": 47,
+    "coverage_pct": 100.0
+   },
+   "breadth": {
+    "above_ma20_weighted_pct": 89.6,
+    "above_ma50_weighted_pct": 88.0,
+    "above_ma50_equal_pct": 78.7
+   },
+   "returns": {
+    "cap_weighted_r20_pct": 14.41,
+    "equal_weighted_r20_pct": 18.45,
+    "equal_minus_cap_pp": 4.04,
+    "tracking_gap_pp": 1.41
+   },
+   "concentration": {
+    "top3_share_pct": 40.5,
+    "top_contributors": [
+     {
+      "ticker": "GE",
+      "weight_pct": 22.61,
+      "r20_pct": 12.79,
+      "contribution_pp": 2.89
+     },
+     {
+      "ticker": "AXON",
+      "weight_pct": 3.17,
+      "r20_pct": 53.11,
+      "contribution_pp": 1.68
+     },
+     {
+      "ticker": "RKLB",
+      "weight_pct": 3.63,
+      "r20_pct": 34.57,
+      "contribution_pp": 1.26
+     }
+    ]
+   },
+   "flows": {
+    "nport": {
+     "net_3m_pct": -3.34,
+     "months": "2026-04～2026-06"
+    },
+    "estimated": {
+     "sessions_recorded": 53,
+     "flow_5d_pct": -1.92,
+     "flow_20d_pct": -14.31
+    }
+   },
+   "flags": [
+    "holdings_old"
+   ]
+  },
+  {
+   "ticker": "GDX",
+   "theme": "金礦",
+   "fund_name": "VanEck Gold Miners ETF",
+   "holdings_report_date": "2026-06-30",
+   "holdings_accession": "0001410368-26-086986",
+   "state": "narrow_advance",
+   "direction": "up",
+   "etf": {
+    "r5_pct": 1.81,
+    "r20_pct": 12.98,
+    "r60_pct": -16.79,
+    "rs20_pct": 6.6,
+    "above_ma50": false
+   },
+   "constituents": {
+    "holdings": 62,
+    "common_stock": 61,
+    "mapped": 33,
+    "priced": 33,
+    "coverage_pct": 78.9
+   },
+   "breadth": {
+    "above_ma20_weighted_pct": 13.5,
+    "above_ma50_weighted_pct": 22.3,
+    "above_ma50_equal_pct": 18.2
+   },
+   "returns": {
+    "cap_weighted_r20_pct": 12.67,
+    "equal_weighted_r20_pct": 14.52,
+    "equal_minus_cap_pp": 1.85,
+    "tracking_gap_pp": 0.31
+   },
+   "concentration": {
+    "top3_share_pct": 38.1,
+    "top_contributors": [
+     {
+      "ticker": "NEM",
+      "weight_pct": 10.41,
+      "r20_pct": 12.98,
+      "contribution_pp": 1.71
+     },
+     {
+      "ticker": "WPM",
+      "weight_pct": 5.6,
+      "r20_pct": 22.05,
+      "contribution_pp": 1.57
+     },
+     {
+      "ticker": "AEM",
+      "weight_pct": 10.67,
+      "r20_pct": 11.42,
+      "contribution_pp": 1.54
+     }
+    ]
+   },
+   "flows": {
+    "nport": {
+     "net_3m_pct": -2.47,
+     "months": "2026-04～2026-06"
+    },
+    "estimated": {
+     "sessions_recorded": 53,
+     "flow_5d_pct": 3.01,
+     "flow_20d_pct": -3.38
+    }
+   },
+   "flags": [
+    "holdings_old"
    ]
   },
   {
@@ -756,10 +685,10 @@
    "state": "data_limited",
    "direction": "up",
    "etf": {
-    "r5_pct": 5.65,
-    "r20_pct": 5.65,
-    "r60_pct": -25.87,
-    "rs20_pct": 3.71,
+    "r5_pct": 5.36,
+    "r20_pct": 12.95,
+    "r60_pct": -26.03,
+    "rs20_pct": 6.57,
     "above_ma50": false
    },
    "constituents": {
@@ -770,36 +699,36 @@
     "coverage_pct": 62.2
    },
    "breadth": {
-    "above_ma20_weighted_pct": 74.6,
-    "above_ma50_weighted_pct": 3.3,
-    "above_ma50_equal_pct": 11.5
+    "above_ma20_weighted_pct": 77.8,
+    "above_ma50_weighted_pct": 11.5,
+    "above_ma50_equal_pct": 15.4
    },
    "returns": {
-    "cap_weighted_r20_pct": 4.59,
-    "equal_weighted_r20_pct": 1.53,
-    "equal_minus_cap_pp": -3.07,
-    "tracking_gap_pp": 1.06
+    "cap_weighted_r20_pct": 11.61,
+    "equal_weighted_r20_pct": 6.32,
+    "equal_minus_cap_pp": -5.29,
+    "tracking_gap_pp": 1.34
    },
    "concentration": {
-    "top3_share_pct": 116.7,
+    "top3_share_pct": 73.6,
     "top_contributors": [
      {
       "ticker": "CCJ",
       "weight_pct": 22.18,
-      "r20_pct": 10.68,
-      "contribution_pp": 3.83
+      "r20_pct": 16.48,
+      "contribution_pp": 5.91
      },
      {
       "ticker": "NXE",
       "weight_pct": 6.07,
-      "r20_pct": 9.38,
-      "contribution_pp": 0.92
+      "r20_pct": 16.56,
+      "contribution_pp": 1.63
      },
      {
-      "ticker": "DNN",
-      "weight_pct": 2.73,
-      "r20_pct": 13.81,
-      "contribution_pp": 0.61
+      "ticker": "OKLO",
+      "weight_pct": 6.09,
+      "r20_pct": 10.23,
+      "contribution_pp": 1.01
      }
     ]
    },
@@ -809,9 +738,9 @@
      "months": "2026-05～2026-07"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -6.31,
-     "flow_20d_pct": -17.29
+     "sessions_recorded": 53,
+     "flow_5d_pct": -5.49,
+     "flow_20d_pct": -20.27
     }
    },
    "flags": [
@@ -819,70 +748,70 @@
    ]
   },
   {
-   "ticker": "SMH",
-   "theme": "半導體",
-   "fund_name": "VanEck Semiconductor ETF",
+   "ticker": "XBI",
+   "theme": "生技",
+   "fund_name": "State Street(R) SPDR(R) S&P(R) Biotech ETF",
    "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0001410368-26-086937",
-   "state": "mixed",
+   "holdings_accession": "0001410368-26-089400",
+   "state": "narrow_advance",
    "direction": "up",
    "etf": {
-    "r5_pct": 10.21,
-    "r20_pct": 5.17,
-    "r60_pct": -21.63,
-    "rs20_pct": 3.23,
-    "above_ma50": false
+    "r5_pct": 1.43,
+    "r20_pct": 12.8,
+    "r60_pct": 1.99,
+    "rs20_pct": 6.41,
+    "above_ma50": true
    },
    "constituents": {
-    "holdings": 26,
-    "common_stock": 25,
-    "mapped": 24,
-    "priced": 24,
-    "coverage_pct": 98.7
+    "holdings": 161,
+    "common_stock": 150,
+    "mapped": 145,
+    "priced": 144,
+    "coverage_pct": 95.5
    },
    "breadth": {
-    "above_ma20_weighted_pct": 100.0,
-    "above_ma50_weighted_pct": 39.9,
-    "above_ma50_equal_pct": 54.2
+    "above_ma20_weighted_pct": 43.3,
+    "above_ma50_weighted_pct": 50.5,
+    "above_ma50_equal_pct": 44.4
    },
    "returns": {
-    "cap_weighted_r20_pct": 4.99,
-    "equal_weighted_r20_pct": 7.53,
-    "equal_minus_cap_pp": 2.54,
-    "tracking_gap_pp": 0.18
+    "cap_weighted_r20_pct": 12.45,
+    "equal_weighted_r20_pct": 11.03,
+    "equal_minus_cap_pp": -1.42,
+    "tracking_gap_pp": 0.35
    },
    "concentration": {
-    "top3_share_pct": 58.3,
+    "top3_share_pct": 20.6,
     "top_contributors": [
      {
-      "ticker": "MRVL",
-      "weight_pct": 4.66,
-      "r20_pct": 26.53,
-      "contribution_pp": 1.25
+      "ticker": "SMMT",
+      "weight_pct": 1.01,
+      "r20_pct": 126.23,
+      "contribution_pp": 1.34
      },
      {
-      "ticker": "MU",
-      "weight_pct": 5.67,
-      "r20_pct": 16.79,
-      "contribution_pp": 0.97
+      "ticker": "RLAY",
+      "weight_pct": 1.1,
+      "r20_pct": 57.38,
+      "contribution_pp": 0.66
      },
      {
-      "ticker": "AVGO",
-      "weight_pct": 5.28,
-      "r20_pct": 12.81,
-      "contribution_pp": 0.69
+      "ticker": "ALKS",
+      "weight_pct": 1.11,
+      "r20_pct": 48.2,
+      "contribution_pp": 0.56
      }
     ]
    },
    "flows": {
     "nport": {
-     "net_3m_pct": 5.86,
+     "net_3m_pct": 12.37,
      "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -12.55,
-     "flow_20d_pct": -15.16
+     "sessions_recorded": 53,
+     "flow_5d_pct": -1.2,
+     "flow_20d_pct": -10.28
     }
    },
    "flags": [
@@ -890,144 +819,75 @@
    ]
   },
   {
-   "ticker": "COPX",
-   "theme": "銅礦",
-   "fund_name": "Global X Copper Miners ETF",
-   "holdings_report_date": "2026-07-31",
-   "holdings_accession": "0002048251-26-008644",
-   "state": "data_limited",
+   "ticker": "XPH",
+   "theme": "製藥",
+   "fund_name": "State Street(R) SPDR(R) S&P(R) Pharmaceuticals ETF",
+   "holdings_report_date": "2026-06-30",
+   "holdings_accession": "0001410368-26-089171",
+   "state": "broad_advance",
    "direction": "up",
    "etf": {
-    "r5_pct": 0.0,
-    "r20_pct": 2.88,
-    "r60_pct": -29.29,
-    "rs20_pct": 0.94,
-    "above_ma50": false
+    "r5_pct": 2.46,
+    "r20_pct": 11.12,
+    "r60_pct": 4.49,
+    "rs20_pct": 4.73,
+    "above_ma50": true
    },
    "constituents": {
-    "holdings": 63,
-    "common_stock": 40,
-    "mapped": 13,
-    "priced": 12,
-    "coverage_pct": 27.3
+    "holdings": 67,
+    "common_stock": 65,
+    "mapped": 62,
+    "priced": 57,
+    "coverage_pct": 88.2
    },
    "breadth": {
-    "above_ma20_weighted_pct": 42.0,
-    "above_ma50_weighted_pct": 0.0,
-    "above_ma50_equal_pct": 0.0
+    "above_ma20_weighted_pct": 52.4,
+    "above_ma50_weighted_pct": 64.9,
+    "above_ma50_equal_pct": 64.9
    },
    "returns": {
-    "cap_weighted_r20_pct": 0.45,
-    "equal_weighted_r20_pct": -4.99,
-    "equal_minus_cap_pp": -5.44,
-    "tracking_gap_pp": 2.43
+    "cap_weighted_r20_pct": 11.84,
+    "equal_weighted_r20_pct": 11.82,
+    "equal_minus_cap_pp": -0.01,
+    "tracking_gap_pp": 0.72
    },
    "concentration": {
-    "top3_share_pct": null,
+    "top3_share_pct": 27.4,
     "top_contributors": [
      {
-      "ticker": "HBM",
-      "weight_pct": 5.26,
-      "r20_pct": 9.01,
-      "contribution_pp": 1.74
+      "ticker": "MBX",
+      "weight_pct": 2.72,
+      "r20_pct": 40.99,
+      "contribution_pp": 1.26
      },
      {
-      "ticker": "FCX",
-      "weight_pct": 4.76,
-      "r20_pct": 3.6,
-      "contribution_pp": 0.63
+      "ticker": "NUVB",
+      "weight_pct": 1.89,
+      "r20_pct": 46.58,
+      "contribution_pp": 1.0
      },
      {
-      "ticker": "NGXXF",
-      "weight_pct": 1.43,
-      "r20_pct": 7.3,
-      "contribution_pp": 0.38
+      "ticker": "BIOA",
+      "weight_pct": 1.5,
+      "r20_pct": 57.24,
+      "contribution_pp": 0.97
      }
     ]
    },
    "flows": {
     "nport": {
-     "net_3m_pct": 1.72,
-     "months": "2026-05～2026-07"
+     "net_3m_pct": 10.95,
+     "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -0.79,
-     "flow_20d_pct": -36.89
+     "sessions_recorded": 53,
+     "flow_5d_pct": -2.98,
+     "flow_20d_pct": 8.45
     }
    },
    "flags": [
-    "low_coverage"
+    "holdings_old"
    ]
-  },
-  {
-   "ticker": "PAVE",
-   "theme": "基礎建設",
-   "fund_name": "Global X U.S. Infrastructure Development ETF",
-   "holdings_report_date": "2026-08-31",
-   "holdings_accession": "0002048251-26-009604",
-   "state": "narrow_advance",
-   "direction": "up",
-   "etf": {
-    "r5_pct": 1.55,
-    "r20_pct": 2.57,
-    "r60_pct": -1.51,
-    "rs20_pct": 0.63,
-    "above_ma50": false
-   },
-   "constituents": {
-    "holdings": 100,
-    "common_stock": 100,
-    "mapped": 94,
-    "priced": 93,
-    "coverage_pct": 89.0
-   },
-   "breadth": {
-    "above_ma20_weighted_pct": 51.8,
-    "above_ma50_weighted_pct": 45.8,
-    "above_ma50_equal_pct": 38.7
-   },
-   "returns": {
-    "cap_weighted_r20_pct": 3.28,
-    "equal_weighted_r20_pct": 2.38,
-    "equal_minus_cap_pp": -0.89,
-    "tracking_gap_pp": 0.71
-   },
-   "concentration": {
-    "top3_share_pct": 33.7,
-    "top_contributors": [
-     {
-      "ticker": "ATI",
-      "weight_pct": 1.64,
-      "r20_pct": 21.61,
-      "contribution_pp": 0.4
-     },
-     {
-      "ticker": "PWR",
-      "weight_pct": 2.93,
-      "r20_pct": 12.02,
-      "contribution_pp": 0.4
-     },
-     {
-      "ticker": "HWM",
-      "weight_pct": 2.69,
-      "r20_pct": 10.18,
-      "contribution_pp": 0.31
-     }
-    ]
-   },
-   "flows": {
-    "nport": {
-     "net_3m_pct": 9.12,
-     "months": "2026-06～2026-08"
-    },
-    "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -2.95,
-     "flow_20d_pct": -6.8
-    }
-   },
-   "flags": []
   },
   {
    "ticker": "XES",
@@ -1038,10 +898,10 @@
    "state": "narrow_advance",
    "direction": "up",
    "etf": {
-    "r5_pct": 6.64,
-    "r20_pct": 2.5,
-    "r60_pct": -14.06,
-    "rs20_pct": 0.56,
+    "r5_pct": 10.58,
+    "r20_pct": 9.05,
+    "r60_pct": -13.09,
+    "rs20_pct": 2.67,
     "above_ma50": false
    },
    "constituents": {
@@ -1052,36 +912,36 @@
     "coverage_pct": 90.9
    },
    "breadth": {
-    "above_ma20_weighted_pct": 67.1,
-    "above_ma50_weighted_pct": 17.9,
-    "above_ma50_equal_pct": 19.4
+    "above_ma20_weighted_pct": 74.0,
+    "above_ma50_weighted_pct": 26.7,
+    "above_ma50_equal_pct": 29.0
    },
    "returns": {
-    "cap_weighted_r20_pct": 2.63,
-    "equal_weighted_r20_pct": 2.38,
-    "equal_minus_cap_pp": -0.24,
-    "tracking_gap_pp": 0.13
+    "cap_weighted_r20_pct": 9.92,
+    "equal_weighted_r20_pct": 9.31,
+    "equal_minus_cap_pp": -0.61,
+    "tracking_gap_pp": 0.87
    },
    "concentration": {
-    "top3_share_pct": 59.8,
+    "top3_share_pct": 33.2,
     "top_contributors": [
      {
       "ticker": "SEI",
       "weight_pct": 4.71,
-      "r20_pct": 15.37,
-      "contribution_pp": 0.8
+      "r20_pct": 31.81,
+      "contribution_pp": 1.65
      },
      {
-      "ticker": "SDRL",
-      "weight_pct": 3.37,
-      "r20_pct": 11.0,
-      "contribution_pp": 0.41
+      "ticker": "KGS",
+      "weight_pct": 4.51,
+      "r20_pct": 17.85,
+      "contribution_pp": 0.89
      },
      {
-      "ticker": "NE",
-      "weight_pct": 3.22,
-      "r20_pct": 10.3,
-      "contribution_pp": 0.37
+      "ticker": "AESI",
+      "weight_pct": 3.08,
+      "r20_pct": 22.29,
+      "contribution_pp": 0.76
      }
     ]
    },
@@ -1091,9 +951,80 @@
      "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -0.94,
-     "flow_20d_pct": -46.44
+     "sessions_recorded": 53,
+     "flow_5d_pct": -7.29,
+     "flow_20d_pct": -49.47
+    }
+   },
+   "flags": [
+    "holdings_old"
+   ]
+  },
+  {
+   "ticker": "XME",
+   "theme": "金屬採礦",
+   "fund_name": "State Street(R) SPDR(R) S&P(R) Metals & Mining ETF",
+   "holdings_report_date": "2026-06-30",
+   "holdings_accession": "0001410368-26-089251",
+   "state": "narrow_advance",
+   "direction": "up",
+   "etf": {
+    "r5_pct": 5.87,
+    "r20_pct": 8.75,
+    "r60_pct": -19.39,
+    "rs20_pct": 2.37,
+    "above_ma50": false
+   },
+   "constituents": {
+    "holdings": 43,
+    "common_stock": 39,
+    "mapped": 39,
+    "priced": 39,
+    "coverage_pct": 100.0
+   },
+   "breadth": {
+    "above_ma20_weighted_pct": 43.3,
+    "above_ma50_weighted_pct": 20.4,
+    "above_ma50_equal_pct": 17.9
+   },
+   "returns": {
+    "cap_weighted_r20_pct": 7.62,
+    "equal_weighted_r20_pct": 6.42,
+    "equal_minus_cap_pp": -1.19,
+    "tracking_gap_pp": 1.14
+   },
+   "concentration": {
+    "top3_share_pct": 30.1,
+    "top_contributors": [
+     {
+      "ticker": "HYMC",
+      "weight_pct": 2.68,
+      "r20_pct": 29.02,
+      "contribution_pp": 0.78
+     },
+     {
+      "ticker": "CDE",
+      "weight_pct": 4.46,
+      "r20_pct": 17.22,
+      "contribution_pp": 0.77
+     },
+     {
+      "ticker": "MTRN",
+      "weight_pct": 4.22,
+      "r20_pct": 17.69,
+      "contribution_pp": 0.75
+     }
+    ]
+   },
+   "flows": {
+    "nport": {
+     "net_3m_pct": 1.77,
+     "months": "2026-04～2026-06"
+    },
+    "estimated": {
+     "sessions_recorded": 53,
+     "flow_5d_pct": -3.36,
+     "flow_20d_pct": -21.03
     }
    },
    "flags": [
@@ -1109,10 +1040,10 @@
    "state": "data_limited",
    "direction": "up",
    "etf": {
-    "r5_pct": 2.41,
-    "r20_pct": 2.43,
-    "r60_pct": -19.14,
-    "rs20_pct": 0.49,
+    "r5_pct": 4.13,
+    "r20_pct": 8.25,
+    "r60_pct": -18.47,
+    "rs20_pct": 1.87,
     "above_ma50": false
    },
    "constituents": {
@@ -1123,36 +1054,36 @@
     "coverage_pct": 34.8
    },
    "breadth": {
-    "above_ma20_weighted_pct": 32.3,
+    "above_ma20_weighted_pct": 98.5,
     "above_ma50_weighted_pct": 12.1,
     "above_ma50_equal_pct": 20.0
    },
    "returns": {
-    "cap_weighted_r20_pct": 2.99,
-    "equal_weighted_r20_pct": -2.42,
-    "equal_minus_cap_pp": -5.41,
-    "tracking_gap_pp": 0.56
+    "cap_weighted_r20_pct": 9.02,
+    "equal_weighted_r20_pct": 7.38,
+    "equal_minus_cap_pp": -1.64,
+    "tracking_gap_pp": 0.77
    },
    "concentration": {
-    "top3_share_pct": 107.9,
+    "top3_share_pct": 87.9,
     "top_contributors": [
      {
       "ticker": "RTNTF",
       "weight_pct": 22.89,
-      "r20_pct": 3.84,
-      "contribution_pp": 2.53
+      "r20_pct": 8.64,
+      "contribution_pp": 5.68
      },
      {
       "ticker": "TSLA",
       "weight_pct": 3.77,
-      "r20_pct": 5.05,
-      "contribution_pp": 0.55
+      "r20_pct": 13.22,
+      "contribution_pp": 1.43
      },
      {
-      "ticker": "LCID",
-      "weight_pct": 0.44,
-      "r20_pct": 11.83,
-      "contribution_pp": 0.15
+      "ticker": "ALB",
+      "weight_pct": 4.53,
+      "r20_pct": 6.23,
+      "contribution_pp": 0.81
      }
     ]
    },
@@ -1162,9 +1093,9 @@
      "months": "2026-05～2026-07"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -3.18,
-     "flow_20d_pct": -13.82
+     "sessions_recorded": 53,
+     "flow_5d_pct": -3.52,
+     "flow_20d_pct": -17.04
     }
    },
    "flags": [
@@ -1172,70 +1103,210 @@
    ]
   },
   {
-   "ticker": "XME",
-   "theme": "金屬採礦",
-   "fund_name": "State Street(R) SPDR(R) S&P(R) Metals & Mining ETF",
-   "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0001410368-26-089251",
-   "state": "mixed",
-   "direction": "flat",
+   "ticker": "COPX",
+   "theme": "銅礦",
+   "fund_name": "Global X Copper Miners ETF",
+   "holdings_report_date": "2026-07-31",
+   "holdings_accession": "0002048251-26-008644",
+   "state": "data_limited",
+   "direction": "up",
    "etf": {
-    "r5_pct": 2.51,
-    "r20_pct": 1.26,
-    "r60_pct": -19.91,
-    "rs20_pct": -0.68,
+    "r5_pct": 3.89,
+    "r20_pct": 8.08,
+    "r60_pct": -29.81,
+    "rs20_pct": 1.69,
     "above_ma50": false
    },
    "constituents": {
-    "holdings": 43,
-    "common_stock": 39,
-    "mapped": 39,
-    "priced": 39,
-    "coverage_pct": 100.0
+    "holdings": 63,
+    "common_stock": 40,
+    "mapped": 13,
+    "priced": 12,
+    "coverage_pct": 27.3
    },
    "breadth": {
-    "above_ma20_weighted_pct": 50.4,
-    "above_ma50_weighted_pct": 12.3,
-    "above_ma50_equal_pct": 10.3
+    "above_ma20_weighted_pct": 42.0,
+    "above_ma50_weighted_pct": 0.0,
+    "above_ma50_equal_pct": 0.0
    },
    "returns": {
-    "cap_weighted_r20_pct": 0.16,
-    "equal_weighted_r20_pct": -0.77,
-    "equal_minus_cap_pp": -0.94,
-    "tracking_gap_pp": 1.1
+    "cap_weighted_r20_pct": 7.0,
+    "equal_weighted_r20_pct": 0.43,
+    "equal_minus_cap_pp": -6.58,
+    "tracking_gap_pp": 1.07
    },
    "concentration": {
-    "top3_share_pct": null,
+    "top3_share_pct": 90.6,
     "top_contributors": [
      {
-      "ticker": "HYMC",
-      "weight_pct": 2.68,
-      "r20_pct": 21.12,
-      "contribution_pp": 0.57
+      "ticker": "HBM",
+      "weight_pct": 5.26,
+      "r20_pct": 15.48,
+      "contribution_pp": 2.99
      },
      {
-      "ticker": "RGLD",
-      "weight_pct": 4.26,
-      "r20_pct": 10.73,
-      "contribution_pp": 0.46
+      "ticker": "FCX",
+      "weight_pct": 4.76,
+      "r20_pct": 12.05,
+      "contribution_pp": 2.11
      },
      {
-      "ticker": "CDE",
-      "weight_pct": 4.46,
-      "r20_pct": 9.36,
-      "contribution_pp": 0.42
+      "ticker": "SCCO",
+      "weight_pct": 5.08,
+      "r20_pct": 6.67,
+      "contribution_pp": 1.25
      }
     ]
    },
    "flows": {
     "nport": {
-     "net_3m_pct": 1.77,
+     "net_3m_pct": 1.72,
+     "months": "2026-05～2026-07"
+    },
+    "estimated": {
+     "sessions_recorded": 53,
+     "flow_5d_pct": 0.04,
+     "flow_20d_pct": -39.96
+    }
+   },
+   "flags": [
+    "low_coverage"
+   ]
+  },
+  {
+   "ticker": "PAVE",
+   "theme": "基礎建設",
+   "fund_name": "Global X U.S. Infrastructure Development ETF",
+   "holdings_report_date": "2026-08-31",
+   "holdings_accession": "0002048251-26-009604",
+   "state": "narrow_advance",
+   "direction": "up",
+   "etf": {
+    "r5_pct": 3.28,
+    "r20_pct": 7.26,
+    "r60_pct": -1.63,
+    "rs20_pct": 0.87,
+    "above_ma50": true
+   },
+   "constituents": {
+    "holdings": 100,
+    "common_stock": 100,
+    "mapped": 94,
+    "priced": 93,
+    "coverage_pct": 89.0
+   },
+   "breadth": {
+    "above_ma20_weighted_pct": 55.4,
+    "above_ma50_weighted_pct": 49.5,
+    "above_ma50_equal_pct": 45.2
+   },
+   "returns": {
+    "cap_weighted_r20_pct": 8.42,
+    "equal_weighted_r20_pct": 8.42,
+    "equal_minus_cap_pp": 0.0,
+    "tracking_gap_pp": 1.17
+   },
+   "concentration": {
+    "top3_share_pct": 20.3,
+    "top_contributors": [
+     {
+      "ticker": "PWR",
+      "weight_pct": 2.93,
+      "r20_pct": 18.53,
+      "contribution_pp": 0.61
+     },
+     {
+      "ticker": "ATI",
+      "weight_pct": 1.64,
+      "r20_pct": 30.44,
+      "contribution_pp": 0.56
+     },
+     {
+      "ticker": "HWM",
+      "weight_pct": 2.69,
+      "r20_pct": 17.86,
+      "contribution_pp": 0.54
+     }
+    ]
+   },
+   "flows": {
+    "nport": {
+     "net_3m_pct": 9.12,
+     "months": "2026-06～2026-08"
+    },
+    "estimated": {
+     "sessions_recorded": 53,
+     "flow_5d_pct": -2.22,
+     "flow_20d_pct": -9.42
+    }
+   },
+   "flags": []
+  },
+  {
+   "ticker": "JETS",
+   "theme": "航空",
+   "fund_name": "U.S. Global Jets ETF",
+   "holdings_report_date": "2026-06-30",
+   "holdings_accession": "0001193125-26-370745",
+   "state": "narrow_advance",
+   "direction": "up",
+   "etf": {
+    "r5_pct": -0.92,
+    "r20_pct": 3.24,
+    "r60_pct": -3.38,
+    "rs20_pct": -3.14,
+    "above_ma50": true
+   },
+   "constituents": {
+    "holdings": 50,
+    "common_stock": 48,
+    "mapped": 42,
+    "priced": 29,
+    "coverage_pct": 84.7
+   },
+   "breadth": {
+    "above_ma20_weighted_pct": 16.2,
+    "above_ma50_weighted_pct": 35.3,
+    "above_ma50_equal_pct": 41.4
+   },
+   "returns": {
+    "cap_weighted_r20_pct": 3.14,
+    "equal_weighted_r20_pct": 5.42,
+    "equal_minus_cap_pp": 2.28,
+    "tracking_gap_pp": 0.11
+   },
+   "concentration": {
+    "top3_share_pct": 46.8,
+    "top_contributors": [
+     {
+      "ticker": "UAL",
+      "weight_pct": 11.07,
+      "r20_pct": 5.42,
+      "contribution_pp": 0.71
+     },
+     {
+      "ticker": "ULCC",
+      "weight_pct": 4.05,
+      "r20_pct": 8.6,
+      "contribution_pp": 0.41
+     },
+     {
+      "ticker": "DAL",
+      "weight_pct": 10.5,
+      "r20_pct": 2.75,
+      "contribution_pp": 0.34
+     }
+    ]
+   },
+   "flows": {
+    "nport": {
+     "net_3m_pct": 4.29,
      "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -1.75,
-     "flow_20d_pct": -17.0
+     "sessions_recorded": 53,
+     "flow_5d_pct": 4.16,
+     "flow_20d_pct": -4.43
     }
    },
    "flags": [
@@ -1248,13 +1319,13 @@
    "fund_name": "iShares U.S. Medical Devices ETF",
    "holdings_report_date": "2026-06-30",
    "holdings_accession": "0001004726-26-007024",
-   "state": "mixed",
-   "direction": "flat",
+   "state": "broad_advance",
+   "direction": "up",
    "etf": {
-    "r5_pct": 1.12,
-    "r20_pct": 0.29,
-    "r60_pct": 9.45,
-    "rs20_pct": -1.65,
+    "r5_pct": 1.53,
+    "r20_pct": 2.18,
+    "r60_pct": 9.66,
+    "rs20_pct": -4.21,
     "above_ma50": true
    },
    "constituents": {
@@ -1265,36 +1336,36 @@
     "coverage_pct": 91.6
    },
    "breadth": {
-    "above_ma20_weighted_pct": 65.6,
-    "above_ma50_weighted_pct": 38.8,
-    "above_ma50_equal_pct": 63.4
+    "above_ma20_weighted_pct": 63.9,
+    "above_ma50_weighted_pct": 38.5,
+    "above_ma50_equal_pct": 61.0
    },
    "returns": {
-    "cap_weighted_r20_pct": 0.88,
-    "equal_weighted_r20_pct": 6.09,
-    "equal_minus_cap_pp": 5.21,
-    "tracking_gap_pp": 0.59
+    "cap_weighted_r20_pct": 3.17,
+    "equal_weighted_r20_pct": 8.48,
+    "equal_minus_cap_pp": 5.31,
+    "tracking_gap_pp": 1.0
    },
    "concentration": {
-    "top3_share_pct": null,
+    "top3_share_pct": 66.3,
     "top_contributors": [
      {
       "ticker": "ISRG",
       "weight_pct": 15.09,
-      "r20_pct": 2.52,
-      "contribution_pp": 0.42
+      "r20_pct": 7.73,
+      "contribution_pp": 1.28
      },
      {
-      "ticker": "GMED",
-      "weight_pct": 1.39,
-      "r20_pct": 13.99,
-      "contribution_pp": 0.21
+      "ticker": "ABT",
+      "weight_pct": 16.93,
+      "r20_pct": 2.48,
+      "contribution_pp": 0.46
      },
      {
       "ticker": "BSX",
       "weight_pct": 3.99,
-      "r20_pct": 4.7,
-      "contribution_pp": 0.2
+      "r20_pct": 8.48,
+      "contribution_pp": 0.37
      }
     ]
    },
@@ -1304,222 +1375,9 @@
      "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -2.98,
-     "flow_20d_pct": 5.97
-    }
-   },
-   "flags": [
-    "holdings_old"
-   ]
-  },
-  {
-   "ticker": "JETS",
-   "theme": "航空",
-   "fund_name": "U.S. Global Jets ETF",
-   "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0001193125-26-370745",
-   "state": "mixed",
-   "direction": "flat",
-   "etf": {
-    "r5_pct": -4.31,
-    "r20_pct": -0.6,
-    "r60_pct": -1.72,
-    "rs20_pct": -2.54,
-    "above_ma50": true
-   },
-   "constituents": {
-    "holdings": 50,
-    "common_stock": 48,
-    "mapped": 42,
-    "priced": 29,
-    "coverage_pct": 84.7
-   },
-   "breadth": {
-    "above_ma20_weighted_pct": 49.2,
-    "above_ma50_weighted_pct": 34.7,
-    "above_ma50_equal_pct": 44.8
-   },
-   "returns": {
-    "cap_weighted_r20_pct": -0.79,
-    "equal_weighted_r20_pct": 2.02,
-    "equal_minus_cap_pp": 2.81,
-    "tracking_gap_pp": 0.19
-   },
-   "concentration": {
-    "top3_share_pct": null,
-    "top_contributors": [
-     {
-      "ticker": "LUV",
-      "weight_pct": 10.65,
-      "r20_pct": -7.11,
-      "contribution_pp": -0.9
-     },
-     {
-      "ticker": "ALGT",
-      "weight_pct": 4.26,
-      "r20_pct": -9.65,
-      "contribution_pp": -0.49
-     },
-     {
-      "ticker": "AAL",
-      "weight_pct": 11.31,
-      "r20_pct": -2.91,
-      "contribution_pp": -0.39
-     }
-    ]
-   },
-   "flows": {
-    "nport": {
-     "net_3m_pct": 4.29,
-     "months": "2026-04～2026-06"
-    },
-    "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -3.32,
-     "flow_20d_pct": -2.99
-    }
-   },
-   "flags": [
-    "holdings_old"
-   ]
-  },
-  {
-   "ticker": "XHB",
-   "theme": "房屋建商",
-   "fund_name": "State Street(R) SPDR(R) S&P(R) Homebuilders ETF",
-   "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0001410368-26-089580",
-   "state": "broad_decline",
-   "direction": "down",
-   "etf": {
-    "r5_pct": -4.7,
-    "r20_pct": -2.0,
-    "r60_pct": -0.9,
-    "rs20_pct": -3.94,
-    "above_ma50": false
-   },
-   "constituents": {
-    "holdings": 39,
-    "common_stock": 35,
-    "mapped": 32,
-    "priced": 31,
-    "coverage_pct": 90.4
-   },
-   "breadth": {
-    "above_ma20_weighted_pct": 14.8,
-    "above_ma50_weighted_pct": 29.2,
-    "above_ma50_equal_pct": 25.8
-   },
-   "returns": {
-    "cap_weighted_r20_pct": -1.04,
-    "equal_weighted_r20_pct": -3.73,
-    "equal_minus_cap_pp": -2.69,
-    "tracking_gap_pp": 0.96
-   },
-   "concentration": {
-    "top3_share_pct": 181.1,
-    "top_contributors": [
-     {
-      "ticker": "LEN",
-      "weight_pct": 2.99,
-      "r20_pct": -19.9,
-      "contribution_pp": -0.66
-     },
-     {
-      "ticker": "WSM",
-      "weight_pct": 3.34,
-      "r20_pct": -17.45,
-      "contribution_pp": -0.64
-     },
-     {
-      "ticker": "BLDR",
-      "weight_pct": 3.56,
-      "r20_pct": -14.8,
-      "contribution_pp": -0.58
-     }
-    ]
-   },
-   "flows": {
-    "nport": {
-     "net_3m_pct": -3.58,
-     "months": "2026-04～2026-06"
-    },
-    "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": 3.28,
-     "flow_20d_pct": -1.61
-    }
-   },
-   "flags": [
-    "holdings_old"
-   ]
-  },
-  {
-   "ticker": "XRT",
-   "theme": "零售",
-   "fund_name": "State Street(R) SPDR(R) S&P(R) Retail ETF",
-   "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0001410368-26-089535",
-   "state": "broad_decline",
-   "direction": "down",
-   "etf": {
-    "r5_pct": -0.2,
-    "r20_pct": -2.01,
-    "r60_pct": 4.73,
-    "rs20_pct": -3.95,
-    "above_ma50": false
-   },
-   "constituents": {
-    "holdings": 78,
-    "common_stock": 75,
-    "mapped": 72,
-    "priced": 71,
-    "coverage_pct": 94.0
-   },
-   "breadth": {
-    "above_ma20_weighted_pct": 35.4,
-    "above_ma50_weighted_pct": 37.9,
-    "above_ma50_equal_pct": 38.0
-   },
-   "returns": {
-    "cap_weighted_r20_pct": -2.05,
-    "equal_weighted_r20_pct": -2.42,
-    "equal_minus_cap_pp": -0.37,
-    "tracking_gap_pp": 0.04
-   },
-   "concentration": {
-    "top3_share_pct": 48.9,
-    "top_contributors": [
-     {
-      "ticker": "BBWI",
-      "weight_pct": 1.72,
-      "r20_pct": -19.72,
-      "contribution_pp": -0.36
-     },
-     {
-      "ticker": "AAP",
-      "weight_pct": 1.42,
-      "r20_pct": -21.65,
-      "contribution_pp": -0.33
-     },
-     {
-      "ticker": "WRBY",
-      "weight_pct": 1.64,
-      "r20_pct": -17.99,
-      "contribution_pp": -0.31
-     }
-    ]
-   },
-   "flows": {
-    "nport": {
-     "net_3m_pct": 31.89,
-     "months": "2026-04～2026-06"
-    },
-    "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": 0.0,
-     "flow_20d_pct": 50.12
+     "sessions_recorded": 53,
+     "flow_5d_pct": -1.56,
+     "flow_20d_pct": 3.91
     }
    },
    "flags": [
@@ -1532,13 +1390,13 @@
    "fund_name": "iShares U.S. Transportation ETF",
    "holdings_report_date": "2026-07-31",
    "holdings_accession": "0001004726-26-008794",
-   "state": "broad_decline",
-   "direction": "down",
+   "state": "mixed",
+   "direction": "flat",
    "etf": {
-    "r5_pct": -1.58,
-    "r20_pct": -2.82,
-    "r60_pct": -0.45,
-    "rs20_pct": -4.76,
+    "r5_pct": 0.54,
+    "r20_pct": 0.48,
+    "r60_pct": -0.44,
+    "rs20_pct": -5.91,
     "above_ma50": false
    },
    "constituents": {
@@ -1549,36 +1407,36 @@
     "coverage_pct": 97.3
    },
    "breadth": {
-    "above_ma20_weighted_pct": 10.9,
-    "above_ma50_weighted_pct": 23.2,
+    "above_ma20_weighted_pct": 13.9,
+    "above_ma50_weighted_pct": 21.5,
     "above_ma50_equal_pct": 31.7
    },
    "returns": {
-    "cap_weighted_r20_pct": -2.85,
-    "equal_weighted_r20_pct": -2.76,
-    "equal_minus_cap_pp": 0.08,
+    "cap_weighted_r20_pct": 0.46,
+    "equal_weighted_r20_pct": 1.56,
+    "equal_minus_cap_pp": 1.1,
     "tracking_gap_pp": 0.02
    },
    "concentration": {
-    "top3_share_pct": 73.2,
+    "top3_share_pct": null,
     "top_contributors": [
      {
-      "ticker": "UBER",
-      "weight_pct": 14.35,
-      "r20_pct": -8.8,
-      "contribution_pp": -1.3
+      "ticker": "UPS",
+      "weight_pct": 5.63,
+      "r20_pct": 5.76,
+      "contribution_pp": 0.33
      },
      {
-      "ticker": "UNP",
-      "weight_pct": 17.38,
-      "r20_pct": -2.54,
-      "contribution_pp": -0.45
+      "ticker": "UAL",
+      "weight_pct": 5.03,
+      "r20_pct": 5.42,
+      "contribution_pp": 0.28
      },
      {
-      "ticker": "CSX",
-      "weight_pct": 9.38,
-      "r20_pct": -3.44,
-      "contribution_pp": -0.33
+      "ticker": "XPO",
+      "weight_pct": 3.01,
+      "r20_pct": 8.03,
+      "contribution_pp": 0.25
      }
     ]
    },
@@ -1588,78 +1446,149 @@
      "months": "2026-05～2026-07"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": -0.25,
-     "flow_20d_pct": 4.85
+     "sessions_recorded": 53,
+     "flow_5d_pct": 1.21,
+     "flow_20d_pct": 2.16
     }
    },
    "flags": []
   },
   {
-   "ticker": "KIE",
-   "theme": "保險",
-   "fund_name": "State Street(R) SPDR(R) S&P(R) Insurance ETF",
+   "ticker": "XHB",
+   "theme": "房屋建商",
+   "fund_name": "State Street(R) SPDR(R) S&P(R) Homebuilders ETF",
    "holdings_report_date": "2026-06-30",
-   "holdings_accession": "0001410368-26-089321",
-   "state": "broad_decline",
-   "direction": "down",
+   "holdings_accession": "0001410368-26-089580",
+   "state": "mixed",
+   "direction": "flat",
    "etf": {
-    "r5_pct": 0.38,
-    "r20_pct": -5.38,
-    "r60_pct": 1.74,
-    "rs20_pct": -7.32,
+    "r5_pct": -3.18,
+    "r20_pct": -1.53,
+    "r60_pct": -3.25,
+    "rs20_pct": -7.92,
     "above_ma50": false
    },
    "constituents": {
-    "holdings": 57,
-    "common_stock": 53,
-    "mapped": 53,
-    "priced": 53,
-    "coverage_pct": 100.0
+    "holdings": 39,
+    "common_stock": 35,
+    "mapped": 32,
+    "priced": 31,
+    "coverage_pct": 90.4
    },
    "breadth": {
-    "above_ma20_weighted_pct": 8.4,
-    "above_ma50_weighted_pct": 23.6,
-    "above_ma50_equal_pct": 22.6
+    "above_ma20_weighted_pct": 14.8,
+    "above_ma50_weighted_pct": 22.3,
+    "above_ma50_equal_pct": 19.4
    },
    "returns": {
-    "cap_weighted_r20_pct": -5.18,
-    "equal_weighted_r20_pct": -5.25,
-    "equal_minus_cap_pp": -0.08,
-    "tracking_gap_pp": 0.2
+    "cap_weighted_r20_pct": -0.24,
+    "equal_weighted_r20_pct": -3.14,
+    "equal_minus_cap_pp": -2.91,
+    "tracking_gap_pp": 1.29
    },
    "concentration": {
-    "top3_share_pct": 21.1,
+    "top3_share_pct": null,
     "top_contributors": [
      {
-      "ticker": "BHF",
-      "weight_pct": 1.8,
-      "r20_pct": -33.02,
-      "contribution_pp": -0.59
+      "ticker": "LEN",
+      "weight_pct": 2.99,
+      "r20_pct": -22.12,
+      "contribution_pp": -0.73
      },
      {
-      "ticker": "KMPR",
-      "weight_pct": 1.95,
-      "r20_pct": -13.1,
-      "contribution_pp": -0.26
+      "ticker": "KBH",
+      "weight_pct": 3.56,
+      "r20_pct": -17.09,
+      "contribution_pp": -0.67
      },
      {
-      "ticker": "AGO",
-      "weight_pct": 1.89,
-      "r20_pct": -12.74,
-      "contribution_pp": -0.24
+      "ticker": "BLDR",
+      "weight_pct": 3.56,
+      "r20_pct": -14.3,
+      "contribution_pp": -0.56
      }
     ]
    },
    "flows": {
     "nport": {
-     "net_3m_pct": -1.45,
+     "net_3m_pct": -3.58,
      "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": 1.26,
-     "flow_20d_pct": 16.23
+     "sessions_recorded": 53,
+     "flow_5d_pct": 5.77,
+     "flow_20d_pct": -3.01
+    }
+   },
+   "flags": [
+    "holdings_old"
+   ]
+  },
+  {
+   "ticker": "XRT",
+   "theme": "零售",
+   "fund_name": "State Street(R) SPDR(R) S&P(R) Retail ETF",
+   "holdings_report_date": "2026-06-30",
+   "holdings_accession": "0001410368-26-089535",
+   "state": "mixed",
+   "direction": "flat",
+   "etf": {
+    "r5_pct": -0.85,
+    "r20_pct": -1.92,
+    "r60_pct": 2.86,
+    "rs20_pct": -8.31,
+    "above_ma50": false
+   },
+   "constituents": {
+    "holdings": 78,
+    "common_stock": 75,
+    "mapped": 72,
+    "priced": 71,
+    "coverage_pct": 94.0
+   },
+   "breadth": {
+    "above_ma20_weighted_pct": 31.7,
+    "above_ma50_weighted_pct": 31.8,
+    "above_ma50_equal_pct": 31.0
+   },
+   "returns": {
+    "cap_weighted_r20_pct": -1.46,
+    "equal_weighted_r20_pct": -1.81,
+    "equal_minus_cap_pp": -0.35,
+    "tracking_gap_pp": 0.46
+   },
+   "concentration": {
+    "top3_share_pct": 77.0,
+    "top_contributors": [
+     {
+      "ticker": "BBWI",
+      "weight_pct": 1.72,
+      "r20_pct": -25.4,
+      "contribution_pp": -0.47
+     },
+     {
+      "ticker": "GME",
+      "weight_pct": 1.33,
+      "r20_pct": -23.78,
+      "contribution_pp": -0.34
+     },
+     {
+      "ticker": "MNRO",
+      "weight_pct": 1.29,
+      "r20_pct": -23.37,
+      "contribution_pp": -0.32
+     }
+    ]
+   },
+   "flows": {
+    "nport": {
+     "net_3m_pct": 31.89,
+     "months": "2026-04～2026-06"
+    },
+    "estimated": {
+     "sessions_recorded": 53,
+     "flow_5d_pct": 0.0,
+     "flow_20d_pct": 50.12
     }
    },
    "flags": [
@@ -1675,10 +1604,10 @@
    "state": "broad_decline",
    "direction": "down",
    "etf": {
-    "r5_pct": 1.76,
-    "r20_pct": -5.85,
-    "r60_pct": -13.07,
-    "rs20_pct": -7.79,
+    "r5_pct": 3.7,
+    "r20_pct": -3.94,
+    "r60_pct": -11.05,
+    "rs20_pct": -10.32,
     "above_ma50": false
    },
    "constituents": {
@@ -1689,36 +1618,36 @@
     "coverage_pct": 97.5
    },
    "breadth": {
-    "above_ma20_weighted_pct": 20.2,
+    "above_ma20_weighted_pct": 30.3,
     "above_ma50_weighted_pct": 1.0,
     "above_ma50_equal_pct": 4.0
    },
    "returns": {
-    "cap_weighted_r20_pct": -5.84,
-    "equal_weighted_r20_pct": -6.44,
-    "equal_minus_cap_pp": -0.6,
-    "tracking_gap_pp": 0.01
+    "cap_weighted_r20_pct": -3.85,
+    "equal_weighted_r20_pct": -4.24,
+    "equal_minus_cap_pp": -0.38,
+    "tracking_gap_pp": 0.08
    },
    "concentration": {
-    "top3_share_pct": 17.9,
+    "top3_share_pct": 23.7,
     "top_contributors": [
      {
       "ticker": "BKV",
       "weight_pct": 1.02,
-      "r20_pct": -40.38,
-      "contribution_pp": -0.42
-     },
-     {
-      "ticker": "NOG",
-      "weight_pct": 1.88,
-      "r20_pct": -16.19,
-      "contribution_pp": -0.31
+      "r20_pct": -38.56,
+      "contribution_pp": -0.4
      },
      {
       "ticker": "MUR",
       "weight_pct": 2.22,
-      "r20_pct": -13.58,
-      "contribution_pp": -0.31
+      "r20_pct": -11.57,
+      "contribution_pp": -0.26
+     },
+     {
+      "ticker": "MTDR",
+      "weight_pct": 2.46,
+      "r20_pct": -9.79,
+      "contribution_pp": -0.25
      }
     ]
    },
@@ -1728,9 +1657,80 @@
      "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": 3.85,
-     "flow_20d_pct": -22.83
+     "sessions_recorded": 53,
+     "flow_5d_pct": -2.14,
+     "flow_20d_pct": -24.46
+    }
+   },
+   "flags": [
+    "holdings_old"
+   ]
+  },
+  {
+   "ticker": "KIE",
+   "theme": "保險",
+   "fund_name": "State Street(R) SPDR(R) S&P(R) Insurance ETF",
+   "holdings_report_date": "2026-06-30",
+   "holdings_accession": "0001410368-26-089321",
+   "state": "broad_decline",
+   "direction": "down",
+   "etf": {
+    "r5_pct": 1.44,
+    "r20_pct": -4.52,
+    "r60_pct": 2.46,
+    "rs20_pct": -10.9,
+    "above_ma50": false
+   },
+   "constituents": {
+    "holdings": 57,
+    "common_stock": 53,
+    "mapped": 53,
+    "priced": 53,
+    "coverage_pct": 100.0
+   },
+   "breadth": {
+    "above_ma20_weighted_pct": 10.0,
+    "above_ma50_weighted_pct": 27.1,
+    "above_ma50_equal_pct": 26.4
+   },
+   "returns": {
+    "cap_weighted_r20_pct": -4.28,
+    "equal_weighted_r20_pct": -4.36,
+    "equal_minus_cap_pp": -0.07,
+    "tracking_gap_pp": 0.23
+   },
+   "concentration": {
+    "top3_share_pct": 25.0,
+    "top_contributors": [
+     {
+      "ticker": "BHF",
+      "weight_pct": 1.8,
+      "r20_pct": -32.13,
+      "contribution_pp": -0.58
+     },
+     {
+      "ticker": "KMPR",
+      "weight_pct": 1.95,
+      "r20_pct": -13.39,
+      "contribution_pp": -0.26
+     },
+     {
+      "ticker": "AGO",
+      "weight_pct": 1.89,
+      "r20_pct": -12.18,
+      "contribution_pp": -0.23
+     }
+    ]
+   },
+   "flows": {
+    "nport": {
+     "net_3m_pct": -1.45,
+     "months": "2026-04～2026-06"
+    },
+    "estimated": {
+     "sessions_recorded": 53,
+     "flow_5d_pct": -0.65,
+     "flow_20d_pct": 15.67
     }
    },
    "flags": [
@@ -1746,10 +1746,10 @@
    "state": "broad_decline",
    "direction": "down",
    "etf": {
-    "r5_pct": -2.16,
-    "r20_pct": -11.65,
-    "r60_pct": -13.74,
-    "rs20_pct": -13.59,
+    "r5_pct": -0.61,
+    "r20_pct": -10.46,
+    "r60_pct": -14.5,
+    "rs20_pct": -16.85,
     "above_ma50": false
    },
    "constituents": {
@@ -1765,31 +1765,31 @@
     "above_ma50_equal_pct": 0.0
    },
    "returns": {
-    "cap_weighted_r20_pct": -11.75,
-    "equal_weighted_r20_pct": -11.65,
-    "equal_minus_cap_pp": 0.09,
-    "tracking_gap_pp": 0.09
+    "cap_weighted_r20_pct": -10.48,
+    "equal_weighted_r20_pct": -10.65,
+    "equal_minus_cap_pp": -0.17,
+    "tracking_gap_pp": 0.01
    },
    "concentration": {
-    "top3_share_pct": 5.8,
+    "top3_share_pct": 6.1,
     "top_contributors": [
      {
       "ticker": "GBCI",
       "weight_pct": 1.36,
-      "r20_pct": -14.77,
-      "contribution_pp": -0.23
+      "r20_pct": -13.74,
+      "contribution_pp": -0.21
      },
      {
       "ticker": "HWC",
       "weight_pct": 1.33,
-      "r20_pct": -14.98,
-      "contribution_pp": -0.23
+      "r20_pct": -13.86,
+      "contribution_pp": -0.21
      },
      {
-      "ticker": "ABCB",
-      "weight_pct": 1.32,
-      "r20_pct": -14.26,
-      "contribution_pp": -0.22
+      "ticker": "FIBK",
+      "weight_pct": 1.35,
+      "r20_pct": -13.63,
+      "contribution_pp": -0.21
      }
     ]
    },
@@ -1799,9 +1799,9 @@
      "months": "2026-04～2026-06"
     },
     "estimated": {
-     "sessions_recorded": 52,
-     "flow_5d_pct": 3.06,
-     "flow_20d_pct": 13.37
+     "sessions_recorded": 53,
+     "flow_5d_pct": 2.91,
+     "flow_20d_pct": 13.59
     }
    },
    "flags": [
