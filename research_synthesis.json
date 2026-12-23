@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "tracked_count": 14,
   "methodology": {
     "purpose": "把既有 SEC、財報、論點、事件與估值資料整理成可稽核的研究工作流，不新增無來源財務數字。",
@@ -16,10 +16,10 @@
   },
   "source_dates": {
     "quarterly_financials": "2026-12-10T03:07:51+00:00",
-    "earnings_verification": "2026-12-23",
+    "earnings_verification": "2026-12-24",
     "thesis_status": "2026-11-04T11:50:37+00:00",
-    "event_calendar": "2026-12-23",
-    "valuation": "2026-12-22T19:23:39+00:00",
+    "event_calendar": "2026-12-24",
+    "valuation": "2026-12-23T19:02:01+00:00",
     "market_rotation": "2026-12-22",
     "peer_groups": "2026-09-19"
   },
@@ -128,8 +128,8 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 14,
-          "review_due": true
+          "days_since_filing": 15,
+          "review_due": false
         },
         "metrics": [
           {
@@ -264,33 +264,16 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-02-24",
-          "days_until": 63,
+          "days_until": 62,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/NVDA/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
-        "upcoming": [
-          {
-            "ticker": "NVDA",
-            "date": "2026-12-23",
-            "type": "dividend_payment",
-            "title": "股利發放日",
-            "detail": "第三方市場資料日期；公司尚未公告時可能變更。",
-            "meaning": "股息支付或入帳日期；不應重複視為一筆額外投資報酬。",
-            "source_label": "Yahoo Finance 行事曆",
-            "source_url": "https://finance.yahoo.com/quote/NVDA/calendar/",
-            "confidence": "provider",
-            "announced_at": null,
-            "days_until": 0,
-            "position": "holding",
-            "company_name": "NVIDIA",
-            "status": "upcoming"
-          }
-        ],
+        "upcoming": [],
         "completed": [
           {
             "status": "completed",
@@ -379,11 +362,11 @@
           {
             "id": "pe_ratio",
             "label": "本益比",
-            "value": 27.6,
+            "value": 28.4,
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 4,
-            "peer_median": 42.75,
+            "peer_median": 42.849999999999994,
             "favorable_percentile": 100.0,
             "status": "available"
           }
@@ -499,7 +482,7 @@
           "quality_notes": [],
           "currency": "TWD",
           "source_basis": "TSMC 官方 TIFRS consolidated 季度管理報告；金額為新台幣。",
-          "days_since_filing": 160,
+          "days_since_filing": 161,
           "review_due": false
         },
         "metrics": [
@@ -643,7 +626,7 @@
           "source_url": "https://finance.yahoo.com/quote/TSM/calendar/",
           "confidence": "estimated",
           "announced_at": null,
-          "days_until": 22,
+          "days_until": 21,
           "position": "watchlist",
           "company_name": "台積電"
         }
@@ -661,7 +644,7 @@
             "source_url": "https://finance.yahoo.com/quote/TSM/calendar/",
             "confidence": "estimated",
             "announced_at": null,
-            "days_until": 22,
+            "days_until": 21,
             "position": "watchlist",
             "company_name": "台積電",
             "status": "upcoming"
@@ -755,11 +738,11 @@
           {
             "id": "pe_ratio",
             "label": "本益比",
-            "value": 33.2,
+            "value": 33.3,
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 4,
-            "peer_median": 42.75,
+            "peer_median": 42.849999999999994,
             "favorable_percentile": 66.7,
             "status": "available"
           }
@@ -875,7 +858,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 56,
+          "days_since_filing": 57,
           "review_due": false
         },
         "metrics": [
@@ -1011,12 +994,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-01-27",
-          "days_until": 35,
+          "days_until": 34,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/MSFT/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -1109,11 +1092,11 @@
           {
             "id": "pe_ratio",
             "label": "本益比",
-            "value": 25.5,
+            "value": 25.6,
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 5,
-            "peer_median": 31.2,
+            "peer_median": 31.1,
             "favorable_percentile": 100.0,
             "status": "available"
           }
@@ -1229,7 +1212,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 62,
+          "days_since_filing": 63,
           "review_due": false
         },
         "metrics": [
@@ -1365,12 +1348,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-01-27",
-          "days_until": 35,
+          "days_until": 34,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/META/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -1463,11 +1446,11 @@
           {
             "id": "pe_ratio",
             "label": "本益比",
-            "value": 31.2,
+            "value": 31.1,
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 5,
-            "peer_median": 31.2,
+            "peer_median": 31.1,
             "favorable_percentile": 50.0,
             "status": "available"
           }
@@ -1583,7 +1566,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 50,
+          "days_since_filing": 51,
           "review_due": false
         },
         "metrics": [
@@ -1705,12 +1688,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-01-28",
-          "days_until": 36,
+          "days_until": 35,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/AAPL/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -1790,11 +1773,11 @@
           {
             "id": "pe_ratio",
             "label": "本益比",
-            "value": 38.0,
+            "value": 38.2,
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 5,
-            "peer_median": 31.2,
+            "peer_median": 31.1,
             "favorable_percentile": 0.0,
             "status": "available"
           }
@@ -1910,7 +1893,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 54,
+          "days_since_filing": 55,
           "review_due": false
         },
         "metrics": [
@@ -2046,12 +2029,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-02-04",
-          "days_until": 43,
+          "days_until": 42,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/AMZN/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -2144,11 +2127,11 @@
           {
             "id": "pe_ratio",
             "label": "本益比",
-            "value": 37.9,
+            "value": 38.0,
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 5,
-            "peer_median": 31.2,
+            "peer_median": 31.1,
             "favorable_percentile": 25.0,
             "status": "available"
           }
@@ -2264,7 +2247,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 49,
+          "days_since_filing": 50,
           "review_due": false
         },
         "metrics": [
@@ -2400,12 +2383,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-02-03",
-          "days_until": 42,
+          "days_until": 41,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/ARM/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -2498,11 +2481,11 @@
           {
             "id": "pe_ratio",
             "label": "本益比",
-            "value": 221.7,
+            "value": 218.5,
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 4,
-            "peer_median": 42.75,
+            "peer_median": 42.849999999999994,
             "favorable_percentile": 0.0,
             "status": "available"
           }
@@ -2618,7 +2601,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 41,
+          "days_since_filing": 42,
           "review_due": false
         },
         "metrics": [
@@ -2740,12 +2723,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-03-22",
-          "days_until": 89,
+          "days_until": 88,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/ONDS/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -2939,7 +2922,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 62,
+          "days_since_filing": 63,
           "review_due": false
         },
         "metrics": [
@@ -3061,12 +3044,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-01-27",
-          "days_until": 35,
+          "days_until": 34,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/TSLA/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -3140,7 +3123,7 @@
           {
             "id": "pe_ratio",
             "label": "本益比",
-            "value": 359.2,
+            "value": 360.4,
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 0,
@@ -3260,7 +3243,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 55,
+          "days_since_filing": 56,
           "review_due": false
         },
         "metrics": [
@@ -3382,12 +3365,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-02-03",
-          "days_until": 42,
+          "days_until": 41,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/GOOG/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -3471,7 +3454,7 @@
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 5,
-            "peer_median": 31.2,
+            "peer_median": 31.1,
             "favorable_percentile": 75.0,
             "status": "available"
           }
@@ -3587,7 +3570,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 49,
+          "days_since_filing": 50,
           "review_due": false
         },
         "metrics": [
@@ -3723,12 +3706,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-02-03",
-          "days_until": 42,
+          "days_until": 41,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/COHR/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -3819,11 +3802,11 @@
           {
             "id": "pe_ratio",
             "label": "本益比",
-            "value": 61.4,
+            "value": 63.3,
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 3,
-            "peer_median": 61.4,
+            "peer_median": 63.3,
             "favorable_percentile": 50.0,
             "status": "available"
           }
@@ -3939,7 +3922,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 22,
+          "days_since_filing": 23,
           "review_due": false
         },
         "metrics": [
@@ -4075,12 +4058,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-03-04",
-          "days_until": 71,
+          "days_until": 70,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/MRVL/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -4096,7 +4079,7 @@
             "source_url": "https://finance.yahoo.com/quote/MRVL/calendar/",
             "confidence": "provider",
             "announced_at": null,
-            "days_until": 16,
+            "days_until": 15,
             "position": "holding",
             "company_name": "Marvell",
             "status": "upcoming"
@@ -4190,11 +4173,11 @@
           {
             "id": "pe_ratio",
             "label": "本益比",
-            "value": 52.3,
+            "value": 52.4,
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 4,
-            "peer_median": 42.75,
+            "peer_median": 42.849999999999994,
             "favorable_percentile": 33.3,
             "status": "available"
           }
@@ -4310,7 +4293,7 @@
           "quality_notes": [],
           "currency": "USD",
           "source_basis": "SEC Company Facts；金額為 USD。",
-          "days_since_filing": 54,
+          "days_since_filing": 55,
           "review_due": false
         },
         "metrics": [
@@ -4446,12 +4429,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-01-28",
-          "days_until": 36,
+          "days_until": 35,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/INTC/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -4548,7 +4531,7 @@
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 4,
-            "peer_median": 42.75,
+            "peer_median": 42.849999999999994,
             "favorable_percentile": null,
             "status": "insufficient"
           }
@@ -4668,7 +4651,7 @@
           ],
           "currency": "EUR",
           "source_basis": "Nokia 官方 IFRS reported 季報；2025 與 2026 Q1 已採 2026-07-23 停業單位重編數字，金額為 EUR。",
-          "days_since_filing": 153,
+          "days_since_filing": 154,
           "review_due": false
         },
         "metrics": [
@@ -4790,12 +4773,12 @@
         "next_validation": {
           "type": "earnings",
           "date": "2027-01-28",
-          "days_until": 36,
+          "days_until": 35,
           "confidence": "estimated",
           "source_label": "Yahoo Finance 行事曆",
           "source_url": "https://finance.yahoo.com/quote/NOK/calendar/",
           "source_status": "fresh",
-          "last_success_at": "2026-12-23"
+          "last_success_at": "2026-12-24"
         }
       },
       "catalyst_log": {
@@ -4873,11 +4856,11 @@
           {
             "id": "pe_ratio",
             "label": "本益比",
-            "value": 70.9,
+            "value": 71.8,
             "unit": "x",
             "direction": "lower",
             "known_peer_count": 3,
-            "peer_median": 61.4,
+            "peer_median": 63.3,
             "favorable_percentile": 0.0,
             "status": "available"
           }
