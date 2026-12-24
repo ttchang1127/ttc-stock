@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-22",
-  "a_snapshot_count": 54,
+  "history_as_of": "2026-12-24",
+  "a_snapshot_count": 55,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -2540,7 +2540,10 @@
       "dataset_id": "sha256:030336431f42c6b50d29f2d1bae31c1703ae4ac3c99f397ee1c0c2d747303013",
       "first_seen_at_utc": "2026-12-22T03:58:27Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-23",
+        "etf_adj_close": 61.540000915527344,
+        "spy_adj_close": 734.4400024414062
       },
       "outcomes": {
         "20d": {
@@ -2562,7 +2565,10 @@
       "dataset_id": "sha256:030336431f42c6b50d29f2d1bae31c1703ae4ac3c99f397ee1c0c2d747303013",
       "first_seen_at_utc": "2026-12-22T03:58:27Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-23",
+        "etf_adj_close": 55.52000045776367,
+        "spy_adj_close": 734.4400024414062
       },
       "outcomes": {
         "20d": {
@@ -2584,7 +2590,10 @@
       "dataset_id": "sha256:030336431f42c6b50d29f2d1bae31c1703ae4ac3c99f397ee1c0c2d747303013",
       "first_seen_at_utc": "2026-12-22T03:58:27Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-23",
+        "etf_adj_close": 168.57000732421875,
+        "spy_adj_close": 734.4400024414062
       },
       "outcomes": {
         "20d": {
@@ -2595,9 +2604,72 @@
         }
       },
       "eligibility_confirmed_at_utc": "2026-12-22T19:21:06Z"
+    },
+    {
+      "id": "2026-12-24:sector:energy:neutral_mixed",
+      "signal_as_of": "2026-12-24",
+      "sector": "sector:energy",
+      "from_state": "early_improvement",
+      "state": "neutral_mixed",
+      "etf": "XLE",
+      "dataset_id": "sha256:24c1cd22bae529d9b03f4d093aa44188f2d11fbe76d4d3456ed814fae6c6f2e1",
+      "first_seen_at_utc": "2026-12-24T18:45:32Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-24:sector:industrials:neutral_mixed",
+      "signal_as_of": "2026-12-24",
+      "sector": "sector:industrials",
+      "from_state": "cooling",
+      "state": "neutral_mixed",
+      "etf": "XLI",
+      "dataset_id": "sha256:24c1cd22bae529d9b03f4d093aa44188f2d11fbe76d4d3456ed814fae6c6f2e1",
+      "first_seen_at_utc": "2026-12-24T18:45:32Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-24:sector:materials:early_improvement",
+      "signal_as_of": "2026-12-24",
+      "sector": "sector:materials",
+      "from_state": "clear_lagging",
+      "state": "early_improvement",
+      "etf": "XLB",
+      "dataset_id": "sha256:24c1cd22bae529d9b03f4d093aa44188f2d11fbe76d4d3456ed814fae6c6f2e1",
+      "first_seen_at_utc": "2026-12-24T18:45:32Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
     }
   ],
-  "event_count": 94,
+  "event_count": 97,
   "matured_20d": 50,
   "matured_60d": 0,
   "status": "results_available",
