@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T01:44:00+08:00",
-  "current_snapshot_id": "ebffd4d4a3b802ea",
-  "previous_snapshot_id": "ca3e9b65fc54e9ea",
-  "batch_id": "fc27a08f8870",
+  "updated_at": "2026-12-28T10:57:19+08:00",
+  "current_snapshot_id": "c03457210f210bf1",
+  "previous_snapshot_id": "ebffd4d4a3b802ea",
+  "batch_id": "39b4a85bc35f",
   "notify_count": 0,
   "critical_count": 0,
   "notification_policy": "首次建立比較基準，不發通知，也不回填不存在的財報前判斷；之後只通知財報前／後階段、新季度、官方指引、KPI 風險／改善、指引驗證與論點結論變化。每日倒數與未跨狀態的數值波動不通知。",
   "notifications": [],
   "current": {
-    "snapshot_id": "ebffd4d4a3b802ea",
-    "captured_at": "2026-12-27T01:44:00+08:00",
-    "source_date": "2026-12-27",
+    "snapshot_id": "c03457210f210bf1",
+    "captured_at": "2026-12-28T10:57:19+08:00",
+    "source_date": "2026-12-28",
     "companies": {
       "INTC": {
         "ticker": "INTC",
@@ -658,8 +658,8 @@
       "TSLA": {
         "ticker": "TSLA",
         "position": "holding",
-        "phase": "scheduled_later",
-        "phase_label": "已知日期，尚未進入 30 天",
+        "phase": "upcoming",
+        "phase_label": "30 天內將公布",
         "next_earnings": {
           "date": "2027-01-27",
           "confidence": "estimated",
@@ -1461,8 +1461,8 @@
       "META": {
         "ticker": "META",
         "position": "watchlist",
-        "phase": "scheduled_later",
-        "phase_label": "已知日期，尚未進入 30 天",
+        "phase": "upcoming",
+        "phase_label": "30 天內將公布",
         "next_earnings": {
           "date": "2027-01-27",
           "confidence": "estimated",
@@ -1819,8 +1819,8 @@
       "MSFT": {
         "ticker": "MSFT",
         "position": "watchlist",
-        "phase": "scheduled_later",
-        "phase_label": "已知日期，尚未進入 30 天",
+        "phase": "upcoming",
+        "phase_label": "30 天內將公布",
         "next_earnings": {
           "date": "2027-01-27",
           "confidence": "estimated",
@@ -2287,6 +2287,13 @@
     }
   },
   "history": [
+    {
+      "snapshot_id": "c03457210f210bf1",
+      "captured_at": "2026-12-28T10:57:19+08:00",
+      "source_date": "2026-12-28",
+      "notify_count": 0,
+      "notifications": []
+    },
     {
       "snapshot_id": "ebffd4d4a3b802ea",
       "captured_at": "2026-12-24T03:02:11+08:00",
