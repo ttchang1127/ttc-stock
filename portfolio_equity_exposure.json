@@ -7,8 +7,8 @@
  ],
  "currency": "USD",
  "holdings_updated_at": "2026-09-27",
- "price_as_of": "2026-12-24",
- "research_as_of": "2026-12-24",
+ "price_as_of": "2026-12-28",
+ "research_as_of": "2026-12-28",
  "coverage": {
   "total_positions": 8,
   "priced_positions": 8,
@@ -19,13 +19,13 @@
  "issuer_concentration": {
   "top1": {
    "ticker": "GOOG",
-   "weight": 21.79
+   "weight": 21.62
   },
-  "top3_weight": 55.64,
-  "effective_positions": 6.81
+  "top3_weight": 55.62,
+  "effective_positions": 6.83
  },
  "sector_concentration": {
-  "effective_sectors": 1.95,
+  "effective_sectors": 1.94,
   "sectors": [
    {
     "name": "Information Technology",
@@ -43,18 +43,18 @@
      "state": "neutral_mixed",
      "state_label": "中性混合",
      "confirmed": true,
-     "days_in_state": 7,
+     "days_in_state": 8,
      "pending": null,
      "pending_label": null,
      "risk_tags": [
       "volume_unconfirmed"
      ],
-     "relative_20d": 8.99,
-     "own_return_20d": 11.3,
+     "relative_20d": 6.41,
+     "own_return_20d": 7.14,
      "top_contributor": "FTNT",
      "single_issuer_dominance": false
     },
-    "weight": 67.38
+    "weight": 67.72
    },
    {
     "name": "Communication Services",
@@ -67,16 +67,18 @@
      "state": "confirmed_leading",
      "state_label": "已確認領先",
      "confirmed": true,
-     "days_in_state": 9,
+     "days_in_state": 10,
      "pending": null,
      "pending_label": null,
-     "risk_tags": [],
-     "relative_20d": 10.72,
-     "own_return_20d": 13.04,
+     "risk_tags": [
+      "volume_unconfirmed"
+     ],
+     "relative_20d": 9.38,
+     "own_return_20d": 10.11,
      "top_contributor": "SKYD",
      "single_issuer_dominance": false
     },
-    "weight": 21.79
+    "weight": 21.62
    },
    {
     "name": "Consumer Discretionary",
@@ -89,18 +91,16 @@
      "state": "neutral_mixed",
      "state_label": "中性混合",
      "confirmed": true,
-     "days_in_state": 24,
-     "pending": "early_improvement",
-     "pending_label": "早期改善",
-     "risk_tags": [
-      "pending_change"
-     ],
-     "relative_20d": -5.42,
-     "own_return_20d": -3.11,
+     "days_in_state": 25,
+     "pending": null,
+     "pending_label": null,
+     "risk_tags": [],
+     "relative_20d": -4.9,
+     "own_return_20d": -4.18,
      "top_contributor": null,
      "single_issuer_dominance": false
     },
-    "weight": 10.82
+    "weight": 10.65
    }
   ]
  },
@@ -119,18 +119,18 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 5,
+    "days_in_state": 6,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "volume_unconfirmed"
     ],
-    "relative_20d": 9.06,
-    "own_return_20d": 11.37,
+    "relative_20d": 5.93,
+    "own_return_20d": 6.65,
     "top_contributor": "AVGO",
     "single_issuer_dominance": false
    },
-   "weight": 38.97
+   "weight": 39.51
   },
   {
    "name": "Interactive Media & Services",
@@ -147,16 +147,15 @@
     "pending": null,
     "pending_label": null,
     "risk_tags": [
-     "single_issuer_dominance",
      "volume_unconfirmed",
      "small_sample"
     ],
-    "relative_20d": 12.94,
-    "own_return_20d": 15.26,
+    "relative_20d": 10.79,
+    "own_return_20d": 11.51,
     "top_contributor": "RDDT",
-    "single_issuer_dominance": true
+    "single_issuer_dominance": false
    },
-   "weight": 21.79
+   "weight": 21.62
   },
   {
    "name": "Communications Equipment",
@@ -169,18 +168,20 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 2,
+    "days_in_state": 3,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
-     "liquidity_concentration"
+     "single_issuer_dominance",
+     "liquidity_concentration",
+     "volume_unconfirmed"
     ],
-    "relative_20d": 26.79,
-    "own_return_20d": 29.1,
-    "top_contributor": "ANET",
-    "single_issuer_dominance": false
+    "relative_20d": 22.82,
+    "own_return_20d": 23.55,
+    "top_contributor": "FFIV",
+    "single_issuer_dominance": true
    },
-   "weight": 18.72
+   "weight": 18.68
   },
   {
    "name": "Automobile Manufacturers",
@@ -197,15 +198,16 @@
     "pending": null,
     "pending_label": null,
     "risk_tags": [
+     "single_issuer_dominance",
      "volume_unconfirmed",
      "small_sample"
     ],
-    "relative_20d": 3.58,
-    "own_return_20d": 5.89,
+    "relative_20d": 0.97,
+    "own_return_20d": 1.7,
     "top_contributor": "GM",
-    "single_issuer_dominance": false
+    "single_issuer_dominance": true
    },
-   "weight": 10.82
+   "weight": 10.65
   },
   {
    "name": "Electronic Components",
@@ -222,27 +224,25 @@
     "pending": null,
     "pending_label": null,
     "risk_tags": [
-     "single_issuer_dominance",
-     "liquidity_concentration",
      "volume_unconfirmed",
      "small_sample"
     ],
-    "relative_20d": 12.9,
-    "own_return_20d": 15.21,
+    "relative_20d": 5.89,
+    "own_return_20d": 6.61,
     "top_contributor": "COHR",
-    "single_issuer_dominance": true
+    "single_issuer_dominance": false
    },
-   "weight": 9.7
+   "weight": 9.53
   }
  ],
  "positions": [
   {
    "ticker": "GOOG",
    "shares": 20,
-   "price": 289.2,
-   "price_date": "2026-12-24",
+   "price": 285.76,
+   "price_date": "2026-12-28",
    "price_status": "ok",
-   "market_value": 5784.0,
+   "market_value": 5715.2,
    "sector": "Communication Services",
    "sector_zh": "通訊服務",
    "sector_id": "sector:communication-services",
@@ -253,12 +253,14 @@
     "state": "confirmed_leading",
     "state_label": "已確認領先",
     "confirmed": true,
-    "days_in_state": 9,
+    "days_in_state": 10,
     "pending": null,
     "pending_label": null,
-    "risk_tags": [],
-    "relative_20d": 10.72,
-    "own_return_20d": 13.04,
+    "risk_tags": [
+     "volume_unconfirmed"
+    ],
+    "relative_20d": 9.38,
+    "own_return_20d": 10.11,
     "top_contributor": "SKYD",
     "single_issuer_dominance": false
    },
@@ -270,16 +272,15 @@
     "pending": null,
     "pending_label": null,
     "risk_tags": [
-     "single_issuer_dominance",
      "volume_unconfirmed",
      "small_sample"
     ],
-    "relative_20d": 12.94,
-    "own_return_20d": 15.26,
+    "relative_20d": 10.79,
+    "own_return_20d": 11.51,
     "top_contributor": "RDDT",
-    "single_issuer_dominance": true
+    "single_issuer_dominance": false
    },
-   "weight": 21.79,
+   "weight": 21.62,
    "research_priority": "monitor",
    "reasons": [
     "所屬板塊已確認領先：留意估值與追價風險，強勢不代表風險消失"
@@ -289,10 +290,10 @@
   {
    "ticker": "NOK",
    "shares": 600,
-   "price": 8.28,
-   "price_date": "2026-12-24",
+   "price": 8.23,
+   "price_date": "2026-12-28",
    "price_status": "ok",
-   "market_value": 4968.0,
+   "market_value": 4938.0,
    "sector": "Information Technology",
    "sector_zh": "資訊科技",
    "sector_id": "sector:information-technology",
@@ -303,14 +304,14 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 7,
+    "days_in_state": 8,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "volume_unconfirmed"
     ],
-    "relative_20d": 8.99,
-    "own_return_20d": 11.3,
+    "relative_20d": 6.41,
+    "own_return_20d": 7.14,
     "top_contributor": "FTNT",
     "single_issuer_dominance": false
    },
@@ -318,18 +319,20 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 2,
+    "days_in_state": 3,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
-     "liquidity_concentration"
+     "single_issuer_dominance",
+     "liquidity_concentration",
+     "volume_unconfirmed"
     ],
-    "relative_20d": 26.79,
-    "own_return_20d": 29.1,
-    "top_contributor": "ANET",
-    "single_issuer_dominance": false
+    "relative_20d": 22.82,
+    "own_return_20d": 23.55,
+    "top_contributor": "FFIV",
+    "single_issuer_dominance": true
    },
-   "weight": 18.72,
+   "weight": 18.68,
    "research_priority": "monitor",
    "reasons": [
     "所屬板塊目前「中性混合」，沒有需要立即覆核的變化"
@@ -339,10 +342,10 @@
   {
    "ticker": "MRVL",
    "shares": 25,
-   "price": 160.61,
-   "price_date": "2026-12-24",
+   "price": 161.91,
+   "price_date": "2026-12-28",
    "price_status": "ok",
-   "market_value": 4015.25,
+   "market_value": 4047.75,
    "sector": "Information Technology",
    "sector_zh": "資訊科技",
    "sector_id": "sector:information-technology",
@@ -353,14 +356,14 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 7,
+    "days_in_state": 8,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "volume_unconfirmed"
     ],
-    "relative_20d": 8.99,
-    "own_return_20d": 11.3,
+    "relative_20d": 6.41,
+    "own_return_20d": 7.14,
     "top_contributor": "FTNT",
     "single_issuer_dominance": false
    },
@@ -368,18 +371,18 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 5,
+    "days_in_state": 6,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "volume_unconfirmed"
     ],
-    "relative_20d": 9.06,
-    "own_return_20d": 11.37,
+    "relative_20d": 5.93,
+    "own_return_20d": 6.65,
     "top_contributor": "AVGO",
     "single_issuer_dominance": false
    },
-   "weight": 15.13,
+   "weight": 15.31,
    "research_priority": "monitor",
    "reasons": [
     "所屬板塊目前「中性混合」，沒有需要立即覆核的變化"
@@ -389,10 +392,10 @@
   {
    "ticker": "TSLA",
    "shares": 7.29815,
-   "price": 393.52,
-   "price_date": "2026-12-24",
+   "price": 385.83,
+   "price_date": "2026-12-28",
    "price_status": "ok",
-   "market_value": 2871.97,
+   "market_value": 2815.85,
    "sector": "Consumer Discretionary",
    "sector_zh": "非必需消費",
    "sector_id": "sector:consumer-discretionary",
@@ -403,14 +406,12 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 24,
-    "pending": "early_improvement",
-    "pending_label": "早期改善",
-    "risk_tags": [
-     "pending_change"
-    ],
-    "relative_20d": -5.42,
-    "own_return_20d": -3.11,
+    "days_in_state": 25,
+    "pending": null,
+    "pending_label": null,
+    "risk_tags": [],
+    "relative_20d": -4.9,
+    "own_return_20d": -4.18,
     "top_contributor": null,
     "single_issuer_dominance": false
    },
@@ -422,28 +423,29 @@
     "pending": null,
     "pending_label": null,
     "risk_tags": [
+     "single_issuer_dominance",
      "volume_unconfirmed",
      "small_sample"
     ],
-    "relative_20d": 3.58,
-    "own_return_20d": 5.89,
+    "relative_20d": 0.97,
+    "own_return_20d": 1.7,
     "top_contributor": "GM",
-    "single_issuer_dominance": false
+    "single_issuer_dominance": true
    },
-   "weight": 10.82,
+   "weight": 10.65,
    "research_priority": "monitor",
    "reasons": [
-    "所屬板塊可能轉為「早期改善」，待確認"
+    "所屬板塊目前「中性混合」，沒有需要立即覆核的變化"
    ],
    "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
   },
   {
    "ticker": "ARM",
    "shares": 15,
-   "price": 184.79,
-   "price_date": "2026-12-24",
+   "price": 187.12,
+   "price_date": "2026-12-28",
    "price_status": "ok",
-   "market_value": 2771.85,
+   "market_value": 2806.8,
    "sector": "Information Technology",
    "sector_zh": "資訊科技",
    "sector_id": "sector:information-technology",
@@ -454,14 +456,14 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 7,
+    "days_in_state": 8,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "volume_unconfirmed"
     ],
-    "relative_20d": 8.99,
-    "own_return_20d": 11.3,
+    "relative_20d": 6.41,
+    "own_return_20d": 7.14,
     "top_contributor": "FTNT",
     "single_issuer_dominance": false
    },
@@ -469,18 +471,18 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 5,
+    "days_in_state": 6,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "volume_unconfirmed"
     ],
-    "relative_20d": 9.06,
-    "own_return_20d": 11.37,
+    "relative_20d": 5.93,
+    "own_return_20d": 6.65,
     "top_contributor": "AVGO",
     "single_issuer_dominance": false
    },
-   "weight": 10.44,
+   "weight": 10.62,
    "research_priority": "monitor",
    "reasons": [
     "所屬板塊目前「中性混合」，沒有需要立即覆核的變化"
@@ -490,10 +492,10 @@
   {
    "ticker": "COHR",
    "shares": 10,
-   "price": 257.4,
-   "price_date": "2026-12-24",
+   "price": 252.0,
+   "price_date": "2026-12-28",
    "price_status": "ok",
-   "market_value": 2574.0,
+   "market_value": 2520.0,
    "sector": "Information Technology",
    "sector_zh": "資訊科技",
    "sector_id": "sector:information-technology",
@@ -504,14 +506,14 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 7,
+    "days_in_state": 8,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "volume_unconfirmed"
     ],
-    "relative_20d": 8.99,
-    "own_return_20d": 11.3,
+    "relative_20d": 6.41,
+    "own_return_20d": 7.14,
     "top_contributor": "FTNT",
     "single_issuer_dominance": false
    },
@@ -523,30 +525,28 @@
     "pending": null,
     "pending_label": null,
     "risk_tags": [
-     "single_issuer_dominance",
-     "liquidity_concentration",
      "volume_unconfirmed",
      "small_sample"
     ],
-    "relative_20d": 12.9,
-    "own_return_20d": 15.21,
+    "relative_20d": 5.89,
+    "own_return_20d": 6.61,
     "top_contributor": "COHR",
-    "single_issuer_dominance": true
+    "single_issuer_dominance": false
    },
-   "weight": 9.7,
+   "weight": 9.53,
    "research_priority": "monitor",
    "reasons": [
-    "本身是所屬次產業強勢的最大貢獻者：板塊強勢主要靠它，不代表同業普遍走強"
+    "所屬板塊目前「中性混合」，沒有需要立即覆核的變化"
    ],
    "not_an_action": "研究優先度，不是買進、賣出或調整部位的指令"
   },
   {
    "ticker": "NVDA",
    "shares": 15,
-   "price": 141.83,
-   "price_date": "2026-12-24",
+   "price": 141.85,
+   "price_date": "2026-12-28",
    "price_status": "ok",
-   "market_value": 2127.45,
+   "market_value": 2127.75,
    "sector": "Information Technology",
    "sector_zh": "資訊科技",
    "sector_id": "sector:information-technology",
@@ -557,14 +557,14 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 7,
+    "days_in_state": 8,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "volume_unconfirmed"
     ],
-    "relative_20d": 8.99,
-    "own_return_20d": 11.3,
+    "relative_20d": 6.41,
+    "own_return_20d": 7.14,
     "top_contributor": "FTNT",
     "single_issuer_dominance": false
    },
@@ -572,18 +572,18 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 5,
+    "days_in_state": 6,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "volume_unconfirmed"
     ],
-    "relative_20d": 9.06,
-    "own_return_20d": 11.37,
+    "relative_20d": 5.93,
+    "own_return_20d": 6.65,
     "top_contributor": "AVGO",
     "single_issuer_dominance": false
    },
-   "weight": 8.02,
+   "weight": 8.05,
    "research_priority": "monitor",
    "reasons": [
     "所屬板塊目前「中性混合」，沒有需要立即覆核的變化"
@@ -593,10 +593,10 @@
   {
    "ticker": "INTC",
    "shares": 25,
-   "price": 57.07,
-   "price_date": "2026-12-24",
+   "price": 58.44,
+   "price_date": "2026-12-28",
    "price_status": "ok",
-   "market_value": 1426.75,
+   "market_value": 1461.0,
    "sector": "Information Technology",
    "sector_zh": "資訊科技",
    "sector_id": "sector:information-technology",
@@ -607,14 +607,14 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 7,
+    "days_in_state": 8,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "volume_unconfirmed"
     ],
-    "relative_20d": 8.99,
-    "own_return_20d": 11.3,
+    "relative_20d": 6.41,
+    "own_return_20d": 7.14,
     "top_contributor": "FTNT",
     "single_issuer_dominance": false
    },
@@ -622,18 +622,18 @@
     "state": "neutral_mixed",
     "state_label": "中性混合",
     "confirmed": true,
-    "days_in_state": 5,
+    "days_in_state": 6,
     "pending": null,
     "pending_label": null,
     "risk_tags": [
      "volume_unconfirmed"
     ],
-    "relative_20d": 9.06,
-    "own_return_20d": 11.37,
+    "relative_20d": 5.93,
+    "own_return_20d": 6.65,
     "top_contributor": "AVGO",
     "single_issuer_dominance": false
    },
-   "weight": 5.38,
+   "weight": 5.53,
    "research_priority": "monitor",
    "reasons": [
     "所屬板塊目前「中性混合」，沒有需要立即覆核的變化"
@@ -642,17 +642,17 @@
   }
  ],
  "needs_review": [
-  "資訊科技 占直接個股 67.4%，超過一半：同一個板塊的輪動變化會同時影響多數持股"
+  "資訊科技 占直接個股 67.7%，超過一半：同一個板塊的輪動變化會同時影響多數持股"
  ],
  "changes": [],
  "look_through": {
   "available": true,
-  "total_value": 86703.66,
-  "direct_share_pct": 30.61,
+  "total_value": 86478.53,
+  "direct_share_pct": 30.57,
   "funds": [
    {
     "ticker": "VGT",
-    "value": 27009.68,
+    "value": 26962.56,
     "report_date": "2026-08-31",
     "accession": "0000052848-26-001199",
     "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000005284826001199/primary_doc.xml",
@@ -661,7 +661,7 @@
    },
    {
     "ticker": "VOO",
-    "value": 33080.16,
+    "value": 33009.21,
     "report_date": "2026-06-30",
     "accession": "0000036405-26-000473",
     "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000473/primary_doc.xml",
@@ -674,22 +674,22 @@
    {
     "name": "Information Technology",
     "name_zh": "資訊科技",
-    "weight": 62.9
+    "weight": 63.0
    },
    {
     "name": "Communication Services",
     "name_zh": "通訊服務",
-    "weight": 10.37
+    "weight": 10.31
    },
    {
     "name": "Consumer Discretionary",
     "name_zh": "非必需消費",
-    "weight": 6.83
+    "weight": 6.78
    },
    {
     "name": "Unclassified",
     "name_zh": "未分類",
-    "weight": 4.28
+    "weight": 4.29
    },
    {
     "name": "Financials",
@@ -735,8 +735,8 @@
   "top_positions": [
    {
     "ticker": "NVDA",
-    "weight": 10.86,
-    "direct_weight": 2.45,
+    "weight": 10.87,
+    "direct_weight": 2.46,
     "via_weight": {
      "VGT": 5.54,
      "VOO": 2.87
@@ -745,8 +745,8 @@
    },
    {
     "ticker": "GOOG",
-    "weight": 8.9,
-    "direct_weight": 6.67,
+    "weight": 8.84,
+    "direct_weight": 6.61,
     "via_weight": {
      "VOO": 2.23
     },
@@ -754,18 +754,18 @@
    },
    {
     "ticker": "AAPL",
-    "weight": 7.44,
+    "weight": 7.45,
     "direct_weight": 0.0,
     "via_weight": {
      "VGT": 4.93,
-     "VOO": 2.51
+     "VOO": 2.52
     },
     "overlap": false
    },
    {
     "ticker": "NOK",
-    "weight": 5.73,
-    "direct_weight": 5.73,
+    "weight": 5.71,
+    "direct_weight": 5.71,
     "via_weight": {},
     "overlap": false
    },
@@ -781,8 +781,8 @@
    },
    {
     "ticker": "MRVL",
-    "weight": 5.02,
-    "direct_weight": 4.63,
+    "weight": 5.07,
+    "direct_weight": 4.68,
     "via_weight": {
      "VGT": 0.23,
      "VOO": 0.15
@@ -791,8 +791,8 @@
    },
    {
     "ticker": "TSLA",
-    "weight": 4.01,
-    "direct_weight": 3.31,
+    "weight": 3.96,
+    "direct_weight": 3.26,
     "via_weight": {
      "VOO": 0.7
     },
@@ -800,15 +800,15 @@
    },
    {
     "ticker": "ARM",
-    "weight": 3.2,
-    "direct_weight": 3.2,
+    "weight": 3.25,
+    "direct_weight": 3.25,
     "via_weight": {},
     "overlap": false
    },
    {
     "ticker": "COHR",
-    "weight": 3.08,
-    "direct_weight": 2.97,
+    "weight": 3.02,
+    "direct_weight": 2.91,
     "via_weight": {
      "VGT": 0.06,
      "VOO": 0.05
@@ -817,8 +817,8 @@
    },
    {
     "ticker": "INTC",
-    "weight": 2.52,
-    "direct_weight": 1.65,
+    "weight": 2.56,
+    "direct_weight": 1.69,
     "via_weight": {
      "VGT": 0.48,
      "VOO": 0.39
@@ -869,7 +869,7 @@
     "weight": 0.81,
     "direct_weight": 0.0,
     "via_weight": {
-     "VGT": 0.53,
+     "VGT": 0.54,
      "VOO": 0.27
     },
     "overlap": false
