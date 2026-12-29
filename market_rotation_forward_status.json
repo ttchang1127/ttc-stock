@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-28",
-  "a_snapshot_count": 56,
+  "history_as_of": "2026-12-29",
+  "a_snapshot_count": 57,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -1582,7 +1582,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-29",
+          "etf_return_pct": -1.5651,
+          "spy_return_pct": 0.3936,
+          "excess_pp": -1.9588,
+          "max_adverse_excess_pp": -3.1796
         },
         "60d": {
           "status": "pending"
@@ -1607,7 +1612,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-29",
+          "etf_return_pct": 1.2429,
+          "spy_return_pct": 0.3936,
+          "excess_pp": 0.8493,
+          "max_adverse_excess_pp": -0.1529
         },
         "60d": {
           "status": "pending"
@@ -1632,7 +1642,12 @@
       },
       "outcomes": {
         "20d": {
-          "status": "pending"
+          "status": "mature",
+          "target_date": "2026-12-29",
+          "etf_return_pct": 2.6166,
+          "spy_return_pct": 0.3936,
+          "excess_pp": 2.223,
+          "max_adverse_excess_pp": -1.0753
         },
         "60d": {
           "status": "pending"
@@ -2709,7 +2724,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-29T19:59:12Z"
     },
     {
       "id": "2026-12-28:sector:health-care:early_improvement",
@@ -2730,7 +2746,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-29T19:59:12Z"
     },
     {
       "id": "2026-12-28:sector:industrials:confirmed_leading",
@@ -2751,7 +2768,8 @@
         "60d": {
           "status": "pending"
         }
-      }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-29T19:59:12Z"
     },
     {
       "id": "2026-12-28:sector:utilities:early_improvement",
@@ -2772,11 +2790,33 @@
         "60d": {
           "status": "pending"
         }
+      },
+      "eligibility_confirmed_at_utc": "2026-12-29T19:59:12Z"
+    },
+    {
+      "id": "2026-12-29:sector:real-estate:confirmed_leading",
+      "signal_as_of": "2026-12-29",
+      "sector": "sector:real-estate",
+      "from_state": "neutral_mixed",
+      "state": "confirmed_leading",
+      "etf": "XLRE",
+      "dataset_id": "sha256:27519ad388b4a5b12ce6a46bf941d51240f2160b4472accccf222bb747b53671",
+      "first_seen_at_utc": "2026-12-29T19:59:12Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
       }
     }
   ],
-  "event_count": 101,
-  "matured_20d": 52,
+  "event_count": 102,
+  "matured_20d": 55,
   "matured_60d": 0,
   "status": "results_available",
   "price_source_status": "available"
