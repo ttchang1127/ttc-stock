@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "protocol_version": "rotation-forward-2026-10-11-v1",
-  "history_as_of": "2026-12-29",
-  "a_snapshot_count": 57,
+  "history_as_of": "2026-12-30",
+  "a_snapshot_count": 58,
   "baseline_as_of": "2026-10-09",
   "events": [
     {
@@ -2715,7 +2715,10 @@
       "dataset_id": "sha256:0f32e3439343271b0519b96c478e326e20c33fb84ab9e2d241ce9cd43f9ddc04",
       "first_seen_at_utc": "2026-12-29T04:41:46Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-30",
+        "etf_adj_close": 88.30999755859375,
+        "spy_adj_close": 727.5872802734375
       },
       "outcomes": {
         "20d": {
@@ -2737,7 +2740,10 @@
       "dataset_id": "sha256:0f32e3439343271b0519b96c478e326e20c33fb84ab9e2d241ce9cd43f9ddc04",
       "first_seen_at_utc": "2026-12-29T04:41:46Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-30",
+        "etf_adj_close": 180.77499389648438,
+        "spy_adj_close": 727.5872802734375
       },
       "outcomes": {
         "20d": {
@@ -2759,7 +2765,10 @@
       "dataset_id": "sha256:0f32e3439343271b0519b96c478e326e20c33fb84ab9e2d241ce9cd43f9ddc04",
       "first_seen_at_utc": "2026-12-29T04:41:46Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-30",
+        "etf_adj_close": 167.3800048828125,
+        "spy_adj_close": 727.5872802734375
       },
       "outcomes": {
         "20d": {
@@ -2781,7 +2790,10 @@
       "dataset_id": "sha256:0f32e3439343271b0519b96c478e326e20c33fb84ab9e2d241ce9cd43f9ddc04",
       "first_seen_at_utc": "2026-12-29T04:41:46Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-30",
+        "etf_adj_close": 43.019901275634766,
+        "spy_adj_close": 727.5872802734375
       },
       "outcomes": {
         "20d": {
@@ -2803,7 +2815,10 @@
       "dataset_id": "sha256:27519ad388b4a5b12ce6a46bf941d51240f2160b4472accccf222bb747b53671",
       "first_seen_at_utc": "2026-12-29T19:59:12Z",
       "entry": {
-        "status": "pending"
+        "status": "fixed",
+        "date": "2026-12-30",
+        "etf_adj_close": 44.3849983215332,
+        "spy_adj_close": 727.5872802734375
       },
       "outcomes": {
         "20d": {
@@ -2814,9 +2829,72 @@
         }
       },
       "eligibility_confirmed_at_utc": "2026-12-30T03:34:18Z"
+    },
+    {
+      "id": "2026-12-30:sector:communication-services:cooling",
+      "signal_as_of": "2026-12-30",
+      "sector": "sector:communication-services",
+      "from_state": "confirmed_leading",
+      "state": "cooling",
+      "etf": "XLC",
+      "dataset_id": "sha256:fba8504376586c259c3ed91011efd4753bc267d481986e6c6e55e806c24c659f",
+      "first_seen_at_utc": "2026-12-30T19:33:20Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-30:sector:health-care:confirmed_leading",
+      "signal_as_of": "2026-12-30",
+      "sector": "sector:health-care",
+      "from_state": "early_improvement",
+      "state": "confirmed_leading",
+      "etf": "XLV",
+      "dataset_id": "sha256:fba8504376586c259c3ed91011efd4753bc267d481986e6c6e55e806c24c659f",
+      "first_seen_at_utc": "2026-12-30T19:33:20Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "2026-12-30:sector:utilities:neutral_mixed",
+      "signal_as_of": "2026-12-30",
+      "sector": "sector:utilities",
+      "from_state": "early_improvement",
+      "state": "neutral_mixed",
+      "etf": "XLU",
+      "dataset_id": "sha256:fba8504376586c259c3ed91011efd4753bc267d481986e6c6e55e806c24c659f",
+      "first_seen_at_utc": "2026-12-30T19:33:20Z",
+      "entry": {
+        "status": "pending"
+      },
+      "outcomes": {
+        "20d": {
+          "status": "pending"
+        },
+        "60d": {
+          "status": "pending"
+        }
+      }
     }
   ],
-  "event_count": 102,
+  "event_count": 105,
   "matured_20d": 55,
   "matured_60d": 0,
   "status": "results_available",
